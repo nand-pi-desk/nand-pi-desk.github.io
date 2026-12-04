@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE, TOPICS } from '../consts';
+---
+
+<BaseLayout
+  title="About"
+  description="Independent engineering notes analyzing public semiconductor conference proceedings and open patents."
+>
+  <article class="article-shell">
+    <header class="article-header">
+      <div class="post-meta-row">
+        <span class="topic-badge">About</span>
+      </div>
+      <h1>About {SITE_TITLE}</h1>
+    </header>
+
+    <div class="prose">
+      <blockquote>
+        <p>
+          Independent engineering notes analyzing public semiconductor conference proceedings (IEEE
+          IEDM, VLSI, IMW, IRPS) and open patents from a process integration &amp; device
+          architecture perspective.
+        </p>
+      </blockquote>
+
+      <h2>Focus Areas</h2>
+      <p>
+        Modern 3D NAND and non-volatile memory scaling sits at the intersection of high-aspect-ratio
+        (HAR) plasma etching, atomic-layer thin-film engineering, grain-boundary channel transport,
+        and wafer-to-wafer hybrid bonding. Articles on this site break down publicly disclosed
+        architectures and physical mechanisms across five domains:
+      </p>
+
+      <ul>
+        {TOPICS.map((topic) => (
+          <li><strong>{topic}</strong></li>
+        ))}
+      </ul>
+
+      <h2>Editorial &amp; Sourcing Policy</h2>
+      <ul>
+        <li>
+          <strong>Public Sources Only:</strong> All discussions, parameter tables, and schematic
+          cross-sections are derived strictly from publicly available IEEE conference papers,
+          published patents, and open academic literature.
+        </li>
+        <li>
+          <strong>Independent Perspective:</strong> Views expressed here are independent technical
+          commentary and do not represent any company, foundry, or institution.
+        </li>
+        <li>
+          <strong>Reproducible Diagrams &amp; Equations:</strong> Device cross-sections are authored
+          as lossless inline SVGs and physical models are typeset in KaTeX for clear inspection across
+          dark and light viewing modes.
+        </li>
+      </ul>
+    </div>
+  </article>
+</BaseLayout>

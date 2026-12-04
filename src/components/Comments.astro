@@ -1,0 +1,61 @@
+---
+import { GISCUS_CONFIG } from '../consts';
+
+const isConfigured = Boolean(
+  GISCUS_CONFIG.repo && GISCUS_CONFIG.repoId && GISCUS_CONFIG.categoryId
+);
+---
+
+<section class="comments-section" aria-label="Comments">
+  <h2 class="comments-heading">Engineering Discussion</h2>
+
+  {isConfigured ? (
+    <div id="giscus-container" data-giscus-config={JSON.stringify(GISCUS_CONFIG)}></div>
+  ) : (
+    <div class="comments-placeholder">
+      <strong>Giscus comments ready.</strong> Populate <code>repoId</code> and{' '}
+      <code>categoryId</code> in <code>src/consts.ts</code> (<code>GISCUS_CONFIG</code>) to
+      activate GitHub Discussions comments with automatic dark/light theme synchronization.
+    </div>
+  )}
+</section>
+
+{isConfigured && (
+  <script is:inline>
+    (() => {
+      const container = document.getElementById('giscus-container');
+      if (!container) return;
+      const cfg = JSON.parse(container.dataset.giscusConfig || '{}');
+
+      const toGiscusTheme = (mode) => (mode === 'dark' ? 'dark_dimmed' : 'light');
+      const currentMode = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+
+      const script = document.createElement('script');
+      script.src = 'https://giscus.app/client.js';
+      script.async = true;
+      script.crossOrigin = 'anonymous';
+      script.setAttribute('data-repo', cfg.repo);
+      script.setAttribute('data-repo-id', cfg.repoId);
+      script.setAttribute('data-category', cfg.category);
+      script.setAttribute('data-category-id', cfg.categoryId);
+      script.setAttribute('data-mapping', cfg.mapping || 'pathname');
+      script.setAttribute('data-strict', cfg.strict || '0');
+      script.setAttribute('data-reactions-enabled', cfg.reactionsEnabled || '1');
+      script.setAttribute('data-emit-metadata', cfg.emitMetadata || '0');
+      script.setAttribute('data-input-position', cfg.inputPosition || 'top');
+      script.setAttribute('data-theme', toGiscusTheme(currentMode));
+      script.setAttribute('data-lang', cfg.lang || 'en');
+      container.appendChild(script);
+
+      window.addEventListener('theme-change', (event) => {
+        const nextTheme = toGiscusTheme(event.detail?.theme || 'dark');
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe || !iframe.contentWindow) return;
+        iframe.contentWindow.postMessage(
+          { giscus: { setConfig: { theme: nextTheme } } },
+          'https://giscus.app'
+        );
+      });
+    })();
+  </script>
+)}

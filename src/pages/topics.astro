@@ -1,0 +1,61 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { TOPICS } from '../consts';
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const slugify = (text: string) =>
+  text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+
+const formatDate = (date: Date) =>
+  date.toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+  });
+---
+
+<BaseLayout
+  title="Topics"
+  description="Archive index of semiconductor process integration and 3D memory architecture notes organized by technical domain."
+>
+  <section class="hero">
+    <div class="hero-eyebrow">Archive Index</div>
+    <h1>Technical Topics</h1>
+    <p class="hero-desc">
+      Notes organized across five core 3D NAND &amp; emerging memory process integration domains.
+    </p>
+  </section>
+
+  {TOPICS.map((topic) => {
+    const topicPosts = posts.filter((p) => p.data.topic === topic);
+    return (
+      <section class="topic-section" id={slugify(topic)}>
+        <div class="topic-section-header">
+          <h2>{topic}</h2>
+          <span class="topic-count">
+            {topicPosts.length} {topicPosts.length === 1 ? 'note' : 'notes'}
+          </span>
+        </div>
+
+        {topicPosts.length > 0 ? (
+          <ul class="topic-post-list">
+            {topicPosts.map((post) => (
+              <li class="topic-post-item">
+                <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+                <span class="topic-post-date">{formatDate(post.data.pubDate)}</span>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p class="topic-post-date" style="margin: 0;">
+            No published notes yet in this domain.
+          </p>
+        )}
+      </section>
+    );
+  })}
+</BaseLayout>

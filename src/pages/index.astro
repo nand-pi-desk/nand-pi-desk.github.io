@@ -1,0 +1,95 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE, SITE_SUBTITLE, SITE_DESCRIPTION, TOPICS } from '../consts';
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const formatDate = (date: Date) =>
+  date.toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+  });
+---
+
+<BaseLayout title={SITE_TITLE} description={SITE_DESCRIPTION}>
+  <section class="hero">
+    <div class="hero-eyebrow">3D Memory &amp; Semiconductor Process Integration</div>
+    <h1>{SITE_TITLE}</h1>
+    <p class="hero-subtitle">{SITE_SUBTITLE}</p>
+    <p class="hero-desc">{SITE_DESCRIPTION}</p>
+  </section>
+
+  <section aria-label="Filter articles by technical topic">
+    <div class="filter-bar" role="tablist" aria-label="Technical Categories">
+      <button class="filter-btn active" type="button" data-topic="All" aria-pressed="true">
+        All ({posts.length})
+      </button>
+      {TOPICS.map((topic) => {
+        const count = posts.filter((p) => p.data.topic === topic).length;
+        return (
+          <button class="filter-btn" type="button" data-topic={topic} aria-pressed="false">
+            {topic} ({count})
+          </button>
+        );
+      })}
+    </div>
+
+    <div class="posts-grid" id="posts-grid">
+      {posts.map((post) => (
+        <article class="post-card" data-topic={post.data.topic}>
+          <div class="post-meta-row">
+            <span class="topic-badge">{post.data.topic}</span>
+            <time datetime={post.data.pubDate.toISOString()}>
+              {formatDate(post.data.pubDate)}
+            </time>
+          </div>
+          <h2 class="post-card-title">
+            <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+          </h2>
+          <p class="post-card-desc">{post.data.description}</p>
+          <div class="post-card-footer">
+            <span>{post.data.conference ?? 'Engineering Note'}</span>
+            <a href={`/blog/${post.id}/`}>Read note &rarr;</a>
+          </div>
+        </article>
+      ))}
+      <div class="empty-state" id="empty-state" hidden>
+        No published notes in this category yet. Check back as new IEDM/VLSI analyses are added.
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const buttons = Array.from(document.querySelectorAll('.filter-btn'));
+    const cards = Array.from(document.querySelectorAll('.post-card'));
+    const emptyState = document.getElementById('empty-state');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.dataset.topic || 'All';
+        buttons.forEach((b) => {
+          const isMatch = b === btn;
+          b.classList.toggle('active', isMatch);
+          b.setAttribute('aria-pressed', String(isMatch));
+        });
+
+        let visibleCount = 0;
+        cards.forEach((card) => {
+          const match = selected === 'All' || card.dataset.topic === selected;
+          card.hidden = !match;
+          if (match) visibleCount += 1;
+        });
+
+        if (emptyState) {
+          emptyState.hidden = visibleCount > 0;
+        }
+      });
+    });
+  })();
+</script>
