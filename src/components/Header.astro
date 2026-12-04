@@ -20,7 +20,7 @@ const isActive = (href: string) =>
       <a href="/" class:list={['nav-link', { active: isActive('/') }]}>Home</a>
       <a href="/topics" class:list={['nav-link', { active: isActive('/topics') }]}>Topics</a>
       <a href="/about" class:list={['nav-link', { active: isActive('/about') }]}>About</a>
-      <a href="/rss.xml" class="nav-link" title="RSS Feed">RSS</a>
+      <a href="/rss" class:list={['nav-link', { active: isActive('/rss') }]} title="RSS Feed">RSS</a>
 
       <button
         id="theme-toggle"

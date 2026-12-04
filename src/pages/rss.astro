@@ -1,0 +1,116 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE, SITE_URL } from '../consts';
+
+const feedUrl = `${SITE_URL}/rss.xml`;
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const formatDate = (date: Date) =>
+  date.toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+  });
+---
+
+<BaseLayout
+  title="RSS Feed"
+  description={`Subscribe to ${SITE_TITLE} via RSS 2.0 to receive new semiconductor process integration and 3D memory notes automatically.`}
+>
+  <section class="hero">
+    <div class="hero-eyebrow">RSS 2.0 Web Feed</div>
+    <h1>Subscribe via RSS</h1>
+    <p class="hero-desc">
+      Follow new <strong>Patents</strong>, <strong>Conferences</strong>, and <strong>Industry</strong>{' '}
+      engineering notes in any RSS reader (Feedly, Inoreader, NetNewsWire, Reeder, or Slack RSS)
+      without algorithms or email tracking.
+    </p>
+
+    <div
+      style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem; margin-top: 1.25rem;"
+    >
+      <code
+        id="rss-feed-url"
+        style="padding: 0.55rem 0.85rem; border-radius: var(--radius-sm); background: var(--bg-surface); border: 1px solid var(--border-strong); font-size: 0.86rem; color: var(--accent); word-break: break-all;"
+      >
+        {feedUrl}
+      </code>
+      <button
+        id="copy-rss-btn"
+        type="button"
+        class="filter-btn active"
+        style="border-radius: var(--radius-sm);"
+      >
+        Copy Feed URL
+      </button>
+      <a href="/rss.xml" class="filter-btn" style="border-radius: var(--radius-sm);">
+        Raw XML &rarr;
+      </a>
+    </div>
+  </section>
+
+  <section class="topic-section">
+    <div class="topic-section-header">
+      <h2>How to Subscribe</h2>
+      <span class="topic-count">Standard RSS 2.0</span>
+    </div>
+    <ol style="margin: 0; padding-left: 1.25rem; color: var(--text-secondary); font-size: 0.94rem;">
+      <li style="margin-bottom: 0.45rem;">
+        Click <strong>Copy Feed URL</strong> above to copy <code>{feedUrl}</code>.
+      </li>
+      <li style="margin-bottom: 0.45rem;">
+        Open your preferred RSS reader (such as Feedly, Inoreader, NetNewsWire, or Slack <code>/feed subscribe</code>).
+      </li>
+      <li>
+        Paste the URL into <em>Add Feed / Subscribe</em> to receive new notes automatically as they are published.
+      </li>
+    </ol>
+  </section>
+
+  <section class="topic-section">
+    <div class="topic-section-header">
+      <h2>Latest Feed Items</h2>
+      <span class="topic-count">{posts.length} {posts.length === 1 ? 'entry' : 'entries'}</span>
+    </div>
+    <ul class="topic-post-list">
+      {posts.map((post) => (
+        <li class="topic-post-item">
+          <span>
+            <span class="topic-badge" style="margin-right: 0.5rem;">{post.data.category}</span>
+            <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+          </span>
+          <span class="topic-post-date">{formatDate(post.data.pubDate)}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const btn = document.getElementById('copy-rss-btn');
+    const urlEl = document.getElementById('rss-feed-url');
+    if (!btn || !urlEl) return;
+
+    btn.addEventListener('click', async () => {
+      const text = (urlEl.textContent || '').trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.textContent = 'Copied!';
+        setTimeout(() => {
+          btn.textContent = 'Copy Feed URL';
+        }, 1800);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(urlEl);
+        const sel = window.getSelection();
+        sel?.removeAllRanges();
+        sel?.addRange(range);
+      }
+    });
+  })();
+</script>
