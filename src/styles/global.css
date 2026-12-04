@@ -571,7 +571,17 @@ samp {
   border-bottom: none;
 }
 
-/* Lossless Inline SVG Figures */
+/* Lossless Inline SVG & Vector Image Figures */
+.prose img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.75rem auto 0.65rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+}
+
 .prose .svg-figure {
   margin: 1.75rem 0;
   padding: 1.15rem;

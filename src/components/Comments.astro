@@ -1,26 +1,19 @@
 ---
 import { GISCUS_CONFIG } from '../consts';
 
-const isConfigured = Boolean(
+const hasGiscusConfig = Boolean(
   GISCUS_CONFIG.repo && GISCUS_CONFIG.repoId && GISCUS_CONFIG.categoryId
 );
 ---
 
-<section class="comments-section" aria-label="Comments">
-  <h2 class="comments-heading">Engineering Discussion</h2>
-
-  {isConfigured ? (
+{hasGiscusConfig && (
+  <section class="comments-section" aria-label="Comments">
+    <h2 class="comments-heading">Engineering Discussion</h2>
     <div id="giscus-container" data-giscus-config={JSON.stringify(GISCUS_CONFIG)}></div>
-  ) : (
-    <div class="comments-placeholder">
-      <strong>Giscus comments ready.</strong> Populate <code>repoId</code> and{' '}
-      <code>categoryId</code> in <code>src/consts.ts</code> (<code>GISCUS_CONFIG</code>) to
-      activate GitHub Discussions comments with automatic dark/light theme synchronization.
-    </div>
-  )}
-</section>
+  </section>
+)}
 
-{isConfigured && (
+{hasGiscusConfig && (
   <script is:inline>
     (() => {
       const container = document.getElementById('giscus-container');
