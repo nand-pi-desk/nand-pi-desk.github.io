@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE_TITLE, TOPICS } from '../consts';
+import { SITE_TITLE, CATEGORIES, TECH_TAGS } from '../consts';
 ---
 
 <BaseLayout
@@ -24,17 +24,24 @@ import { SITE_TITLE, TOPICS } from '../consts';
         </p>
       </blockquote>
 
-      <h2>Focus Areas</h2>
-      <p>
-        Modern 3D NAND and non-volatile memory scaling sits at the intersection of high-aspect-ratio
-        (HAR) plasma etching, atomic-layer thin-film engineering, grain-boundary channel transport,
-        and wafer-to-wafer hybrid bonding. Articles on this site break down publicly disclosed
-        architectures and physical mechanisms across five domains:
-      </p>
-
+      <h2>Three Time-Horizon Tracks</h2>
       <ul>
-        {TOPICS.map((topic) => (
-          <li><strong>{topic}</strong></li>
+        {CATEGORIES.map((cat) => (
+          <li>
+            <strong>{cat.id}</strong> ({cat.horizon}): {cat.subtitle}
+          </li>
+        ))}
+      </ul>
+
+      <h2>Technical Domains Covered</h2>
+      <p>
+        Every article is cross-tagged across five process integration and device architecture domains:
+      </p>
+      <ul>
+        {TECH_TAGS.map((tag) => (
+          <li>
+            <a href={`/?tag=${encodeURIComponent(tag)}`}><strong>{tag}</strong></a>
+          </li>
         ))}
       </ul>
 
@@ -51,7 +58,7 @@ import { SITE_TITLE, TOPICS } from '../consts';
         </li>
         <li>
           <strong>Reproducible Diagrams &amp; Equations:</strong> Device cross-sections are authored
-          as lossless inline SVGs and physical models are typeset in KaTeX for clear inspection across
+          as lossless vector SVGs and physical models are typeset in KaTeX for clear inspection across
           dark and light viewing modes.
         </li>
       </ul>

@@ -19,8 +19,10 @@ const { Content } = await render(post);
   description={post.data.description}
   pubDate={post.data.pubDate}
   updatedDate={post.data.updatedDate}
-  topic={post.data.topic}
+  category={post.data.category}
+  source={post.data.source}
   conference={post.data.conference}
+  pinned={post.data.pinned}
   tags={post.data.tags}
 >
   <Content />

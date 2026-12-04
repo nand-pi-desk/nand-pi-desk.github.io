@@ -2,9 +2,10 @@
 title: "Welcome: Scope, Methodology & Editorial Principles"
 description: "Editorial manifesto for NAND PI Notes — examining the physical coupling between unit-process integration constraints and electrical device behavior across 300L–800L+ 3D NAND, FeNAND, and emerging 3D memories."
 pubDate: 2026-12-04
-topic: "Architecture"
-conference: "Editorial Manifesto"
-tags: ["3D-NAND", "Process-Integration", "Methodology"]
+category: "Editorial"
+source: "Editorial Manifesto"
+pinned: true
+tags: ["Architecture", "Channel & Cell", "Metallization & Etch"]
 ---
 
 ## 1. Why This Archive Exists

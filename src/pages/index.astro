@@ -1,11 +1,20 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE_TITLE, SITE_SUBTITLE, SITE_DESCRIPTION, TOPICS } from '../consts';
+import {
+  SITE_TITLE,
+  SITE_SUBTITLE,
+  SITE_DESCRIPTION,
+  CATEGORIES,
+  TECH_TAGS,
+} from '../consts';
 
-const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+const allPosts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
+
+const pinnedPosts = allPosts.filter((p) => p.data.pinned);
+const feedPosts = allPosts.filter((p) => !p.data.pinned);
 
 const formatDate = (date: Date) =>
   date.toLocaleDateString('en-US', {
@@ -23,26 +32,88 @@ const formatDate = (date: Date) =>
     <p class="hero-desc">{SITE_DESCRIPTION}</p>
   </section>
 
-  <section aria-label="Filter articles by technical topic">
-    <div class="filter-bar" role="tablist" aria-label="Technical Categories">
-      <button class="filter-btn active" type="button" data-topic="All" aria-pressed="true">
-        All ({posts.length})
+  {pinnedPosts.length > 0 && (
+    <section class="pinned-section" aria-label="Pinned Editorial">
+      {pinnedPosts.map((post) => (
+        <article class="pinned-card">
+          <div class="post-meta-row">
+            <span class="editorial-badge">Editorial &middot; Pinned</span>
+            <time datetime={post.data.pubDate.toISOString()}>
+              {formatDate(post.data.pubDate)}
+            </time>
+          </div>
+          <h2 class="pinned-card-title">
+            <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+          </h2>
+          <p class="post-card-desc" style="margin-bottom: 0.75rem;">
+            {post.data.description}
+          </p>
+          {post.data.tags.length > 0 && (
+            <div class="tag-list">
+              {post.data.tags.map((tag) => (
+                <a class="tag-chip" href={`/?tag=${encodeURIComponent(tag)}`}>
+                  #{tag}
+                </a>
+              ))}
+            </div>
+          )}
+          <div class="post-card-footer">
+            <span>{post.data.source ?? post.data.conference ?? 'Editorial Manifesto'}</span>
+            <a href={`/blog/${post.id}/`}>Read manifesto &rarr;</a>
+          </div>
+        </article>
+      ))}
+    </section>
+  )}
+
+  <section aria-label="Filter articles by time horizon and technical domain">
+    <div class="filter-bar" role="tablist" aria-label="Time-Horizon Categories">
+      <button class="filter-btn active" type="button" data-category="All" aria-pressed="true">
+        All ({allPosts.length})
       </button>
-      {TOPICS.map((topic) => {
-        const count = posts.filter((p) => p.data.topic === topic).length;
+      {CATEGORIES.map((cat) => {
+        const count = allPosts.filter((p) => p.data.category === cat.id).length;
         return (
-          <button class="filter-btn" type="button" data-topic={topic} aria-pressed="false">
-            {topic} ({count})
+          <button
+            class="filter-btn"
+            type="button"
+            data-category={cat.id}
+            data-horizon={cat.horizon}
+            data-subtitle={cat.subtitle}
+            aria-pressed="false"
+          >
+            {cat.id} ({count})
           </button>
         );
       })}
     </div>
 
+    <div class="category-context" id="category-context" hidden>
+      <span class="horizon-badge" id="context-horizon"></span>
+      <span id="context-subtitle"></span>
+    </div>
+
+    <div class="tag-filter-row" role="group" aria-label="Technical Domain Tags">
+      <span class="tag-filter-label">Domain:</span>
+      <button class="tag-btn active" type="button" data-tag="All" aria-pressed="true">
+        All Domains
+      </button>
+      {TECH_TAGS.map((tag) => (
+        <button class="tag-btn" type="button" data-tag={tag} aria-pressed="false">
+          {tag}
+        </button>
+      ))}
+    </div>
+
     <div class="posts-grid" id="posts-grid">
-      {posts.map((post) => (
-        <article class="post-card" data-topic={post.data.topic}>
+      {(feedPosts.length > 0 ? feedPosts : allPosts).map((post) => (
+        <article
+          class="post-card"
+          data-category={post.data.category}
+          data-tags={JSON.stringify(post.data.tags)}
+        >
           <div class="post-meta-row">
-            <span class="topic-badge">{post.data.topic}</span>
+            <span class="topic-badge">{post.data.category}</span>
             <time datetime={post.data.pubDate.toISOString()}>
               {formatDate(post.data.pubDate)}
             </time>
@@ -51,14 +122,28 @@ const formatDate = (date: Date) =>
             <a href={`/blog/${post.id}/`}>{post.data.title}</a>
           </h2>
           <p class="post-card-desc">{post.data.description}</p>
+          {post.data.tags.length > 0 && (
+            <div class="tag-list">
+              {post.data.tags.map((tag) => (
+                <button
+                  type="button"
+                  class="tag-chip card-tag-trigger"
+                  data-tag={tag}
+                  style="cursor: pointer;"
+                >
+                  #{tag}
+                </button>
+              ))}
+            </div>
+          )}
           <div class="post-card-footer">
-            <span>{post.data.conference ?? 'Engineering Note'}</span>
+            <span>{post.data.source ?? post.data.conference ?? 'Engineering Note'}</span>
             <a href={`/blog/${post.id}/`}>Read note &rarr;</a>
           </div>
         </article>
       ))}
       <div class="empty-state" id="empty-state" hidden>
-        No published notes in this category yet. Check back as new IEDM/VLSI analyses are added.
+        No published notes match this horizon &amp; domain filter yet. New Patents, Conferences, and Industry notes are added regularly.
       </div>
     </div>
   </section>
@@ -66,30 +151,99 @@ const formatDate = (date: Date) =>
 
 <script is:inline>
   (() => {
-    const buttons = Array.from(document.querySelectorAll('.filter-btn'));
+    const catButtons = Array.from(document.querySelectorAll('.filter-btn'));
+    const tagButtons = Array.from(document.querySelectorAll('.tag-btn'));
+    const cardTagTriggers = Array.from(document.querySelectorAll('.card-tag-trigger'));
     const cards = Array.from(document.querySelectorAll('.post-card'));
     const emptyState = document.getElementById('empty-state');
+    const contextBox = document.getElementById('category-context');
+    const contextHorizon = document.getElementById('context-horizon');
+    const contextSubtitle = document.getElementById('context-subtitle');
 
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const selected = btn.dataset.topic || 'All';
-        buttons.forEach((b) => {
-          const isMatch = b === btn;
-          b.classList.toggle('active', isMatch);
-          b.setAttribute('aria-pressed', String(isMatch));
-        });
+    let activeCategory = 'All';
+    let activeTag = 'All';
 
-        let visibleCount = 0;
-        cards.forEach((card) => {
-          const match = selected === 'All' || card.dataset.topic === selected;
-          card.hidden = !match;
-          if (match) visibleCount += 1;
-        });
-
-        if (emptyState) {
-          emptyState.hidden = visibleCount > 0;
+    const updateView = () => {
+      catButtons.forEach((btn) => {
+        const isMatch = (btn.dataset.category || 'All') === activeCategory;
+        btn.classList.toggle('active', isMatch);
+        btn.setAttribute('aria-pressed', String(isMatch));
+        if (isMatch && contextBox && contextHorizon && contextSubtitle) {
+          if (activeCategory === 'All') {
+            contextBox.hidden = true;
+          } else {
+            contextHorizon.textContent = btn.dataset.horizon || '';
+            contextSubtitle.textContent = btn.dataset.subtitle || '';
+            contextBox.hidden = false;
+          }
         }
       });
+
+      tagButtons.forEach((btn) => {
+        const isMatch = (btn.dataset.tag || 'All') === activeTag;
+        btn.classList.toggle('active', isMatch);
+        btn.setAttribute('aria-pressed', String(isMatch));
+      });
+
+      let visibleCount = 0;
+      cards.forEach((card) => {
+        const cardCat = card.dataset.category || '';
+        const cardTags = JSON.parse(card.dataset.tags || '[]');
+        const catMatch = activeCategory === 'All' || cardCat === activeCategory;
+        const tagMatch = activeTag === 'All' || cardTags.includes(activeTag);
+        const show = catMatch && tagMatch;
+        card.hidden = !show;
+        if (show) visibleCount += 1;
+      });
+
+      if (emptyState) {
+        emptyState.hidden = visibleCount > 0;
+      }
+    };
+
+    const syncUrl = () => {
+      const url = new URL(window.location.href);
+      if (activeCategory === 'All') url.searchParams.delete('category');
+      else url.searchParams.set('category', activeCategory);
+      if (activeTag === 'All') url.searchParams.delete('tag');
+      else url.searchParams.set('tag', activeTag);
+      window.history.replaceState({}, '', url);
+    };
+
+    catButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.category || 'All';
+        updateView();
+        syncUrl();
+      });
     });
+
+    tagButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeTag = btn.dataset.tag || 'All';
+        updateView();
+        syncUrl();
+      });
+    });
+
+    cardTagTriggers.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        activeTag = chip.dataset.tag || 'All';
+        updateView();
+        syncUrl();
+      });
+    });
+
+    // Hydrate from URL query params (?category=...&tag=...)
+    const params = new URLSearchParams(window.location.search);
+    const initialCat = params.get('category');
+    const initialTag = params.get('tag');
+    if (initialCat && catButtons.some((b) => b.dataset.category === initialCat)) {
+      activeCategory = initialCat;
+    }
+    if (initialTag && tagButtons.some((b) => b.dataset.tag === initialTag)) {
+      activeTag = initialTag;
+    }
+    updateView();
   })();
 </script>

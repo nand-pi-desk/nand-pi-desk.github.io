@@ -7,12 +7,24 @@ interface Props {
   description: string;
   pubDate: Date;
   updatedDate?: Date;
-  topic: string;
+  category: string;
+  source?: string;
   conference?: string;
+  pinned?: boolean;
   tags?: string[];
 }
 
-const { title, description, pubDate, updatedDate, topic, conference, tags = [] } = Astro.props;
+const {
+  title,
+  description,
+  pubDate,
+  updatedDate,
+  category,
+  source,
+  conference,
+  pinned = false,
+  tags = [],
+} = Astro.props;
 
 const formatDate = (date: Date) =>
   date.toLocaleDateString('en-US', {
@@ -20,14 +32,19 @@ const formatDate = (date: Date) =>
     month: 'short',
     day: 'numeric',
   });
+
+const metaSource = source ?? conference;
+const categoryHref = category === 'Editorial' ? '/' : `/?category=${encodeURIComponent(category)}`;
 ---
 
 <BaseLayout title={title} description={description} type="article">
   <article class="article-shell">
     <header class="article-header">
       <div class="post-meta-row">
-        <span class="topic-badge">{topic}</span>
-        {conference && <span>{conference}</span>}
+        <a href={categoryHref} class={pinned ? 'editorial-badge' : 'topic-badge'}>
+          {pinned ? `${category} · Pinned` : category}
+        </a>
+        {metaSource && <span>{metaSource}</span>}
       </div>
       <h1>{title}</h1>
       <p class="article-lead">{description}</p>
@@ -36,10 +53,16 @@ const formatDate = (date: Date) =>
         {updatedDate && (
           <span>&middot; Updated {formatDate(updatedDate)}</span>
         )}
-        {tags.length > 0 && (
-          <span>&middot; {tags.map((t) => `#${t}`).join(' ')}</span>
-        )}
       </div>
+      {tags.length > 0 && (
+        <div class="tag-list" style="margin-top: 0.9rem; margin-bottom: 0;">
+          {tags.map((tag) => (
+            <a class="tag-chip" href={`/?tag=${encodeURIComponent(tag)}`}>
+              #{tag}
+            </a>
+          ))}
+        </div>
+      )}
     </header>
 
     <div class="prose">
