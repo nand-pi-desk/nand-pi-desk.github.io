@@ -32,7 +32,7 @@ export const CATEGORY_IDS = ['Patents', 'Conferences', 'Industry', 'Editorial'] 
  * Leave empty ('') to omit the meta tag. Paste your verification token string
  * to automatically render <meta name="google-site-verification" content="..." /> in <head>.
  */
-export const GOOGLE_SITE_VERIFICATION = '';
+export const GOOGLE_SITE_VERIFICATION = 'obm-MRudf-Cr9XJMaQAm-hULyYvXaqOD3T-pTTilsmE';
 
 /**
  * Giscus comments configuration (powered by GitHub Discussions).
