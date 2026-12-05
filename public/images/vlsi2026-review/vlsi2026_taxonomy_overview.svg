@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="100%" height="auto" font-family="'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="820" height="340" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="28" y="34" font-size="16" font-weight="800" fill="#0F172A">IEEE VLSI 2026: 13 Key NAND Papers — 3-Part &amp; 6-Category Distribution</text>
+  <text x="28" y="54" font-size="11.5" fill="#64748B">Source: 2026 IEEE/JSAP VLSI Symposium Official Program PDF (Final v2) · 13 Selected Papers (Excl. NOR/Misc.)</text>
+
+  <!-- Left: Horizontal Bar Chart by 6 Categories -->
+  <rect x="24" y="72" width="465" height="248" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="12.5" font-weight="700" fill="#1E293B">Papers by Technology Category (13 Total · 6 Categories)</text>
+
+  <!-- Bar 1: Ferro (5) -->
+  <text x="40" y="130" font-size="11.5" font-weight="700" fill="#4338CA">Ferro</text>
+  <rect x="140" y="116" width="250" height="20" rx="5" fill="#4F46E5"/>
+  <text x="398" y="130" font-size="11.5" font-weight="700" fill="#312E81">5 (38.5%)</text>
+
+  <!-- Bar 2: Design/Arch (3) -->
+  <text x="40" y="164" font-size="11.5" font-weight="700" fill="#0F766E">Design/Arch</text>
+  <rect x="140" y="150" width="150" height="20" rx="5" fill="#0D9488"/>
+  <text x="298" y="164" font-size="11.5" font-weight="700" fill="#115E59">3 (23.1%)</text>
+
+  <!-- Bar 3: Bonding (2) -->
+  <text x="40" y="198" font-size="11.5" font-weight="700" fill="#B45309">Bonding</text>
+  <rect x="140" y="184" width="100" height="20" rx="5" fill="#D97706"/>
+  <text x="248" y="198" font-size="11.5" font-weight="700" fill="#92400E">2 (15.4%)</text>
+
+  <!-- Bar 4: Segmented CT (1) -->
+  <text x="40" y="232" font-size="11.5" font-weight="700" fill="#1D4ED8">Segmented CT</text>
+  <rect x="140" y="218" width="50" height="20" rx="5" fill="#2563EB"/>
+  <text x="198" y="232" font-size="11.5" font-weight="700" fill="#1E40AF">1 (7.7%)</text>
+
+  <!-- Bar 5: MILC (1) -->
+  <text x="40" y="266" font-size="11.5" font-weight="700" fill="#2563EB">MILC</text>
+  <rect x="140" y="252" width="50" height="20" rx="5" fill="#3B82F6"/>
+  <text x="198" y="266" font-size="11.5" font-weight="700" fill="#1D4ED8">1 (7.7%)</text>
+
+  <!-- Bar 6: Block (1) -->
+  <text x="40" y="300" font-size="11.5" font-weight="700" fill="#047857">Block</text>
+  <rect x="140" y="286" width="50" height="20" rx="5" fill="#10B981"/>
+  <text x="198" y="300" font-size="11.5" font-weight="700" fill="#065F46">1 (7.7%)</text>
+
+  <!-- Right: 3-Part Cards -->
+  <!-- Part 1 -->
+  <rect x="505" y="72" width="291" height="78" rx="10" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="521" y="94" font-size="12.5" font-weight="800" fill="#312E81">Part 1. Cell · Device · Channel</text>
+  <text x="780" y="94" font-size="12" font-weight="800" fill="#4338CA" text-anchor="end">7 (53.8%)</text>
+  <text x="521" y="114" font-size="10.8" fill="#3730A3">Segmented CT (1) · MILC (1) · Ferro (5)</text>
+  <text x="521" y="133" font-size="10.2" fill="#475569">T12.1 · T12.3 · T9.2 · T11.1 · T11.3 · T13.2 · T18.5</text>
+
+  <!-- Part 2 -->
+  <rect x="505" y="158" width="291" height="76" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="521" y="180" font-size="12.5" font-weight="800" fill="#92400E">Part 2. Bonding</text>
+  <text x="780" y="180" font-size="12" font-weight="800" fill="#B45309" text-anchor="end">2 (15.4%)</text>
+  <text x="521" y="200" font-size="10.8" fill="#78350F">Multi-Wafer Array Bonding (MSA-CBA · CMB)</text>
+  <text x="521" y="219" font-size="10.2" fill="#475569">T1.4 (Kioxia·SanDisk) · TFS1.3 (Samsung)</text>
+
+  <!-- Part 3 -->
+  <rect x="505" y="242" width="291" height="78" rx="10" fill="#F0FDFA" stroke="#2DD4BF" stroke-width="1.4"/>
+  <text x="521" y="264" font-size="12.5" font-weight="800" fill="#115E59">Part 3. Architecture · Block</text>
+  <text x="780" y="264" font-size="12" font-weight="800" fill="#0F766E" text-anchor="end">4 (30.8%)</text>
+  <text x="521" y="284" font-size="10.8" fill="#134E4A">Block (1) · Design/Arch (3)</text>
+  <text x="521" y="303" font-size="10.2" fill="#475569">TFS1.4 · TFS1.5 · TFS1.1 · P2.1</text>
+</svg>

@@ -1,0 +1,118 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="vlsi-VLSI26-TFS1.5-1-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="vlsi-VLSI26-TFS1.5-1-arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect x="15" y="15" width="610" height="250" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="320" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">VLSI26-TFS1.5: Conventional 400-WL Stack vs. MSA + Ud-CBL Architecture</text>
+
+  <!-- Left Panel: Conventional 3D NAND -->
+  <rect x="24" y="42" width="268" height="214" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="158" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#991B1B">Conventional 3D NAND (400 WLs)</text>
+
+  <!-- Single Top BL -->
+  <rect x="44" y="66" width="228" height="14" fill="#FDBA74" stroke="#C2410C" stroke-width="1.1"/>
+  <text x="158" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.8" font-weight="700" fill="#7C2D12">Single Top Bit Line (1x WL Span)</text>
+
+  <!-- Tall Continuous 400-WL Stack -->
+  <rect x="44" y="84" width="228" height="114" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <!-- Full-length WL stripes -->
+  <rect x="44" y="92" width="228" height="7" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="44" y="106" width="228" height="7" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="44" y="120" width="228" height="7" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="44" y="134" width="228" height="7" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="44" y="148" width="228" height="7" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="44" y="162" width="228" height="7" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="44" y="176" width="228" height="7" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+
+  <!-- Long Continuous Vertical Strings (3 pillars) -->
+  <rect x="78" y="80" width="14" height="118" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="82" y="80" width="6" height="118" fill="#CBD5E1" stroke="#475569" stroke-width="0.7"/>
+  <rect x="151" y="80" width="14" height="118" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="155" y="80" width="6" height="118" fill="#CBD5E1" stroke="#475569" stroke-width="0.7"/>
+  <rect x="224" y="80" width="14" height="118" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="228" y="80" width="6" height="118" fill="#CBD5E1" stroke="#475569" stroke-width="0.7"/>
+
+  <rect x="102" y="124" width="112" height="32" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#DC2626" stroke-width="1"/>
+  <text x="158" y="138" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.8" font-weight="700" fill="#991B1B">Long 400-WL String</text>
+  <text x="158" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#DC2626">High R_ch -&gt; Low I_cell</text>
+
+  <!-- Bottom CSL -->
+  <rect x="44" y="198" width="228" height="14" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+  <text x="158" y="208" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" fill="#1E293B">Common Source Line (CSL)</text>
+
+  <!-- Issue Pills -->
+  <rect x="38" y="220" width="114" height="26" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="0.9"/>
+  <text x="95" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" fill="#991B1B">1x Large BLK Size</text>
+  <rect x="160" y="220" width="118" height="26" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="0.9"/>
+  <text x="219" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" fill="#991B1B">1x Full WL RC Delay</text>
+
+  <!-- Right Panel: Proposed MSA + Ud-CBL -->
+  <rect x="304" y="42" width="312" height="214" rx="6" fill="#FFFFFF" stroke="#059669" stroke-width="1.2"/>
+  <text x="460" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#065F46">Proposed MSA + Ud-CBL (Half WL / BLK)</text>
+
+  <!-- Upper BL (Top) -->
+  <rect x="322" y="65" width="276" height="13" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.1"/>
+  <text x="460" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" fill="#7F1D1D">Upper Bit Line (Top Ud-CBL)</text>
+
+  <!-- Upper Cell Array (split into Left 0.5x WL &amp; Right 0.5x WL) -->
+  <rect x="322" y="82" width="128" height="48" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="322" y="89" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="322" y="102" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="322" y="115" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="352" y="78" width="12" height="52" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="406" y="78" width="12" height="52" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="334" y="96" width="102" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="385" y="107" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#1E3A8A">Upper Sub-BLK (1/2 WL)</text>
+
+  <rect x="470" y="82" width="128" height="48" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="470" y="89" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="470" y="102" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="470" y="115" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="500" y="78" width="12" height="52" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="554" y="78" width="12" height="52" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="482" y="96" width="102" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="533" y="107" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#1E3A8A">Upper Sub-BLK (1/2 WL)</text>
+
+  <!-- Central Isolation / Ud-CBL Cross-over &amp; Mid SL -->
+  <rect x="322" y="132" width="276" height="18" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="460" y="144" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.2" font-weight="700" fill="#0F172A">Shared Source / Ud-CBL Up-Down Crossed Interconnect</text>
+  <!-- Crossed vertical vias between center gap (x=450..470) -->
+  <line x1="455" y1="78" x2="465" y2="202" stroke="#DC2626" stroke-width="1.6"/>
+  <line x1="465" y1="78" x2="455" y2="202" stroke="#C2410C" stroke-width="1.6"/>
+
+  <!-- Lower Cell Array (split into Left 0.5x WL &amp; Right 0.5x WL) -->
+  <rect x="322" y="152" width="128" height="48" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="322" y="159" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="322" y="172" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="322" y="185" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="352" y="152" width="12" height="52" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="406" y="152" width="12" height="52" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="334" y="166" width="102" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="385" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#1E3A8A">Lower Sub-BLK (1/2 WL)</text>
+
+  <rect x="470" y="152" width="128" height="48" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="470" y="159" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="470" y="172" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="470" y="185" width="128" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.6"/>
+  <rect x="500" y="152" width="12" height="52" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="554" y="152" width="12" height="52" fill="#A7F3D0" stroke="#059669" stroke-width="0.9"/>
+  <rect x="482" y="166" width="102" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="533" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="700" fill="#1E3A8A">Lower Sub-BLK (1/2 WL)</text>
+
+  <!-- Lower BL (Bottom) -->
+  <rect x="322" y="202" width="276" height="13" fill="#FDBA74" stroke="#C2410C" stroke-width="1.1"/>
+  <text x="460" y="212" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" fill="#7C2D12">Lower Bit Line (Bottom Ud-CBL)</text>
+
+  <!-- Benefit Pills -->
+  <rect x="318" y="222" width="90" height="24" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="0.9"/>
+  <text x="363" y="237" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" fill="#065F46">1/2 WL Length</text>
+  <rect x="415" y="222" width="90" height="24" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="0.9"/>
+  <text x="460" y="237" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" fill="#065F46">1/2 BLK Size</text>
+  <rect x="512" y="222" width="92" height="24" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="0.9"/>
+  <text x="558" y="237" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" fill="#065F46">Higher I_cell</text>
+</svg>
