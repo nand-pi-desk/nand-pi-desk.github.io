@@ -1,24 +1,24 @@
 export const SITE_TITLE = 'NAND PI Notes';
 export const SITE_SUBTITLE = 'Process Integration, Device Physics & 3D Memory Architecture';
 export const SITE_DESCRIPTION =
-  'Independent engineering notes analyzing public semiconductor conference proceedings (IEEE IEDM, VLSI, IMW, IRPS), open patents, and industry shifts from a process integration & device architecture perspective.';
+  'Independent engineering notes analyzing public semiconductor conference proceedings (IEEE IEDM, VLSI, IMW, IRPS, ISSCC, IITC, ESSERC, SISC), open patents, and global NAND industry shifts from a process integration & device architecture perspective.';
 export const SITE_URL = 'https://nand-pi-desk.github.io';
 
 export const CATEGORIES = [
   {
     id: 'Patents',
-    horizon: 'Far Future (3–7+ yrs)',
-    subtitle: 'Early architectural IP & structural patent disclosures',
+    horizon: 'Far Future (3–7+ yrs · Planned)',
+    subtitle: 'Early architectural IP & structural patent disclosures (USPTO / EPO / WIPO)',
   },
   {
     id: 'Conferences',
     horizon: 'Near Future (1–3 yrs)',
-    subtitle: 'Silicon-proven R&D & unit-process breakthroughs (IEDM, VLSI, IMW, IRPS)',
+    subtitle: 'Silicon-proven R&D & unit-process breakthroughs (IEDM, VLSI, IMW, IRPS, ISSCC, IITC, ESSERC, SISC)',
   },
   {
     id: 'Industry',
     horizon: 'Present Pulse',
-    subtitle: 'Commercial production shifts, product ramps & market dynamics',
+    subtitle: 'Weekly 5-camp production shifts, CapEx/Fab ramps & market dynamics',
   },
 ] as const;
 
