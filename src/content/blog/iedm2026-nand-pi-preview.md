@@ -1,7 +1,7 @@
 ---
 title: "[Pre-IEDM 2026 Preview] 18 Key NAND Flash Papers Across 11 Categories & Deep-Dive into 8 Ferroelectric NAND Studies"
 description: "Pre-conference factual preview of 18 key NAND Flash presentations from the IEEE IEDM 2026 Official Technical Program (v3), organized across Part 1 (Cell, Device & Channel — 13 papers, including 8 Ferroelectric NAND studies) and Part 2 (Bonding, Architecture & Operation — 5 papers)."
-pubDate: 2026-12-05
+pubDate: 2026-12-05T10:05:00+09:00
 category: "Conferences"
 source: "IEEE IEDM 2026 (Program v3)"
 tags: ["IEDM2026", "3D-NAND", "FeNAND", "MILC", "Segmented-CT", "IGZO", "CBA", "HBF"]

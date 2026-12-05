@@ -1,7 +1,7 @@
 ---
 title: "[VLSI 2026 Review] 13 Key NAND Flash Papers Across 6 Categories — Cell & Device, Wafer Bonding, and Architecture & Block"
 description: "Factual technical review of 13 key NAND Flash presentations from the 2026 IEEE/JSAP Symposium on VLSI Technology & Circuits Official Program (Final v2), organized across Part 1 (Cell, Device & Channel — 7 papers, including 5 Ferroelectric studies), Part 2 (Bonding — 2 papers), and Part 3 (Architecture & Block — 4 papers)."
-pubDate: 2026-12-05
+pubDate: 2026-12-05T20:35:00+09:00
 category: "Conferences"
 source: "IEEE/JSAP VLSI 2026 (Program Final v2)"
 tags: ["VLSI2026", "3D-NAND", "Bonding", "MSA-CBA", "CMB", "FeFET", "MILC", "Segmented-CT", "Block"]
