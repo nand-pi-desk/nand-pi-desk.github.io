@@ -1,0 +1,147 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr-24-6-1-grn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-24-6-1-purp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="636" height="276" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="320" y="24" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">3D FeNAND Split Mask/Weight WL &amp; Sudoku-Like Expert Mapping</text>
+
+  <!-- Left Panel: 3D FeNAND String Architecture -->
+  <rect x="18" y="36" width="314" height="208" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="175" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">3D FeNAND Mask WL / Weight WL Series String</text>
+
+  <!-- Top BL bar -->
+  <rect x="112" y="58" width="196" height="14" rx="2" fill="#FDBA74" stroke="#C2410C" stroke-width="1.2"/>
+  <text x="210" y="69" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7C2D12">Bit Lines (BL0 ~ BL3)</text>
+
+  <!-- Mask WL Zone Background -->
+  <rect x="26" y="78" width="296" height="58" rx="4" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="32" y="92" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B21B6">Mask WL Tier</text>
+  <text x="32" y="105" font-family="sans-serif" font-size="8.5" fill="#6D28D9">(Multi-level Vt</text>
+  <text x="32" y="117" font-family="sans-serif" font-size="8.5" fill="#6D28D9">expert gating)</text>
+
+  <!-- Weight WL Zone Background -->
+  <rect x="26" y="142" width="296" height="72" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="32" y="158" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#065F46">Weight WL Tier</text>
+  <text x="32" y="171" font-family="sans-serif" font-size="8.5" fill="#047857">(Coprime-coded</text>
+  <text x="32" y="183" font-family="sans-serif" font-size="8.5" fill="#047857">Fe Δ-DAC drive)</text>
+
+  <!-- Vertical Strings S0..S3 -->
+  <!-- S0 (Active) -->
+  <rect x="128" y="72" width="12" height="144" fill="#CBD5E1" stroke="#059669" stroke-width="1.5"/>
+  <!-- S1 (Blocked) -->
+  <rect x="178" y="72" width="12" height="144" fill="#CBD5E1" stroke="#94A3B8" stroke-width="1"/>
+  <!-- S2 (Active) -->
+  <rect x="228" y="72" width="12" height="144" fill="#CBD5E1" stroke="#059669" stroke-width="1.5"/>
+  <!-- S3 (Blocked) -->
+  <rect x="278" y="72" width="12" height="144" fill="#CBD5E1" stroke="#94A3B8" stroke-width="1"/>
+
+  <!-- Mask WL Horizontal Bars -->
+  <rect x="114" y="84" width="192" height="14" rx="2" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1"/>
+  <rect x="114" y="106" width="192" height="14" rx="2" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1"/>
+
+  <!-- Gating Status Icons on Mask WLs -->
+  <circle cx="134" cy="91" r="4.5" fill="#059669"/>
+  <text x="134" y="94" text-anchor="middle" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">O</text>
+  <circle cx="184" cy="91" r="4.5" fill="#DC2626"/>
+  <text x="184" y="94" text-anchor="middle" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">X</text>
+  <circle cx="234" cy="113" r="4.5" fill="#059669"/>
+  <text x="234" y="116" text-anchor="middle" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">O</text>
+  <circle cx="284" cy="113" r="4.5" fill="#DC2626"/>
+  <text x="284" y="116" text-anchor="middle" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">X</text>
+
+  <!-- Weight WL Horizontal Bars -->
+  <rect x="114" y="150" width="192" height="14" rx="2" fill="#A7F3D0" stroke="#059669" stroke-width="1"/>
+  <rect x="114" y="172" width="192" height="14" rx="2" fill="#A7F3D0" stroke="#059669" stroke-width="1"/>
+  <rect x="114" y="194" width="192" height="14" rx="2" fill="#A7F3D0" stroke="#059669" stroke-width="1"/>
+
+  <!-- Active current flow arrows down S0 & S2 -->
+  <line x1="134" y1="126" x2="134" y2="212" stroke="#059669" stroke-width="2" marker-end="url(#arr-24-6-1-grn)"/>
+  <line x1="234" y1="126" x2="234" y2="212" stroke="#059669" stroke-width="2" marker-end="url(#arr-24-6-1-grn)"/>
+
+  <!-- Bottom CSL / ΔISC Readout -->
+  <rect x="112" y="218" width="196" height="18" rx="3" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.2"/>
+  <text x="210" y="231" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#854D0E">CSL &amp; Charge Δ-ISC Readout</text>
+
+  <!-- Right Panel: Sudoku-Like Expert Mapping -->
+  <rect x="342" y="36" width="280" height="208" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="482" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">Sudoku-Like MoE Expert Mapping</text>
+
+  <!-- Column headers -->
+  <text x="415" y="70" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#475569">Str 0</text>
+  <text x="463" y="70" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#475569">Str 1</text>
+  <text x="511" y="70" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#475569">Str 2</text>
+  <text x="559" y="70" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#475569">Str 3</text>
+
+  <!-- Row labels -->
+  <text x="384" y="92" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#475569">WL 0</text>
+  <text x="384" y="120" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#475569">WL 1</text>
+  <text x="384" y="148" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#475569">WL 2</text>
+  <text x="384" y="176" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#475569">WL 3</text>
+
+  <!-- 4x4 Sudoku Grid (E1 purple active, E3 green active, E2/E4 muted) -->
+  <!-- Row 0: E1, E2, E3, E4 -->
+  <rect x="393" y="76" width="44" height="24" rx="3" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="415" y="92" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B21B6">E1 ★</text>
+  <rect x="441" y="76" width="44" height="24" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="463" y="92" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">E2</text>
+  <rect x="489" y="76" width="44" height="24" rx="3" fill="#A7F3D0" stroke="#059669" stroke-width="1.5"/>
+  <text x="511" y="92" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#065F46">E3 ★</text>
+  <rect x="537" y="76" width="44" height="24" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="559" y="92" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">E4</text>
+
+  <!-- Row 1: E2, E3, E4, E1 -->
+  <rect x="393" y="104" width="44" height="24" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="415" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">E2</text>
+  <rect x="441" y="104" width="44" height="24" rx="3" fill="#A7F3D0" stroke="#059669" stroke-width="1.5"/>
+  <text x="463" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#065F46">E3 ★</text>
+  <rect x="489" y="104" width="44" height="24" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="511" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">E4</text>
+  <rect x="537" y="104" width="44" height="24" rx="3" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="559" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B21B6">E1 ★</text>
+
+  <!-- Row 2: E3, E4, E1, E2 -->
+  <rect x="393" y="132" width="44" height="24" rx="3" fill="#A7F3D0" stroke="#059669" stroke-width="1.5"/>
+  <text x="415" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#065F46">E3 ★</text>
+  <rect x="441" y="132" width="44" height="24" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="463" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">E4</text>
+  <rect x="489" y="132" width="44" height="24" rx="3" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="511" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B21B6">E1 ★</text>
+  <rect x="537" y="132" width="44" height="24" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="559" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">E2</text>
+
+  <!-- Row 3: E4, E1, E2, E3 -->
+  <rect x="393" y="160" width="44" height="24" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="415" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">E4</text>
+  <rect x="441" y="160" width="44" height="24" rx="3" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="463" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B21B6">E1 ★</text>
+  <rect x="489" y="160" width="44" height="24" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="511" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748B">E2</text>
+  <rect x="537" y="160" width="44" height="24" rx="3" fill="#A7F3D0" stroke="#059669" stroke-width="1.5"/>
+  <text x="559" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#065F46">E3 ★</text>
+
+  <!-- Explanation strip -->
+  <rect x="354" y="192" width="256" height="44" rx="4" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="482" y="208" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1D4ED8">Conflict-Free Sparse MoE (E1, E3)</text>
+  <text x="482" y="224" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#334155">WL-tier/string interleaving maximizes parallelism</text>
+
+  <!-- Legend -->
+  <rect x="26" y="255" width="11" height="9" rx="1" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="41" y="264" font-family="sans-serif" font-size="10" fill="#334155">Bit Line</text>
+
+  <rect x="104" y="255" width="11" height="9" rx="1" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1"/>
+  <text x="119" y="264" font-family="sans-serif" font-size="10" fill="#334155">Mask WL / Expert 1</text>
+
+  <rect x="242" y="255" width="11" height="9" rx="1" fill="#A7F3D0" stroke="#059669" stroke-width="1"/>
+  <text x="257" y="264" font-family="sans-serif" font-size="10" fill="#334155">Weight WL / Expert 3</text>
+
+  <rect x="394" y="255" width="11" height="9" rx="1" fill="#FEF08A" stroke="#CA8A04" stroke-width="1"/>
+  <text x="409" y="264" font-family="sans-serif" font-size="10" fill="#334155">Δ-ISC Readout</text>
+
+  <rect x="508" y="255" width="11" height="9" rx="1" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+  <text x="523" y="264" font-family="sans-serif" font-size="10" fill="#334155">FeNAND String</text>
+</svg>

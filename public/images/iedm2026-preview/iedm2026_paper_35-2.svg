@@ -1,0 +1,130 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr-red-35-2-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-blue-35-2-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-green-35-2-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="632" height="272" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="320" y="24" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">3D NAND Negative -5.2 V MW Placement &amp; Ultra-Low-Power Architecture</text>
+
+  <!-- Left Panel: Vth Distribution Shift -->
+  <rect x="18" y="36" width="348" height="210" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="192" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">TLC Vth Placement (Conventional vs. Optimized)</text>
+
+  <!-- Top Sub-plot: Conventional Positive MW -->
+  <text x="28" y="70" font-family="sans-serif" font-size="10" font-weight="700" fill="#64748B">Conventional (Positive-Shifted MW)</text>
+  <line x1="28" y1="126" x2="354" y2="126" stroke="#475569" stroke-width="1.2"/>
+  <line x1="196" y1="74" x2="196" y2="130" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="196" y="139" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#475569">0 V</text>
+  <!-- Conventional 8 TLC lobes (E near -1V, P1..P7 from +0.5V to +5.5V) -->
+  <path d="M 164 126 Q 173 92 182 126" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"/>
+  <path d="M 204 126 Q 211 94 218 126" fill="#FED7AA" stroke="#C2410C" stroke-width="1.1"/>
+  <path d="M 222 126 Q 229 94 236 126" fill="#FED7AA" stroke="#C2410C" stroke-width="1.1"/>
+  <path d="M 240 126 Q 247 94 254 126" fill="#FED7AA" stroke="#C2410C" stroke-width="1.1"/>
+  <path d="M 258 126 Q 265 94 272 126" fill="#FED7AA" stroke="#C2410C" stroke-width="1.1"/>
+  <path d="M 276 126 Q 283 94 290 126" fill="#FED7AA" stroke="#C2410C" stroke-width="1.1"/>
+  <path d="M 294 126 Q 301 94 308 126" fill="#FED7AA" stroke="#C2410C" stroke-width="1.1"/>
+  <path d="M 312 126 Q 319 94 326 126" fill="#FED7AA" stroke="#C2410C" stroke-width="1.1"/>
+  <text x="173" y="90" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#475569">E</text>
+  <text x="265" y="90" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#C2410C">P1 ~ P7 (High VREAD)</text>
+  <!-- High VPASS marker -->
+  <line x1="338" y1="84" x2="338" y2="126" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="338" y="80" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#DC2626">High VPASS</text>
+
+  <!-- Shift Arrow -->
+  <path d="M 245 142 C 210 156, 150 156, 120 164" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arr-green-35-2-1)"/>
+  <rect x="134" y="143" width="114" height="16" rx="3" fill="#ECFDF5" stroke="#059669" stroke-width="0.8"/>
+  <text x="191" y="154" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669">Shift to Negative MW</text>
+
+  <!-- Bottom Sub-plot: Optimized Negative MW centered at -5.2V -->
+  <text x="28" y="175" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669">Proposed (MW Center = -5.2 V)</text>
+  <line x1="28" y1="226" x2="354" y2="226" stroke="#475569" stroke-width="1.2"/>
+  <line x1="196" y1="178" x2="196" y2="230" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="196" y="240" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#475569">0 V</text>
+  <!-- 8 TLC lobes shifted to negative region around -5.2 V -->
+  <path d="M 38 226 Q 45 194 52 226" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <path d="M 56 226 Q 63 194 70 226" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <path d="M 74 226 Q 81 194 88 226" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <path d="M 92 226 Q 99 194 106 226" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <path d="M 110 226 Q 117 194 124 226" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <path d="M 128 226 Q 135 194 142 226" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <path d="M 146 226 Q 153 194 160 226" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <path d="M 164 226 Q 171 194 178 226" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <line x1="108" y1="184" x2="108" y2="230" stroke="#059669" stroke-width="1.3" stroke-dasharray="2,2"/>
+  <text x="108" y="240" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669">-5.2 V (Center)</text>
+  <!-- Low VPASS=1V marker -->
+  <line x1="216" y1="186" x2="216" y2="226" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="262" y="198" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563EB">VPASS = 1 V</text>
+  <text x="278" y="212" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#334155">(PGM-inhibit self-boosting)</text>
+
+  <!-- Right Panel: 3D NAND Cell Stack & Energy Savings KPI -->
+  <rect x="378" y="36" width="244" height="210" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="500" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">3D NAND Gate Stack &amp; Energy Saving</text>
+
+  <!-- Vertical 3D NAND Gate Stack Cross-section -->
+  <!-- Core Filler -->
+  <rect x="394" y="64" width="20" height="96" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1"/>
+  <text x="404" y="114" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#64748B" transform="rotate(-90 404 114)">Core Ox</text>
+  <!-- Poly-Si Channel -->
+  <rect x="414" y="64" width="22" height="96" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"/>
+  <text x="425" y="114" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#1E293B" transform="rotate(-90 425 114)">Poly-Si Ch</text>
+  <!-- Tunnel Oxide -->
+  <rect x="436" y="64" width="14" height="96" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="443" y="114" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#1D4ED8" transform="rotate(-90 443 114)">T-Ox</text>
+  <!-- Charge Trap Layer (SiN) -->
+  <rect x="450" y="64" width="18" height="96" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <text x="459" y="114" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#065F46" transform="rotate(-90 459 114)">CTL</text>
+  <!-- Positive hole/net positive charge for -5.2V shift -->
+  <circle cx="459" cy="86" r="4" fill="#DC2626"/>
+  <text x="459" y="89" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">+</text>
+  <circle cx="459" cy="140" r="4" fill="#DC2626"/>
+  <text x="459" y="143" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">+</text>
+  <!-- Blocking Oxide -->
+  <rect x="468" y="64" width="14" height="96" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="475" y="114" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#1D4ED8" transform="rotate(-90 475 114)">B-Ox</text>
+  <!-- Metal WLs & ILD -->
+  <rect x="482" y="64" width="52" height="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <rect x="482" y="80" width="52" height="24" fill="#FDBA74" stroke="#C2410C" stroke-width="1.2"/>
+  <text x="508" y="96" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#7C2D12">WL (1V)</text>
+  <rect x="482" y="104" width="52" height="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <rect x="482" y="120" width="52" height="24" fill="#FDBA74" stroke="#C2410C" stroke-width="1.2"/>
+  <text x="508" y="136" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#7C2D12">WL (Read)</text>
+  <rect x="482" y="144" width="52" height="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+
+  <!-- Charge dynamics note -->
+  <rect x="540" y="68" width="74" height="88" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="577" y="84" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0F172A">Gate-Stack</text>
+  <text x="577" y="96" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0F172A">Charge Dyn.</text>
+  <text x="577" y="114" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#334155">Negative MW</text>
+  <text x="577" y="126" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#334155">minimizes WL</text>
+  <text x="577" y="138" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#334155">swing voltage</text>
+
+  <!-- KPI Summary Boxes -->
+  <rect x="390" y="170" width="106" height="66" rx="5" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+  <text x="443" y="186" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#065F46">ISPP Energy</text>
+  <text x="443" y="210" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#059669">-97%</text>
+  <text x="443" y="227" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#065F46">Minimal HV charging</text>
+
+  <rect x="506" y="170" width="106" height="66" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="559" y="186" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E40AF">READ Energy</text>
+  <text x="559" y="210" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#2563EB">-96%</text>
+  <text x="559" y="227" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#1E40AF">Via −5.2 V MW shift</text>
+
+  <!-- Bottom Legend -->
+  <rect x="28" y="255" width="10" height="10" fill="#CBD5E1" stroke="#475569"/>
+  <text x="42" y="264" font-family="sans-serif" font-size="10" fill="#334155">Poly-Si Ch.</text>
+  <rect x="118" y="255" width="10" height="10" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="132" y="264" font-family="sans-serif" font-size="10" fill="#334155">Tunnel/Block Ox</text>
+  <rect x="228" y="255" width="10" height="10" fill="#A7F3D0" stroke="#059669"/>
+  <text x="242" y="264" font-family="sans-serif" font-size="10" fill="#334155">CTL (SiN) / Opt. MW</text>
+  <rect x="358" y="255" width="10" height="10" fill="#FDBA74" stroke="#C2410C"/>
+  <text x="372" y="264" font-family="sans-serif" font-size="10" fill="#334155">Metal WL / Conv. MW</text>
+  <circle cx="496" cy="260" r="4" fill="#DC2626"/>
+  <text x="505" y="264" font-family="sans-serif" font-size="10" fill="#334155">Hole / Pos. Charge (+)</text>
+</svg>

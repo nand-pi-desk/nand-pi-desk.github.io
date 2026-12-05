@@ -1,0 +1,122 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr-purple-32-5-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arr-green-32-5-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-blue-32-5-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="636" height="276" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="20" y="24" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">Low-VPASS Oxide-Channel Ferroelectric 3D NAND (LVP FeNAND) Cell &amp; String</text>
+
+  <!-- Left Panel: Vertical LVP FeNAND Cross-Section -->
+  <rect x="18" y="36" width="290" height="206" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="28" y="52" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">LVP FeNAND Vertical Channel Cross-Section</text>
+
+  <!-- Substrate / CSL -->
+  <rect x="30" y="220" width="266" height="16" fill="#94A3B8" stroke="#475569" stroke-width="1"/>
+  <text x="163" y="231" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#FFFFFF">Source Line / Bottom Contact</text>
+
+  <!-- ILD background -->
+  <rect x="36" y="64" width="76" height="156" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <rect x="204" y="64" width="76" height="156" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+
+  <!-- Metal Wordlines -->
+  <!-- WL n+1 (Low VPASS) -->
+  <rect x="36" y="72" width="76" height="28" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="204" y="72" width="76" height="28" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="74" y="84" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7C2D12">WL n+1</text>
+  <text x="74" y="96" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669">Low V_PASS</text>
+
+  <!-- WL n (Selected) -->
+  <rect x="36" y="124" width="76" height="30" fill="#FDBA74" stroke="#DC2626" stroke-width="1.5"/>
+  <rect x="204" y="124" width="76" height="30" fill="#FDBA74" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="74" y="137" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#991B1B">WL n (Sel.)</text>
+  <text x="74" y="149" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#DC2626">V_PGM / V_READ</text>
+
+  <!-- WL n-1 (Low VPASS) -->
+  <rect x="36" y="178" width="76" height="28" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="204" y="178" width="76" height="28" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="74" y="190" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7C2D12">WL n-1</text>
+  <text x="74" y="202" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669">Low V_PASS</text>
+
+  <!-- Ferroelectric FE Layer -->
+  <rect x="112" y="64" width="14" height="156" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1"/>
+  <rect x="190" y="64" width="14" height="156" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1"/>
+  <!-- Polarization Arrows inside FE -->
+  <line x1="114" y1="139" x2="124" y2="139" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arr-purple-32-5-1)"/>
+  <line x1="202" y1="139" x2="192" y2="139" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arr-purple-32-5-1)"/>
+  <line x1="124" y1="86" x2="114" y2="86" stroke="#7C3AED" stroke-width="1.4" marker-end="url(#arr-purple-32-5-1)"/>
+  <line x1="192" y1="86" x2="202" y2="86" stroke="#7C3AED" stroke-width="1.4" marker-end="url(#arr-purple-32-5-1)"/>
+
+  <!-- Thin Interfacial Oxide -->
+  <rect x="126" y="64" width="5" height="156" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.6"/>
+  <rect x="185" y="64" width="5" height="156" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.6"/>
+
+  <!-- Oxide Semiconductor Channel (IGZO / InOx) -->
+  <rect x="131" y="64" width="12" height="156" fill="#FEF08A" stroke="#CA8A04" stroke-width="1"/>
+  <rect x="173" y="64" width="12" height="156" fill="#FEF08A" stroke="#CA8A04" stroke-width="1"/>
+
+  <!-- Core Oxide -->
+  <rect x="143" y="64" width="30" height="156" fill="#F8FAFC" stroke="#64748B" stroke-width="0.8"/>
+  <text x="158" y="142" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#475569" transform="rotate(-90 158 142)">Core Oxide</text>
+
+  <!-- Callouts on Right Side of Left Panel -->
+  <text x="242" y="86" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7C3AED">FE Layer</text>
+  <text x="242" y="141" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#A16207">Oxide Channel</text>
+  <text x="242" y="195" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#1E40AF">Pol. Switching</text>
+
+  <!-- Right Panel: Low-VPASS Advantage & FE-Oxide Coupling -->
+  <rect x="320" y="36" width="302" height="206" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="330" y="52" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">Low-VPASS Advantage &amp; FE-Oxide Coupling</text>
+
+  <!-- Sub-box 1: VPASS Bias Comparison -->
+  <rect x="330" y="62" width="282" height="82" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="340" y="76" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#334155">Unselected WL Pass Voltage (V_PASS) Comparison</text>
+
+  <!-- Conv NAND High VPASS bar -->
+  <text x="340" y="98" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#475569">Conv. 3D NAND</text>
+  <rect x="424" y="87" width="166" height="16" rx="3" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="507" y="98" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B91C1C">High V_PASS (Power/Disturb ↑)</text>
+
+  <!-- LVP FeNAND Low VPASS bar -->
+  <text x="340" y="126" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669">LVP FeNAND</text>
+  <rect x="424" y="115" width="66" height="16" rx="3" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <text x="457" y="126" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#065F46">Low V_PASS</text>
+
+  <!-- Savings Arrow -->
+  <line x1="576" y1="123" x2="496" y2="123" stroke="#059669" stroke-width="1.8" marker-end="url(#arr-green-32-5-1)"/>
+  <text x="554" y="117" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669">Major Power Saving</text>
+
+  <!-- Sub-box 2: Oxide Channel + FE Coupling -->
+  <rect x="330" y="152" width="282" height="82" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="340" y="167" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E40AF">FE Polarization &amp; Oxide-Channel Operation</text>
+
+  <rect x="342" y="176" width="84" height="48" rx="4" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1"/>
+  <text x="384" y="194" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#5B21B6">Ferroelectric</text>
+  <text x="384" y="208" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#6D28D9">Low-V switching</text>
+  <text x="384" y="219" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#6D28D9">Fast, low-power</text>
+
+  <line x1="428" y1="200" x2="452" y2="200" stroke="#2563EB" stroke-width="1.8" marker-end="url(#arr-blue-32-5-1)"/>
+
+  <rect x="456" y="176" width="146" height="48" rx="4" fill="#FEF08A" stroke="#CA8A04" stroke-width="1"/>
+  <text x="529" y="194" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#854D0E">Oxide Channel (n-type)</text>
+  <text x="529" y="208" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#713F12">Ultra-low leakage; low-V_PASS ON</text>
+  <text x="529" y="219" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#DC2626">Array erase/inhibit challenges</text>
+
+  <!-- Legend -->
+  <rect x="20" y="255" width="12" height="9" fill="#FDBA74" stroke="#C2410C" stroke-width="0.8"/>
+  <text x="36" y="264" font-family="sans-serif" font-size="10" fill="#334155">Metal WL</text>
+  <rect x="96" y="255" width="12" height="9" fill="#DDD6FE" stroke="#7C3AED" stroke-width="0.8"/>
+  <text x="112" y="264" font-family="sans-serif" font-size="10" fill="#334155">Ferroelectric (FE)</text>
+  <rect x="202" y="255" width="12" height="9" fill="#FEF08A" stroke="#CA8A04" stroke-width="0.8"/>
+  <text x="218" y="264" font-family="sans-serif" font-size="10" fill="#334155">Oxide Channel</text>
+  <rect x="328" y="255" width="12" height="9" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <text x="344" y="264" font-family="sans-serif" font-size="10" fill="#334155">Oxide / ILD</text>
+  <rect x="418" y="255" width="12" height="9" fill="#A7F3D0" stroke="#059669" stroke-width="0.8"/>
+  <text x="434" y="264" font-family="sans-serif" font-size="10" fill="#059669">Low-VPASS Low Power</text>
+</svg>

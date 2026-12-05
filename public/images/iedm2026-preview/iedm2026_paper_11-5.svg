@@ -1,0 +1,128 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr-11-5-1-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-11-5-1-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="636" height="276" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="320" y="24" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">30 nm Z-Pitch ASD Isolated CTL · Wrap-Around High-k · Airgap Structure</text>
+
+  <!-- Left Panel: Conv. Continuous CTL -->
+  <rect x="18" y="38" width="234" height="206" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="135" y="54" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">Conv. Continuous CTL</text>
+
+  <!-- Inter-WL Oxide background -->
+  <rect x="32" y="64" width="110" height="148" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <!-- 3 Metal WLs -->
+  <rect x="32" y="70" width="76" height="28" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="70" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7C2D12">WL n+1</text>
+  <rect x="32" y="122" width="76" height="28" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="70" y="140" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7C2D12">WL n</text>
+  <rect x="32" y="174" width="76" height="28" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="70" y="192" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7C2D12">WL n-1</text>
+
+  <!-- Blocking Ox -->
+  <rect x="108" y="64" width="10" height="148" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <!-- Continuous SiN CTL -->
+  <rect x="118" y="64" width="16" height="148" fill="#A7F3D0" stroke="#059669" stroke-width="1"/>
+  <!-- Tunnel Ox -->
+  <rect x="134" y="64" width="10" height="148" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <!-- Poly-Si Channel -->
+  <rect x="144" y="64" width="22" height="148" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+  <text x="155" y="140" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#1E293B" transform="rotate(-90 155 140)">Poly-Si Ch.</text>
+
+  <!-- Lateral Charge Loss Arrows -->
+  <line x1="126" y1="126" x2="126" y2="96" stroke="#DC2626" stroke-width="1.8" marker-end="url(#arr-11-5-1-red)"/>
+  <line x1="126" y1="146" x2="126" y2="176" stroke="#DC2626" stroke-width="1.8" marker-end="url(#arr-11-5-1-red)"/>
+  <circle cx="126" cy="136" r="4" fill="#DC2626"/>
+
+  <!-- Problem Callout -->
+  <text x="174" y="102" font-family="sans-serif" font-size="9" font-weight="700" fill="#DC2626">Lateral Spread</text>
+  <text x="174" y="114" font-family="sans-serif" font-size="8.5" fill="#DC2626">(Lateral Loss)</text>
+  <text x="174" y="156" font-family="sans-serif" font-size="9" font-weight="700" fill="#DC2626">Severe Coupling</text>
+  <text x="174" y="168" font-family="sans-serif" font-size="8.5" fill="#DC2626">(Worse NIBL)</text>
+  <text x="135" y="232" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#DC2626">Continuous SiN CTL → Poor Retention</text>
+
+  <!-- Right Panel: Proposed ASD-CTC + Wrap-around Hk + Airgap -->
+  <rect x="266" y="38" width="356" height="206" rx="6" fill="#F8FAFC" stroke="#059669" stroke-width="1.2"/>
+  <text x="444" y="54" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#065F46">Proposed: ASD-CTC + Wrap-around Hk + Airgap (30 nm Z-pitch)</text>
+
+  <!-- Z-pitch dimension marker -->
+  <line x1="286" y1="84" x2="286" y2="136" stroke="#DC2626" stroke-width="1.4" marker-start="url(#arr-11-5-1-red)" marker-end="url(#arr-11-5-1-red)"/>
+  <text x="278" y="113" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#DC2626" transform="rotate(-90 278 113)">30 nm</text>
+
+  <!-- Inter-WL Oxide background -->
+  <rect x="300" y="64" width="128" height="148" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+
+  <!-- 3 Cells with Wrap-around High-k Liner + Metal WL -->
+  <!-- Cell n+1 -->
+  <rect x="300" y="68" width="90" height="32" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.2"/>
+  <rect x="300" y="73" width="84" height="22" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="342" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7C2D12">WL n+1</text>
+
+  <!-- Cell n -->
+  <rect x="300" y="120" width="90" height="32" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.2"/>
+  <rect x="300" y="125" width="84" height="22" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="342" y="140" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7C2D12">WL n</text>
+
+  <!-- Cell n-1 -->
+  <rect x="300" y="172" width="90" height="32" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.2"/>
+  <rect x="300" y="177" width="84" height="22" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="342" y="192" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7C2D12">WL n-1</text>
+
+  <!-- Discrete Self-Aligned ASD SiN CTL pockets -->
+  <rect x="394" y="71" width="18" height="26" rx="2" fill="#A7F3D0" stroke="#059669" stroke-width="1.3"/>
+  <rect x="394" y="123" width="18" height="26" rx="2" fill="#A7F3D0" stroke="#059669" stroke-width="1.3"/>
+  <rect x="394" y="175" width="18" height="26" rx="2" fill="#A7F3D0" stroke="#059669" stroke-width="1.3"/>
+
+  <!-- Local Airgaps (AG) between adjacent CTLs -->
+  <rect x="394" y="101" width="18" height="18" rx="3" fill="#F8FAFC" stroke="#64748B" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="403" y="113" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#475569">AG</text>
+  <rect x="394" y="153" width="18" height="18" rx="3" fill="#F8FAFC" stroke="#64748B" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="403" y="165" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#475569">AG</text>
+
+  <!-- Tunnel Oxide -->
+  <rect x="414" y="64" width="12" height="148" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.9"/>
+  <!-- Poly-Si Channel -->
+  <rect x="426" y="64" width="24" height="148" fill="#CBD5E1" stroke="#475569" stroke-width="1.1"/>
+  <text x="438" y="140" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#1E293B" transform="rotate(-90 438 140)">Poly-Si Ch.</text>
+
+  <!-- Leader lines & Right Callouts -->
+  <line x1="388" y1="70" x2="466" y2="76" stroke="#7C3AED" stroke-width="1"/>
+  <rect x="466" y="64" width="146" height="30" rx="4" fill="#F5F3FF" stroke="#7C3AED" stroke-width="0.9"/>
+  <text x="539" y="77" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#5B21B6">Wrap-around High-k Liner</text>
+  <text x="539" y="89" text-anchor="middle" font-family="sans-serif" font-size="8.2" fill="#5B21B6">Restores isolated CTL PGM eff.</text>
+
+  <line x1="412" y1="110" x2="466" y2="114" stroke="#64748B" stroke-width="1"/>
+  <rect x="466" y="100" width="146" height="30" rx="4" fill="#FFFFFF" stroke="#64748B" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="539" y="113" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#334155">Local Airgap (AG)</text>
+  <text x="539" y="125" text-anchor="middle" font-family="sans-serif" font-size="8.2" fill="#475569">Suppresses adjacent-cell NIBL</text>
+
+  <line x1="412" y1="138" x2="466" y2="152" stroke="#059669" stroke-width="1"/>
+  <rect x="466" y="138" width="146" height="32" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1"/>
+  <text x="539" y="151" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#065F46">Isolated ASD SiN CTL</text>
+  <text x="539" y="163" text-anchor="middle" font-family="sans-serif" font-size="8.2" fill="#065F46">Full isolation &amp; t_CTL → Ret. ↑</text>
+
+  <rect x="466" y="178" width="146" height="30" rx="4" fill="#EFF6FF" stroke="#2563EB" stroke-width="0.9"/>
+  <text x="539" y="191" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#1E40AF">Tunnel Ox / Poly-Si Ch.</text>
+  <text x="539" y="203" text-anchor="middle" font-family="sans-serif" font-size="8.2" fill="#1E40AF">Retention ↑ · Interference ↓</text>
+
+  <text x="444" y="232" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669">Full CTL Isolation + Restored PGM Eff. + Reduced NIBL</text>
+
+  <!-- Legend -->
+  <rect x="24" y="254" width="12" height="10" fill="#FDBA74" stroke="#C2410C" stroke-width="0.8"/>
+  <text x="40" y="263" font-family="sans-serif" font-size="10" fill="#334155">Metal WL</text>
+  <rect x="102" y="254" width="12" height="10" fill="#A7F3D0" stroke="#059669" stroke-width="0.8"/>
+  <text x="118" y="263" font-family="sans-serif" font-size="10" fill="#334155">SiN CTL</text>
+  <rect x="174" y="254" width="12" height="10" fill="#DDD6FE" stroke="#7C3AED" stroke-width="0.8"/>
+  <text x="190" y="263" font-family="sans-serif" font-size="10" fill="#334155">Wrap-around High-k</text>
+  <rect x="304" y="254" width="12" height="10" fill="#F8FAFC" stroke="#64748B" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="320" y="263" font-family="sans-serif" font-size="10" fill="#334155">Airgap (AG)</text>
+  <rect x="394" y="254" width="12" height="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <text x="410" y="263" font-family="sans-serif" font-size="10" fill="#334155">Oxide</text>
+  <rect x="458" y="254" width="12" height="10" fill="#CBD5E1" stroke="#475569" stroke-width="0.8"/>
+  <text x="474" y="263" font-family="sans-serif" font-size="10" fill="#334155">Poly-Si Ch.</text>
+</svg>

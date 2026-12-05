@@ -1,0 +1,121 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr-1-2-1-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-1-2-1-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="636" height="276" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="320" y="24" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">CBA Wafer Bonding Architecture &amp; Memory-Specific HKMG · RMG · FinFET Periphery</text>
+
+  <!-- Left Panel: CBA Wafer Bonding -->
+  <rect x="18" y="38" width="292" height="206" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="164" y="54" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">CBA (Cell-on-Peri) Wafer Bonding</text>
+
+  <!-- Cell Wafer -->
+  <rect x="30" y="64" width="176" height="68" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <!-- 3D NAND WL Stack -->
+  <rect x="34" y="70" width="168" height="8" fill="#FDBA74" stroke="#C2410C" stroke-width="0.8"/>
+  <rect x="34" y="84" width="168" height="8" fill="#FDBA74" stroke="#C2410C" stroke-width="0.8"/>
+  <rect x="34" y="98" width="168" height="8" fill="#FDBA74" stroke="#C2410C" stroke-width="0.8"/>
+  <rect x="34" y="112" width="168" height="8" fill="#FDBA74" stroke="#C2410C" stroke-width="0.8"/>
+  <!-- Vertical Channel Holes -->
+  <rect x="58" y="66" width="12" height="62" fill="#A7F3D0" stroke="#059669" stroke-width="0.8"/>
+  <rect x="61" y="66" width="6" height="62" fill="#CBD5E1" stroke="#475569" stroke-width="0.6"/>
+  <rect x="112" y="66" width="12" height="62" fill="#A7F3D0" stroke="#059669" stroke-width="0.8"/>
+  <rect x="115" y="66" width="6" height="62" fill="#CBD5E1" stroke="#475569" stroke-width="0.6"/>
+  <rect x="166" y="66" width="12" height="62" fill="#A7F3D0" stroke="#059669" stroke-width="0.8"/>
+  <rect x="169" y="66" width="6" height="62" fill="#CBD5E1" stroke="#475569" stroke-width="0.6"/>
+
+  <!-- Cell Wafer Label -->
+  <text x="214" y="86" font-family="sans-serif" font-size="10" font-weight="700" fill="#0F172A">Cell Wafer</text>
+  <text x="214" y="99" font-family="sans-serif" font-size="9.5" fill="#475569">(Memory</text>
+  <text x="214" y="111" font-family="sans-serif" font-size="9.5" fill="#475569">Array)</text>
+
+  <!-- Bonding Interface -->
+  <rect x="30" y="132" width="176" height="22" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <line x1="30" y1="143" x2="206" y2="143" stroke="#DC2626" stroke-width="1" stroke-dasharray="4,2"/>
+  <!-- Wafer Hybrid Pads -->
+  <rect x="54" y="135" width="20" height="8" fill="#FCA5A5" stroke="#DC2626" stroke-width="1"/>
+  <rect x="54" y="143" width="20" height="8" fill="#FCA5A5" stroke="#DC2626" stroke-width="1"/>
+  <rect x="108" y="135" width="20" height="8" fill="#FCA5A5" stroke="#DC2626" stroke-width="1"/>
+  <rect x="108" y="143" width="20" height="8" fill="#FCA5A5" stroke="#DC2626" stroke-width="1"/>
+  <rect x="162" y="135" width="20" height="8" fill="#FCA5A5" stroke="#DC2626" stroke-width="1"/>
+  <rect x="162" y="143" width="20" height="8" fill="#FCA5A5" stroke="#DC2626" stroke-width="1"/>
+  <text x="214" y="141" font-family="sans-serif" font-size="10" font-weight="700" fill="#DC2626">Wafer</text>
+  <text x="214" y="153" font-family="sans-serif" font-size="9.5" fill="#DC2626">Bonding</text>
+
+  <!-- Peri Wafer -->
+  <rect x="30" y="154" width="176" height="58" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <!-- BEOL Metal -->
+  <rect x="46" y="162" width="144" height="6" fill="#FDBA74" stroke="#C2410C" stroke-width="0.8"/>
+  <line x1="64" y1="151" x2="64" y2="162" stroke="#C2410C" stroke-width="2"/>
+  <line x1="118" y1="151" x2="118" y2="162" stroke="#C2410C" stroke-width="2"/>
+  <line x1="172" y1="151" x2="172" y2="162" stroke="#C2410C" stroke-width="2"/>
+  <!-- Peri Transistors -->
+  <rect x="48" y="186" width="28" height="22" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="104" y="186" width="28" height="22" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="158" y="186" width="28" height="22" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="44" y="180" width="94" height="32" rx="3" fill="none" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <!-- Si Substrate -->
+  <rect x="30" y="212" width="176" height="22" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+  <text x="118" y="227" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="600" fill="#1E293B">Peri Si Substrate</text>
+
+  <text x="214" y="180" font-family="sans-serif" font-size="10" font-weight="700" fill="#0F172A">Peri Wafer</text>
+  <text x="214" y="193" font-family="sans-serif" font-size="9.5" fill="#475569">(HV / LV</text>
+  <text x="214" y="205" font-family="sans-serif" font-size="9.5" fill="#475569">CMOS)</text>
+
+  <!-- Zoom arrow -->
+  <line x1="312" y1="142" x2="334" y2="142" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-1-2-1-red)"/>
+
+  <!-- Right Panel: Memory-Specific HKMG/RMG/FinFET -->
+  <rect x="340" y="38" width="282" height="206" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="481" y="54" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">Memory-Specific HKMG · RMG · FinFET</text>
+
+  <!-- FinFET Cross-Section -->
+  <rect x="354" y="182" width="146" height="28" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+  <text x="427" y="200" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1E293B">Si Sub (STI / Well)</text>
+  <!-- STI Oxide -->
+  <rect x="354" y="160" width="44" height="22" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="456" y="160" width="44" height="22" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <!-- RMG Metal Gate wrapping Fin -->
+  <path d="M 374 160 L 374 86 L 480 86 L 480 160 L 456 160 L 456 106 L 398 106 L 398 160 Z" fill="#FDBA74" stroke="#C2410C" stroke-width="1.2"/>
+  <text x="427" y="99" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7C2D12">RMG Metal Gate</text>
+  <!-- High-k Dielectric Liner -->
+  <path d="M 398 160 L 398 106 L 456 106 L 456 160 L 446 160 L 446 116 L 408 116 L 408 160 Z" fill="#A7F3D0" stroke="#059669" stroke-width="1"/>
+  <!-- Si Fin -->
+  <rect x="408" y="116" width="38" height="66" fill="#94A3B8" stroke="#475569" stroke-width="1.2"/>
+  <text x="427" y="152" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0F172A">Si Fin</text>
+
+  <!-- High-k leader -->
+  <line x1="403" y1="111" x2="362" y2="75" stroke="#059669" stroke-width="1"/>
+  <text x="354" y="72" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669">High-k (HKMG)</text>
+
+  <!-- 4 Memory Constraints Box -->
+  <rect x="510" y="66" width="104" height="144" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="562" y="81" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#DC2626">Memory Constraints</text>
+  <rect x="516" y="88" width="92" height="24" rx="3" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="0.8"/>
+  <text x="562" y="103" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#991B1B">HV Operation</text>
+  <rect x="516" y="118" width="92" height="24" rx="3" fill="#EFF6FF" stroke="#93C5FD" stroke-width="0.8"/>
+  <text x="562" y="133" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#1E40AF">Pitch-Limited</text>
+  <rect x="516" y="148" width="92" height="24" rx="3" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="0.8"/>
+  <text x="562" y="163" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#065F46">Low Leak · Rel.</text>
+  <rect x="516" y="178" width="92" height="24" rx="3" fill="#FFF7ED" stroke="#FDBA74" stroke-width="0.8"/>
+  <text x="562" y="193" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#9A3412">3D/HBM Thermal</text>
+
+  <text x="481" y="232" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="600" fill="#2563EB">Independent Cell/Peri Opt. &amp; High-Density Bonding</text>
+
+  <!-- Legend -->
+  <rect x="26" y="254" width="12" height="10" fill="#CBD5E1" stroke="#475569" stroke-width="0.8"/>
+  <text x="42" y="263" font-family="sans-serif" font-size="10" fill="#334155">Si / Fin</text>
+  <rect x="96" y="254" width="12" height="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <text x="112" y="263" font-family="sans-serif" font-size="10" fill="#334155">Oxide / ILD</text>
+  <rect x="186" y="254" width="12" height="10" fill="#FDBA74" stroke="#C2410C" stroke-width="0.8"/>
+  <text x="202" y="263" font-family="sans-serif" font-size="10" fill="#334155">Metal WL / RMG</text>
+  <rect x="304" y="254" width="12" height="10" fill="#FCA5A5" stroke="#DC2626" stroke-width="0.8"/>
+  <text x="320" y="263" font-family="sans-serif" font-size="10" fill="#334155">Wafer Bonding</text>
+  <rect x="420" y="254" width="12" height="10" fill="#A7F3D0" stroke="#059669" stroke-width="0.8"/>
+  <text x="436" y="263" font-family="sans-serif" font-size="10" fill="#334155">High-k / CTL</text>
+</svg>

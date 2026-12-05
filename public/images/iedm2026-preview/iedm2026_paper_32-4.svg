@@ -1,0 +1,114 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr-32-4-1-purp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arr-32-4-1-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-32-4-1-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="636" height="276" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="320" y="24" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">2D monolayer MoS₂ FeNAND Cross-Section &amp; Id-Vg for Extreme 3D Scaling</text>
+
+  <!-- Left Panel: 2D MoS2 FeNAND Cross-Section -->
+  <rect x="18" y="36" width="302" height="208" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="169" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">2D monolayer MoS₂ FeNAND Cross-Section</text>
+
+  <!-- Source / Drain Metal Contacts -->
+  <rect x="40" y="72" width="44" height="36" fill="#FED7AA" stroke="#C2410C" stroke-width="1.2"/>
+  <text x="62" y="94" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#7C2D12">Source</text>
+  <rect x="254" y="72" width="44" height="36" fill="#FED7AA" stroke="#C2410C" stroke-width="1.2"/>
+  <text x="276" y="94" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#7C2D12">Drain</text>
+
+  <!-- Top Passivation / ILD between S/D -->
+  <rect x="84" y="76" width="170" height="24" fill="#F8FAFC" stroke="#94A3B8" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="169" y="92" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#BE185D">Unipolar Ch. (e⁻ Accum./Depl.)</text>
+
+  <!-- Ultra-thin Monolayer 2D MoS2 Channel -->
+  <rect x="40" y="100" width="258" height="10" fill="#FBCFE8" stroke="#DB2777" stroke-width="1.5"/>
+  <!-- Atomic dots inside MoS2 -->
+  <circle cx="96" cy="105" r="2" fill="#DB2777"/>
+  <circle cx="116" cy="105" r="2" fill="#DB2777"/>
+  <circle cx="136" cy="105" r="2" fill="#DB2777"/>
+  <circle cx="156" cy="105" r="2" fill="#DB2777"/>
+  <circle cx="176" cy="105" r="2" fill="#DB2777"/>
+  <circle cx="196" cy="105" r="2" fill="#DB2777"/>
+  <circle cx="216" cy="105" r="2" fill="#DB2777"/>
+  <circle cx="236" cy="105" r="2" fill="#DB2777"/>
+
+  <!-- Interlayer Oxide -->
+  <rect x="40" y="110" width="258" height="14" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="169" y="121" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#1D4ED8">Interlayer (IL)</text>
+
+  <!-- Ferroelectric FE Layer -->
+  <rect x="40" y="124" width="258" height="32" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.3"/>
+  <text x="169" y="144" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B21B6">Ferroelectric (FE)</text>
+  <!-- Polarization arrows -->
+  <line x1="78" y1="150" x2="78" y2="130" stroke="#7C3AED" stroke-width="1.8" marker-end="url(#arr-32-4-1-purp)"/>
+  <line x1="260" y1="130" x2="260" y2="150" stroke="#7C3AED" stroke-width="1.8" marker-end="url(#arr-32-4-1-purp)"/>
+
+  <!-- Bottom Metal Gate / WL -->
+  <rect x="40" y="156" width="258" height="22" fill="#FDBA74" stroke="#C2410C" stroke-width="1.2"/>
+  <text x="169" y="171" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#7C2D12">Metal Gate / Word Line (WL)</text>
+
+  <!-- Substrate -->
+  <rect x="40" y="178" width="258" height="14" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+  <text x="169" y="189" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#334155">Si Substrate / 3D Stack Base</text>
+
+  <!-- Scaling advantage box -->
+  <rect x="30" y="200" width="278" height="36" rx="4" fill="#FDF2F8" stroke="#DB2777" stroke-width="1.1"/>
+  <text x="169" y="215" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#9D174D">2D MoS₂ (monolayer)</text>
+  <text x="169" y="229" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#831843">Suppresses SCE &amp; variation at extreme Z-pitch scaling</text>
+
+  <!-- Right Panel: Transfer Curve (Id-Vg) >11 V Memory Window -->
+  <rect x="330" y="36" width="292" height="208" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="476" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">Single-Crystal MoS₂ FeNAND Id-Vg (MW &gt; 11 V)</text>
+
+  <!-- Axes -->
+  <line x1="364" y1="190" x2="606" y2="190" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-32-4-1-gray)"/>
+  <line x1="364" y1="190" x2="364" y2="66" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-32-4-1-gray)"/>
+  <text x="358" y="74" text-anchor="end" font-family="sans-serif" font-size="9.5" fill="#334155">log Id</text>
+  <text x="598" y="203" text-anchor="end" font-family="sans-serif" font-size="9.5" fill="#334155">Gate Voltage (Vg)</text>
+
+  <!-- Grid reference lines -->
+  <line x1="364" y1="132" x2="596" y2="132" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- ERS curve (Low-Vt, Blue, steep SS) -->
+  <path d="M 374 184 L 404 184 Q 416 184 420 132 Q 424 84 446 82 L 502 82" fill="none" stroke="#2563EB" stroke-width="2.4"/>
+  <text x="412" y="77" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563EB">ERS (Low-Vt)</text>
+
+  <!-- PGM curve (High-Vt, Red, steep SS) -->
+  <path d="M 484 184 L 516 184 Q 528 184 532 132 Q 536 84 558 82 L 594 82" fill="none" stroke="#DC2626" stroke-width="2.4"/>
+  <text x="564" y="77" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#DC2626">PGM (High-Vt)</text>
+
+  <!-- Memory Window double arrow >11 V -->
+  <line x1="424" y1="132" x2="528" y2="132" stroke="#DC2626" stroke-width="2" marker-start="url(#arr-32-4-1-red)" marker-end="url(#arr-32-4-1-red)"/>
+  <rect x="440" y="104" width="74" height="22" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="477" y="119" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#DC2626">MW &gt; 11 V</text>
+
+  <!-- Steep SS callout -->
+  <text x="466" y="152" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669">Steep SS · Low Power</text>
+
+  <!-- Bottom summary badge -->
+  <rect x="344" y="210" width="264" height="26" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+  <text x="476" y="227" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#065F46">Unipolar Mode · Disturb-Free · First Demo</text>
+
+  <!-- Legend -->
+  <rect x="24" y="255" width="11" height="9" rx="1" fill="#FBCFE8" stroke="#DB2777" stroke-width="1"/>
+  <text x="39" y="264" font-family="sans-serif" font-size="10" fill="#334155">2D MoS₂ Channel</text>
+
+  <rect x="148" y="255" width="11" height="9" rx="1" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1"/>
+  <text x="163" y="264" font-family="sans-serif" font-size="10" fill="#334155">Ferroelectric (FE)</text>
+
+  <rect x="232" y="255" width="11" height="9" rx="1" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="247" y="264" font-family="sans-serif" font-size="10" fill="#334155">Interlayer Ox</text>
+
+  <rect x="334" y="255" width="11" height="9" rx="1" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="349" y="264" font-family="sans-serif" font-size="10" fill="#334155">Metal WL / S·D</text>
+
+  <rect x="452" y="255" width="11" height="9" rx="1" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+  <text x="467" y="264" font-family="sans-serif" font-size="10" fill="#334155">Si Substrate</text>
+</svg>

@@ -1,0 +1,156 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr-green-11-7-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-red-11-7-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-slate-11-7-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="636" height="276" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="20" y="24" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">9th-Gen 2Tb QLC 3D NAND: F-Free Mo Gate &amp; Flexible Cell Pitch Cross-Section</text>
+
+  <!-- Left Panel: Channel Hole & Flexible Cell Pitch -->
+  <rect x="18" y="36" width="292" height="206" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="28" y="52" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">HARC Etch Optimization &amp; Flexible WL Pitch</text>
+
+  <!-- Substrate -->
+  <rect x="28" y="218" width="272" height="16" fill="#94A3B8" stroke="#475569" stroke-width="1"/>
+  <text x="164" y="229" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#FFFFFF">Si Substrate / Common Source Line</text>
+
+  <!-- ILD Background for WL stack -->
+  <rect x="34" y="64" width="78" height="154" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <rect x="196" y="64" width="78" height="154" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+
+  <!-- Flexible Pitch Mo Wordlines (Top wider, Mid compact, Bottom wider) -->
+  <!-- WL Top (wider pitch) -->
+  <rect x="34" y="68" width="78" height="20" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="196" y="68" width="78" height="20" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="73" y="81" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#7C2D12">Mo WL (Top)</text>
+  <!-- WL Mid 1 (compact) -->
+  <rect x="34" y="102" width="78" height="15" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="196" y="102" width="78" height="15" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="73" y="113" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#7C2D12">Mo WL (Mid)</text>
+  <!-- WL Mid 2 (compact) -->
+  <rect x="34" y="128" width="78" height="15" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="196" y="128" width="78" height="15" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="73" y="139" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#7C2D12">Mo WL (Mid)</text>
+  <!-- WL Mid 3 -->
+  <rect x="34" y="156" width="78" height="17" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="196" y="156" width="78" height="17" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="73" y="168" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#7C2D12">Mo WL (Low)</text>
+  <!-- WL Bottom (wider pitch) -->
+  <rect x="34" y="188" width="78" height="22" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <rect x="196" y="188" width="78" height="22" fill="#FDBA74" stroke="#C2410C" stroke-width="1"/>
+  <text x="73" y="202" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#7C2D12">Mo WL (Bot)</text>
+
+  <!-- Vertical Channel Hole Stack (Straight HARC profile) -->
+  <!-- Blocking Ox -->
+  <rect x="112" y="64" width="7" height="154" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <rect x="189" y="64" width="7" height="154" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <!-- CTL SiN -->
+  <rect x="119" y="64" width="8" height="154" fill="#A7F3D0" stroke="#059669" stroke-width="0.8"/>
+  <rect x="181" y="64" width="8" height="154" fill="#A7F3D0" stroke="#059669" stroke-width="0.8"/>
+  <!-- Tunnel Ox -->
+  <rect x="127" y="64" width="6" height="154" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <rect x="175" y="64" width="6" height="154" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <!-- Poly-Si Channel -->
+  <rect x="133" y="64" width="9" height="154" fill="#CBD5E1" stroke="#475569" stroke-width="0.8"/>
+  <rect x="166" y="64" width="9" height="154" fill="#CBD5E1" stroke="#475569" stroke-width="0.8"/>
+  <!-- Core Oxide -->
+  <rect x="142" y="64" width="24" height="154" fill="#F8FAFC" stroke="#64748B" stroke-width="0.8"/>
+  <text x="154" y="142" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#475569" transform="rotate(-90 154 142)">Core Ox / Channel</text>
+
+  <!-- Straight HARC Profile Indicators -->
+  <line x1="110" y1="62" x2="110" y2="216" stroke="#059669" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="198" y1="62" x2="198" y2="216" stroke="#059669" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="154" y="61" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669">Straight HARC Profile</text>
+
+  <!-- Flexible Pitch Brackets on Right -->
+  <line x1="278" y1="68" x2="284" y2="68" stroke="#DC2626" stroke-width="1"/>
+  <line x1="278" y1="102" x2="284" y2="102" stroke="#DC2626" stroke-width="1"/>
+  <line x1="281" y1="68" x2="281" y2="102" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="286" y="88" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#DC2626">P1</text>
+
+  <line x1="278" y1="102" x2="284" y2="102" stroke="#2563EB" stroke-width="1"/>
+  <line x1="278" y1="128" x2="284" y2="128" stroke="#2563EB" stroke-width="1"/>
+  <line x1="281" y1="102" x2="281" y2="128" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="286" y="118" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563EB">P2</text>
+
+  <line x1="278" y1="188" x2="284" y2="188" stroke="#DC2626" stroke-width="1"/>
+  <line x1="278" y1="216" x2="284" y2="216" stroke="#DC2626" stroke-width="1"/>
+  <line x1="281" y1="188" x2="281" y2="216" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="286" y="205" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#DC2626">P3</text>
+
+  <!-- Zoom Connector Arrow -->
+  <line x1="275" y1="142" x2="322" y2="122" stroke="#059669" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arr-green-11-7-1)"/>
+
+  <!-- Right Panel: Magnified ONO & F-Free Mo Gate -->
+  <rect x="326" y="36" width="296" height="206" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="336" y="52" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E293B">F-Free Mo Gate &amp; Redesigned ONO Cell</text>
+
+  <!-- Magnified Layers -->
+  <!-- Poly-Si -->
+  <rect x="338" y="76" width="38" height="96" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"/>
+  <text x="357" y="120" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#1E293B">Poly</text>
+  <text x="357" y="133" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#1E293B">Si</text>
+
+  <!-- Tunnel Oxide -->
+  <rect x="376" y="76" width="38" height="96" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="395" y="118" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#1E40AF">Tunnel</text>
+  <text x="395" y="131" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#1E40AF">Ox</text>
+
+  <!-- CTL SiN -->
+  <rect x="414" y="76" width="54" height="96" fill="#A7F3D0" stroke="#059669" stroke-width="1.2"/>
+  <text x="441" y="118" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#065F46">CTL</text>
+  <text x="441" y="131" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#065F46">(SiN)</text>
+
+  <!-- Shallow Trap Reduction Interface Highlight -->
+  <line x1="414" y1="74" x2="414" y2="174" stroke="#059669" stroke-width="2.5" stroke-dasharray="4,2"/>
+  <line x1="414" y1="74" x2="414" y2="63" stroke="#059669" stroke-width="1.2"/>
+  <text x="414" y="61" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669">Shallow-Trap-Reduced Interface</text>
+
+  <!-- Blocking Oxide -->
+  <rect x="468" y="76" width="44" height="96" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="490" y="118" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#1E40AF">Block</text>
+  <text x="490" y="131" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#1E40AF">Ox</text>
+
+  <!-- F-Free Mo Gate -->
+  <rect x="512" y="76" width="98" height="96" fill="#FDBA74" stroke="#C2410C" stroke-width="1.2"/>
+  <text x="561" y="108" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7C2D12">F-Free Mo</text>
+  <text x="561" y="122" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#7C2D12">Wordline Gate</text>
+  <rect x="522" y="132" width="78" height="28" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1"/>
+  <text x="561" y="144" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669">No F Diffusion</text>
+  <text x="561" y="155" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#065F46">Cell Rel. Restored</text>
+
+  <!-- Bottom Engineering Pillars -->
+  <rect x="336" y="184" width="90" height="48" rx="4" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="381" y="199" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1D4ED8">ONO Redesign</text>
+  <text x="381" y="213" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#1E3A8A">For F-Free Mo Gate</text>
+  <text x="381" y="225" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#1E3A8A">Trap Suppression</text>
+
+  <rect x="432" y="184" width="90" height="48" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="1"/>
+  <text x="477" y="199" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B91C1C">Flex. Cell Pitch</text>
+  <text x="477" y="213" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#7F1D1D">Per-WL Variation</text>
+  <text x="477" y="225" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#7F1D1D">Full Compensation</text>
+
+  <rect x="528" y="184" width="84" height="48" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1"/>
+  <text x="570" y="199" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">HARC Etch Opt.</text>
+  <text x="570" y="213" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#065F46">Hole Distortion</text>
+  <text x="570" y="225" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#065F46">Root-Suppressed</text>
+
+  <!-- Legend -->
+  <rect x="20" y="255" width="12" height="9" fill="#FDBA74" stroke="#C2410C" stroke-width="0.8"/>
+  <text x="36" y="264" font-family="sans-serif" font-size="10" fill="#334155">F-Free Mo WL</text>
+  <rect x="116" y="255" width="12" height="9" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.8"/>
+  <text x="132" y="264" font-family="sans-serif" font-size="10" fill="#334155">Oxide (Tunnel/Block/ILD)</text>
+  <rect x="260" y="255" width="12" height="9" fill="#A7F3D0" stroke="#059669" stroke-width="0.8"/>
+  <text x="276" y="264" font-family="sans-serif" font-size="10" fill="#334155">CTL (SiN)</text>
+  <rect x="334" y="255" width="12" height="9" fill="#CBD5E1" stroke="#475569" stroke-width="0.8"/>
+  <text x="350" y="264" font-family="sans-serif" font-size="10" fill="#334155">Poly-Si Channel</text>
+  <line x1="442" y1="260" x2="458" y2="260" stroke="#059669" stroke-width="2" stroke-dasharray="3,2"/>
+  <text x="464" y="264" font-family="sans-serif" font-size="10" fill="#059669">Improved Interface &amp; Profile</text>
+</svg>
