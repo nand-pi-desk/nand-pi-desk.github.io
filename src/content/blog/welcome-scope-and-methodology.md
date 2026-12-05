@@ -5,7 +5,6 @@ pubDate: 2026-12-04
 category: "Editorial"
 source: "Editorial Manifesto"
 pinned: true
-tags: ["Architecture", "Channel & Cell", "Metallization & Etch"]
 ---
 
 ## 1. Why This Archive Exists
@@ -32,17 +31,15 @@ Every technical note published in this archive adheres to three strict editorial
 
 ---
 
-## 3. Core Coverage Taxonomy
+## 3. Three Time-Horizon Tracks
 
-Articles in this archive are organized into five core domains that span the full 3D memory integration flow:
+Notes in this archive are organized along the semiconductor technology timeline rather than rigid functional silos:
 
-| Domain | Key Integration Themes | Primary Electrical & Reliability Metrics |
-| :--- | :--- | :--- |
-| **Channel & Cell** | Macaroni Poly-Si crystallization, oxide-channel (IGZO/InOx) strings, ONO & high-$k$ charge-trap scaling | $I_{cell}$, RTN, ISPP slope, retention & disturb |
-| **Ferroelectrics** | $\mathrm{Hf_{0.5}Zr_{0.5}O_2}$ (HZO) FeNAND, 3D FeFET gate stacks, wake-up / imprint mitigation | Memory window ($\Delta V_{th}$), endurance, low-$V_{pgm}$ |
-| **Metallization & Etch** | Cryo-HARC etching, W-to-Mo wordline transition, fluorine-free ALD, gap-fill & stress control | WL RC delay, CD uniformity, bow/twist, void-free yield |
-| **Bonding & Periphery** | Wafer-to-wafer Cu-Cu hybrid bonding, CMOS-bonded-array (CBA), CMP dishing & thermal decoupling | Array efficiency, I/O speed, bond overlay, warpage |
-| **Architecture** | Multi-deck stacking (300L–800L+), PLC/QLC scaling, High-Bandwidth Flash (HBF), 3D DRAM/NVM convergence | Bit density ($\mathrm{Gb/mm^2}$), read/write latency, system bandwidth |
+| Track | Horizon | Primary Public Sources | Analytical Focus |
+| :--- | :--- | :--- | :--- |
+| **Patents** | Far Future (3–7+ yrs) | Published USPTO / EPO / WIPO filings | Early architectural IP, novel cell/array geometries & structural integration concepts |
+| **Conferences** | Near Future (1–3 yrs) | IEEE IEDM, VLSI Symposium, IMW, IRPS | Silicon-proven R&D, unit-process breakthroughs & electrical reliability trade-offs |
+| **Industry** | Present Pulse | Public announcements, roadmaps & teardowns | Commercial production shifts, node ramps, packaging transitions & market dynamics |
 
 ### Reference Electrostatics: Cylindrical GAA Field Concentration
 

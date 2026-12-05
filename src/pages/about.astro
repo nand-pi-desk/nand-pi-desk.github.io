@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE_TITLE, CATEGORIES, TECH_TAGS } from '../consts';
+import { SITE_TITLE, CATEGORIES } from '../consts';
 ---
 
 <BaseLayout
@@ -29,18 +29,6 @@ import { SITE_TITLE, CATEGORIES, TECH_TAGS } from '../consts';
         {CATEGORIES.map((cat) => (
           <li>
             <strong>{cat.id}</strong> ({cat.horizon}): {cat.subtitle}
-          </li>
-        ))}
-      </ul>
-
-      <h2>Technical Domains Covered</h2>
-      <p>
-        Every article is cross-tagged across five process integration and device architecture domains:
-      </p>
-      <ul>
-        {TECH_TAGS.map((tag) => (
-          <li>
-            <a href={`/?tag=${encodeURIComponent(tag)}`}><strong>{tag}</strong></a>
           </li>
         ))}
       </ul>

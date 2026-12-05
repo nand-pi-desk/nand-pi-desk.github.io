@@ -27,16 +27,6 @@ export type PostCategory = MainCategory | 'Editorial';
 
 export const CATEGORY_IDS = ['Patents', 'Conferences', 'Industry', 'Editorial'] as const;
 
-export const TECH_TAGS = [
-  'Channel & Cell',
-  'Ferroelectrics',
-  'Metallization & Etch',
-  'Bonding & Periphery',
-  'Architecture',
-] as const;
-
-export type TechTag = (typeof TECH_TAGS)[number];
-
 /**
  * Google Search Console verification code.
  * Leave empty ('') to omit the meta tag. Paste your verification token string

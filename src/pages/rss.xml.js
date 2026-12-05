@@ -15,7 +15,7 @@ export async function GET(context) {
       title: post.data.title,
       pubDate: post.data.pubDate,
       description: post.data.description,
-      categories: [post.data.category, ...(post.data.tags || [])],
+      categories: [post.data.category, ...(post.data.tags ?? [])],
       link: `/blog/${post.id}/`,
     })),
   });

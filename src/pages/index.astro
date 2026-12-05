@@ -6,7 +6,6 @@ import {
   SITE_SUBTITLE,
   SITE_DESCRIPTION,
   CATEGORIES,
-  TECH_TAGS,
 } from '../consts';
 
 const allPosts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
@@ -48,15 +47,6 @@ const formatDate = (date: Date) =>
           <p class="post-card-desc" style="margin-bottom: 0.75rem;">
             {post.data.description}
           </p>
-          {post.data.tags.length > 0 && (
-            <div class="tag-list">
-              {post.data.tags.map((tag) => (
-                <a class="tag-chip" href={`/?tag=${encodeURIComponent(tag)}`}>
-                  #{tag}
-                </a>
-              ))}
-            </div>
-          )}
           <div class="post-card-footer">
             <span>{post.data.source ?? post.data.conference ?? 'Editorial Manifesto'}</span>
             <a href={`/blog/${post.id}/`}>Read manifesto &rarr;</a>
@@ -66,7 +56,7 @@ const formatDate = (date: Date) =>
     </section>
   )}
 
-  <section aria-label="Filter articles by time horizon and technical domain">
+  <section aria-label="Filter articles by time horizon">
     <div class="filter-bar" role="tablist" aria-label="Time-Horizon Categories">
       <button class="filter-btn active" type="button" data-category="All" aria-pressed="true">
         All ({allPosts.length})
@@ -93,25 +83,9 @@ const formatDate = (date: Date) =>
       <span id="context-subtitle"></span>
     </div>
 
-    <div class="tag-filter-row" role="group" aria-label="Technical Domain Tags">
-      <span class="tag-filter-label">Domain:</span>
-      <button class="tag-btn active" type="button" data-tag="All" aria-pressed="true">
-        All Domains
-      </button>
-      {TECH_TAGS.map((tag) => (
-        <button class="tag-btn" type="button" data-tag={tag} aria-pressed="false">
-          {tag}
-        </button>
-      ))}
-    </div>
-
     <div class="posts-grid" id="posts-grid">
       {(feedPosts.length > 0 ? feedPosts : allPosts).map((post) => (
-        <article
-          class="post-card"
-          data-category={post.data.category}
-          data-tags={JSON.stringify(post.data.tags)}
-        >
+        <article class="post-card" data-category={post.data.category}>
           <div class="post-meta-row">
             <span class="topic-badge">{post.data.category}</span>
             <time datetime={post.data.pubDate.toISOString()}>
@@ -122,20 +96,6 @@ const formatDate = (date: Date) =>
             <a href={`/blog/${post.id}/`}>{post.data.title}</a>
           </h2>
           <p class="post-card-desc">{post.data.description}</p>
-          {post.data.tags.length > 0 && (
-            <div class="tag-list">
-              {post.data.tags.map((tag) => (
-                <button
-                  type="button"
-                  class="tag-chip card-tag-trigger"
-                  data-tag={tag}
-                  style="cursor: pointer;"
-                >
-                  #{tag}
-                </button>
-              ))}
-            </div>
-          )}
           <div class="post-card-footer">
             <span>{post.data.source ?? post.data.conference ?? 'Engineering Note'}</span>
             <a href={`/blog/${post.id}/`}>Read note &rarr;</a>
@@ -143,7 +103,7 @@ const formatDate = (date: Date) =>
         </article>
       ))}
       <div class="empty-state" id="empty-state" hidden>
-        No published notes match this horizon &amp; domain filter yet. New Patents, Conferences, and Industry notes are added regularly.
+        No published notes in this horizon yet. New Patents, Conferences, and Industry notes are added regularly.
       </div>
     </div>
   </section>
@@ -152,8 +112,6 @@ const formatDate = (date: Date) =>
 <script is:inline>
   (() => {
     const catButtons = Array.from(document.querySelectorAll('.filter-btn'));
-    const tagButtons = Array.from(document.querySelectorAll('.tag-btn'));
-    const cardTagTriggers = Array.from(document.querySelectorAll('.card-tag-trigger'));
     const cards = Array.from(document.querySelectorAll('.post-card'));
     const emptyState = document.getElementById('empty-state');
     const contextBox = document.getElementById('category-context');
@@ -161,7 +119,6 @@ const formatDate = (date: Date) =>
     const contextSubtitle = document.getElementById('context-subtitle');
 
     let activeCategory = 'All';
-    let activeTag = 'All';
 
     const updateView = () => {
       catButtons.forEach((btn) => {
@@ -179,19 +136,10 @@ const formatDate = (date: Date) =>
         }
       });
 
-      tagButtons.forEach((btn) => {
-        const isMatch = (btn.dataset.tag || 'All') === activeTag;
-        btn.classList.toggle('active', isMatch);
-        btn.setAttribute('aria-pressed', String(isMatch));
-      });
-
       let visibleCount = 0;
       cards.forEach((card) => {
         const cardCat = card.dataset.category || '';
-        const cardTags = JSON.parse(card.dataset.tags || '[]');
-        const catMatch = activeCategory === 'All' || cardCat === activeCategory;
-        const tagMatch = activeTag === 'All' || cardTags.includes(activeTag);
-        const show = catMatch && tagMatch;
+        const show = activeCategory === 'All' || cardCat === activeCategory;
         card.hidden = !show;
         if (show) visibleCount += 1;
       });
@@ -205,8 +153,6 @@ const formatDate = (date: Date) =>
       const url = new URL(window.location.href);
       if (activeCategory === 'All') url.searchParams.delete('category');
       else url.searchParams.set('category', activeCategory);
-      if (activeTag === 'All') url.searchParams.delete('tag');
-      else url.searchParams.set('tag', activeTag);
       window.history.replaceState({}, '', url);
     };
 
@@ -218,31 +164,10 @@ const formatDate = (date: Date) =>
       });
     });
 
-    tagButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        activeTag = btn.dataset.tag || 'All';
-        updateView();
-        syncUrl();
-      });
-    });
-
-    cardTagTriggers.forEach((chip) => {
-      chip.addEventListener('click', () => {
-        activeTag = chip.dataset.tag || 'All';
-        updateView();
-        syncUrl();
-      });
-    });
-
-    // Hydrate from URL query params (?category=...&tag=...)
     const params = new URLSearchParams(window.location.search);
     const initialCat = params.get('category');
-    const initialTag = params.get('tag');
     if (initialCat && catButtons.some((b) => b.dataset.category === initialCat)) {
       activeCategory = initialCat;
-    }
-    if (initialTag && tagButtons.some((b) => b.dataset.tag === initialTag)) {
-      activeTag = initialTag;
     }
     updateView();
   })();

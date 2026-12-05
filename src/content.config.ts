@@ -13,7 +13,7 @@ const blog = defineCollection({
     category: z.enum(CATEGORY_IDS),
     source: z.string().optional(),
     conference: z.string().optional(),
-    tags: z.array(z.string()).default([]),
+    tags: z.array(z.string()).optional(),
     pinned: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),

@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { CATEGORIES, TECH_TAGS } from '../consts';
+import { CATEGORIES } from '../consts';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -20,22 +20,16 @@ const formatDate = (date: Date) =>
 
 <BaseLayout
   title="Topics"
-  description="Time-horizon categories (Patents, Conferences, Industry) and technical domain tags across 3D NAND and emerging memory engineering."
+  description="Time-horizon categories (Patents, Conferences, Industry) across 3D NAND and emerging memory process integration."
 >
   <section class="hero">
     <div class="hero-eyebrow">Archive Index</div>
-    <h1>Horizons &amp; Technical Domains</h1>
+    <h1>Time-Horizon Tracks</h1>
     <p class="hero-desc">
-      Explore notes along the semiconductor technology timeline &mdash; from early architectural patents
-      to silicon-proven conference R&amp;D and present-day commercial production &mdash; cross-indexed by
-      five process integration domains.
+      Notes organized along the semiconductor technology timeline &mdash; from early architectural
+      patents to silicon-proven conference R&amp;D and present-day commercial production.
     </p>
   </section>
-
-  <div class="section-heading-bar" style="margin-top: 0;">
-    <h2>Time-Horizon Categories</h2>
-    <span class="topic-count">Source &amp; Horizon Axis</span>
-  </div>
 
   {CATEGORIES.map((cat) => {
     const catPosts = posts.filter((p) => p.data.category === cat.id);
@@ -64,48 +58,6 @@ const formatDate = (date: Date) =>
         ) : (
           <p class="topic-post-date" style="margin: 0;">
             No published notes yet in this horizon.
-          </p>
-        )}
-      </section>
-    );
-  })}
-
-  <div class="section-heading-bar">
-    <h2>Technical Domain Tags</h2>
-    <span class="topic-count">Process &amp; Device Axis</span>
-  </div>
-
-  {TECH_TAGS.map((tag) => {
-    const tagPosts = posts.filter((p) => p.data.tags.includes(tag));
-    return (
-      <section class="topic-section" id={slugify(tag)}>
-        <div class="topic-section-header">
-          <div style="display: flex; align-items: center; gap: 0.6rem;">
-            <h2>{tag}</h2>
-            <a class="tag-chip" href={`/?tag=${encodeURIComponent(tag)}`}>
-              Filter on Home &rarr;
-            </a>
-          </div>
-          <span class="topic-count">
-            {tagPosts.length} {tagPosts.length === 1 ? 'note' : 'notes'}
-          </span>
-        </div>
-
-        {tagPosts.length > 0 ? (
-          <ul class="topic-post-list">
-            {tagPosts.map((post) => (
-              <li class="topic-post-item">
-                <span>
-                  <span class="topic-badge" style="margin-right: 0.5rem;">{post.data.category}</span>
-                  <a href={`/blog/${post.id}/`}>{post.data.title}</a>
-                </span>
-                <span class="topic-post-date">{formatDate(post.data.pubDate)}</span>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p class="topic-post-date" style="margin: 0;">
-            No published notes tagged with {tag} yet.
           </p>
         )}
       </section>

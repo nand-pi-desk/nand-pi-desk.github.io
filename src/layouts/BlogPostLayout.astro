@@ -57,9 +57,7 @@ const categoryHref = category === 'Editorial' ? '/' : `/?category=${encodeURICom
       {tags.length > 0 && (
         <div class="tag-list" style="margin-top: 0.9rem; margin-bottom: 0;">
           {tags.map((tag) => (
-            <a class="tag-chip" href={`/?tag=${encodeURIComponent(tag)}`}>
-              #{tag}
-            </a>
+            <span class="tag-chip">#{tag}</span>
           ))}
         </div>
       )}
