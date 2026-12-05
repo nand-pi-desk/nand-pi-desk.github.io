@@ -1,6 +1,6 @@
 ---
 title: "Welcome: Scope, Methodology & Three-Horizon Research Architecture"
-description: "Editorial manifesto for NAND PI Notes — integrating an 8-conference 2026 semiconductor corpus (205 papers), weekly 5-camp industry monitoring, and upcoming patent intelligence under strict primary-source verification."
+description: "Editorial manifesto for NAND PI Desk — integrating an 8-conference 2026 semiconductor corpus (205 papers), weekly 5-camp industry monitoring, and upcoming patent intelligence under strict primary-source verification."
 pubDate: 2026-12-04
 updatedDate: 2026-12-05
 category: "Editorial"
@@ -18,7 +18,7 @@ What actually governs bit density, array yield, and product reliability is the p
 - How **ALD step coverage**, precursor chemistry (such as fluorine-free Mo metallization), and **thermal budget** ceilings dictate grain-boundary trap density, cell current ($I_{cell}$), random telegraph noise (RTN), and retention tails.
 - How **thin-film mechanical stress**, wafer warpage, and **Cu-Cu hybrid bonding** overlay constrain Z-pitch scaling, replacement metal gate (RMG) fill, and CMOS-bonded-array (CBA) periphery performance.
 
-**NAND PI Notes** bridges public technical disclosures and fab-level integration physics—tracking how architectural concepts evolve across three distinct time horizons: **Patents (Far Future)**, **Conferences (Near Future)**, and **Industry (Present Pulse)**.
+**NAND PI Desk** bridges public technical disclosures and fab-level integration physics—tracking how architectural concepts evolve across three distinct time horizons: **Patents (Far Future)**, **Conferences (Near Future)**, and **Industry (Present Pulse)**.
 
 ---
 
