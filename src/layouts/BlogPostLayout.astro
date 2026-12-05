@@ -2,6 +2,12 @@
 import BaseLayout from './BaseLayout.astro';
 import Comments from '../components/Comments.astro';
 
+interface Heading {
+  depth: number;
+  slug: string;
+  text: string;
+}
+
 interface Props {
   title: string;
   description: string;
@@ -12,6 +18,7 @@ interface Props {
   conference?: string;
   pinned?: boolean;
   tags?: string[];
+  headings?: Heading[];
 }
 
 const {
@@ -24,7 +31,11 @@ const {
   conference,
   pinned = false,
   tags = [],
+  headings = [],
 } = Astro.props;
+
+const tocHeadings = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
+const hasToc = tocHeadings.length > 0;
 
 const formatDate = (date: Date) =>
   date.toLocaleDateString('en-US', {
@@ -38,35 +49,297 @@ const categoryHref = category === 'Editorial' ? '/' : `/?category=${encodeURICom
 ---
 
 <BaseLayout title={title} description={description} type="article">
-  <article class="article-shell">
-    <header class="article-header">
-      <div class="post-meta-row">
-        <a href={categoryHref} class={pinned ? 'editorial-badge' : 'topic-badge'}>
-          {pinned ? `${category} · Pinned` : category}
-        </a>
-        {metaSource && <span>{metaSource}</span>}
-      </div>
-      <h1>{title}</h1>
-      <p class="article-lead">{description}</p>
-      <div class="article-meta">
-        <time datetime={pubDate.toISOString()}>Published {formatDate(pubDate)}</time>
-        {updatedDate && (
-          <span>&middot; Updated {formatDate(updatedDate)}</span>
-        )}
-      </div>
-      {tags.length > 0 && (
-        <div class="tag-list" style="margin-top: 0.9rem; margin-bottom: 0;">
-          {tags.map((tag) => (
-            <span class="tag-chip">#{tag}</span>
-          ))}
+  <div class:list={['article-layout', { 'has-toc': hasToc }]}>
+    <article class="article-shell">
+      <header class="article-header">
+        <div class="post-meta-row">
+          <a href={categoryHref} class={pinned ? 'editorial-badge' : 'topic-badge'}>
+            {pinned ? `${category} · Pinned` : category}
+          </a>
+          {metaSource && <span>{metaSource}</span>}
         </div>
-      )}
-    </header>
+        <h1>{title}</h1>
+        <p class="article-lead">{description}</p>
+        <div class="article-meta">
+          <time datetime={pubDate.toISOString()}>Published {formatDate(pubDate)}</time>
+          {updatedDate && (
+            <span>&middot; Updated {formatDate(updatedDate)}</span>
+          )}
+        </div>
+        {tags.length > 0 && (
+          <div class="tag-list" style="margin-top: 0.9rem; margin-bottom: 0;">
+            {tags.map((tag) => (
+              <span class="tag-chip">#{tag}</span>
+            ))}
+          </div>
+        )}
+      </header>
 
-    <div class="prose">
-      <slot />
+      <div class="prose" id="article-prose">
+        <slot />
+      </div>
+
+      <Comments />
+    </article>
+
+    {hasToc && (
+      <aside class="toc-sidebar" aria-label="Table of Contents">
+        <div class="toc-sticky">
+          <div class="toc-title">On this page</div>
+          <nav class="toc-nav">
+            <ul class="toc-list">
+              {tocHeadings.map((h) => (
+                <li class:list={['toc-item', `toc-depth-${h.depth}`]}>
+                  <a href={`#${h.slug}`} class="toc-link" data-toc-slug={h.slug}>
+                    {h.text}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+      </aside>
+    )}
+  </div>
+
+  <!-- Mobile Floating Controls (Contents Drawer + Back to Top) -->
+  <div class="mobile-fab-bar" aria-label="Article navigation controls">
+    {hasToc && (
+      <button
+        id="toc-drawer-open"
+        type="button"
+        class="mobile-fab-btn mobile-fab-contents"
+        aria-expanded="false"
+        aria-controls="toc-drawer"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="8" y1="6" x2="21" y2="6"></line>
+          <line x1="8" y1="12" x2="21" y2="12"></line>
+          <line x1="8" y1="18" x2="21" y2="18"></line>
+          <line x1="3" y1="6" x2="3.01" y2="6"></line>
+          <line x1="3" y1="12" x2="3.01" y2="12"></line>
+          <line x1="3" y1="18" x2="3.01" y2="18"></line>
+        </svg>
+        <span>Contents</span>
+      </button>
+    )}
+    <button id="scroll-top-btn" type="button" class="mobile-fab-btn" aria-label="Scroll to top" title="Back to top">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m18 15-6-6-6 6"></path>
+      </svg>
+      <span>Top</span>
+    </button>
+  </div>
+
+  {hasToc && (
+    <div id="toc-drawer-backdrop" class="toc-drawer-backdrop" hidden>
+      <div
+        id="toc-drawer"
+        class="toc-drawer"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Table of Contents"
+      >
+        <div class="toc-drawer-header">
+          <span class="toc-title" style="margin: 0;">Contents</span>
+          <button id="toc-drawer-close" type="button" class="toc-drawer-close" aria-label="Close contents">
+            &times;
+          </button>
+        </div>
+        <nav class="toc-drawer-body">
+          <ul class="toc-list">
+            {tocHeadings.map((h) => (
+              <li class:list={['toc-item', `toc-depth-${h.depth}`]}>
+                <a href={`#${h.slug}`} class="toc-drawer-link" data-toc-slug={h.slug}>
+                  {h.text}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
     </div>
+  )}
 
-    <Comments />
-  </article>
+  <!-- Lightweight Image / SVG Lightbox Overlay -->
+  <div id="img-lightbox" class="img-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <div class="lightbox-toolbar">
+      <span id="lightbox-caption" class="lightbox-caption"></span>
+      <div class="lightbox-actions">
+        <button id="lightbox-zoom-out" type="button" class="lightbox-btn" aria-label="Zoom out">&minus;</button>
+        <button id="lightbox-zoom-reset" type="button" class="lightbox-btn" aria-label="Reset zoom">100%</button>
+        <button id="lightbox-zoom-in" type="button" class="lightbox-btn" aria-label="Zoom in">+</button>
+        <button id="lightbox-close" type="button" class="lightbox-btn lightbox-close-btn" aria-label="Close viewer">&times;</button>
+      </div>
+    </div>
+    <div id="lightbox-stage" class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+  </div>
 </BaseLayout>
+
+<script is:inline>
+  (() => {
+    const prose = document.getElementById('article-prose');
+
+    // 1. Wrap markdown tables for desktop sticky-header scroll + mobile stacked cards
+    if (prose) {
+      prose.querySelectorAll('table').forEach((table) => {
+        const headers = Array.from(table.querySelectorAll('thead th')).map((th) =>
+          (th.textContent || '').trim()
+        );
+        if (headers.length > 0) {
+          table.querySelectorAll('tbody tr').forEach((tr) => {
+            Array.from(tr.children).forEach((cell, idx) => {
+              if (headers[idx]) cell.setAttribute('data-label', headers[idx]);
+            });
+          });
+        }
+        if (table.parentElement && table.parentElement.classList.contains('table-scroll-wrap')) return;
+        const wrap = document.createElement('div');
+        wrap.className = 'table-scroll-wrap';
+        table.parentNode.insertBefore(wrap, table);
+        wrap.appendChild(table);
+      });
+    }
+
+    // 2. Desktop & Mobile ToC Active Section Highlighting
+    const tocLinks = Array.from(document.querySelectorAll('[data-toc-slug]'));
+    if (tocLinks.length > 0 && prose) {
+      const slugs = [...new Set(tocLinks.map((a) => a.dataset.tocSlug))];
+      const targets = slugs
+        .map((slug) => document.getElementById(slug))
+        .filter(Boolean);
+
+      const setActive = (slug) => {
+        tocLinks.forEach((link) => {
+          link.classList.toggle('active', link.dataset.tocSlug === slug);
+        });
+      };
+
+      if (targets.length > 0 && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            const visible = entries
+              .filter((e) => e.isIntersecting)
+              .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+            if (visible.length > 0) {
+              setActive(visible[0].target.id);
+            }
+          },
+          { rootMargin: '-80px 0px -65% 0px', threshold: 0 }
+        );
+        targets.forEach((el) => observer.observe(el));
+      }
+    }
+
+    // 3. Mobile ToC Drawer & Scroll-to-Top
+    const drawerOpen = document.getElementById('toc-drawer-open');
+    const drawerClose = document.getElementById('toc-drawer-close');
+    const drawerBackdrop = document.getElementById('toc-drawer-backdrop');
+    const scrollTopBtn = document.getElementById('scroll-top-btn');
+
+    const closeDrawer = () => {
+      if (!drawerBackdrop) return;
+      drawerBackdrop.hidden = true;
+      document.body.style.overflow = '';
+      if (drawerOpen) drawerOpen.setAttribute('aria-expanded', 'false');
+    };
+
+    if (drawerOpen && drawerBackdrop) {
+      drawerOpen.addEventListener('click', () => {
+        drawerBackdrop.hidden = false;
+        document.body.style.overflow = 'hidden';
+        drawerOpen.setAttribute('aria-expanded', 'true');
+      });
+    }
+    if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
+    if (drawerBackdrop) {
+      drawerBackdrop.addEventListener('click', (e) => {
+        if (e.target === drawerBackdrop) closeDrawer();
+      });
+      drawerBackdrop.querySelectorAll('.toc-drawer-link').forEach((link) => {
+        link.addEventListener('click', closeDrawer);
+      });
+    }
+    if (scrollTopBtn) {
+      scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    // 4. Lightweight Image / SVG Lightbox with Zoom
+    const lightbox = document.getElementById('img-lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxStage = document.getElementById('lightbox-stage');
+    const zoomInBtn = document.getElementById('lightbox-zoom-in');
+    const zoomOutBtn = document.getElementById('lightbox-zoom-out');
+    const zoomResetBtn = document.getElementById('lightbox-zoom-reset');
+    const closeLbBtn = document.getElementById('lightbox-close');
+
+    let scale = 1;
+    const applyZoom = () => {
+      if (!lightboxImg || !zoomResetBtn) return;
+      lightboxImg.style.width = `${Math.round(scale * 100)}%`;
+      zoomResetBtn.textContent = `${Math.round(scale * 100)}%`;
+    };
+
+    const closeLightbox = () => {
+      if (!lightbox) return;
+      lightbox.hidden = true;
+      document.body.style.overflow = '';
+      scale = 1;
+      applyZoom();
+    };
+
+    if (prose && lightbox && lightboxImg) {
+      prose.querySelectorAll('img').forEach((img) => {
+        img.classList.add('zoomable-img');
+        img.setAttribute('title', 'Click or tap to enlarge');
+        img.addEventListener('click', () => {
+          lightboxImg.src = img.currentSrc || img.src;
+          lightboxImg.alt = img.alt || '';
+          if (lightboxCaption) {
+            lightboxCaption.textContent = img.alt || 'Diagram Viewer';
+          }
+          scale = 1;
+          applyZoom();
+          lightbox.hidden = false;
+          document.body.style.overflow = 'hidden';
+        });
+      });
+    }
+
+    if (zoomInBtn) {
+      zoomInBtn.addEventListener('click', () => {
+        scale = Math.min(3, +(scale + 0.35).toFixed(2));
+        applyZoom();
+      });
+    }
+    if (zoomOutBtn) {
+      zoomOutBtn.addEventListener('click', () => {
+        scale = Math.max(0.75, +(scale - 0.35).toFixed(2));
+        applyZoom();
+      });
+    }
+    if (zoomResetBtn) {
+      zoomResetBtn.addEventListener('click', () => {
+        scale = 1;
+        applyZoom();
+      });
+    }
+    if (closeLbBtn) closeLbBtn.addEventListener('click', closeLightbox);
+    if (lightboxStage) {
+      lightboxStage.addEventListener('click', (e) => {
+        if (e.target === lightboxStage) closeLightbox();
+      });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeLightbox();
+        closeDrawer();
+      }
+    });
+  })();
+</script>

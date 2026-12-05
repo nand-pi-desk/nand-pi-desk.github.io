@@ -28,17 +28,17 @@ Excluding `ETC` entries, **18 key NAND presentations** selected across 11 core t
 
 | Part | Category | Count | Paper ID | Affiliation | Abstract-Disclosed Highlights |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| **Part 1** | `CTF/Cell` | 1 | `[11-7]` | Samsung Electronics | 9th-Gen 2Tb QLC, fluorine-free Mo gate, ONO redesign, HARC optimization |
-| **Part 1** | `F/G` | 1 | `[11-8]` | Solidigm · SK Hynix | 240-layer FG PLC, 30.9 Gb/mm², digital-timing Timed SSPC |
-| **Part 1** | `Segmented CT` | 1 | `[11-5]` | imec · KU Leuven · Kokusai Electric | 30 nm Z-pitch ASD self-aligned SiN CTL confinement, airgap, high-k liner |
-| **Part 1** | `MILC` | 1 | `[11-6]` | SK Hynix | Multi-seed MILC large-grain Si channel, 176-WL (>500-WL), 3× cell current |
-| **Part 1** | `IGZO` | 1 | `[38-2]` | imec | Vertically stacked IGZO GAA HV device, BV > 27 V (OFF-state), 35 nm channel hole radius scaling & first array operation |
-| **Part 1** | **`Ferro`** | **8** | `[2-1]`,`[2-2]`,`[2-3]`,`[24-6]`,`[32-4]`,`[32-5]`,`[35-3]`,`[40-4]` | SK Hynix · SAIT/Samsung · POSTECH · KAIST · NUS · Peking Univ. | 176L 4D FeNAND chip demo, Pass-Disturb suppression, OS/2D channels, endurance, ΔISC |
-| **Part 2** | `CBA` | 1 | `[1-2]` | SK Hynix | Cell-periphery wafer bonding separation, memory-specific HKMG·RMG·FinFET, DTCO/STCO |
-| **Part 2** | `CSL` | 1 | `[24-4]` | Peking Univ. · YMTC | 232-layer Xtacking 3-tier bonding, source-line shutter (SSA), 47.9 TOPS@INT8 |
-| **Part 2** | `Reliability` | 1 | `[35-2]` | Notre Dame · Univ. of Seoul · Samsung · Penn State | -5.2 V centered TLC MW placement, ISPP -97% · READ -96%, $V_{\text{PASS}} = 1\text{ V}$ PGM-inhibit |
-| **Part 2** | `HBF` | 1 | `[T3]` | Intel | AI memory hierarchy, `Tokens/sec/$` optimization, High Bandwidth Flash (HBF) |
-| **Part 2** | `Design/Arch` | 1 | `[SC2-4]` | Micron | NAND technology-to-system scaling mapping & memory-storage convergence |
+| **Part 1** | `CTF/Cell` | 1 | [`[11-7]`](#1-1-ctfcell-9th-generation-2tb-qlc-3d-nand-11-7-samsung-electronics) | Samsung Electronics | 9th-Gen 2Tb QLC, fluorine-free Mo gate, ONO redesign, HARC optimization |
+| **Part 1** | `F/G` | 1 | [`[11-8]`](#1-2-fg-240-layer-floating-gate-plc-nand-11-8-solidigm--sk-hynix) | Solidigm · SK Hynix | 240-layer FG PLC, 30.9 Gb/mm², digital-timing Timed SSPC |
+| **Part 1** | `Segmented CT` | 1 | [`[11-5]`](#1-3-segmented-ct-30-nm-z-pitch-asd-self-aligned-ctl-confinement--airgap-co-integration-11-5-imec--ku-leuven--kokusai-electric) | imec · KU Leuven · Kokusai Electric | 30 nm Z-pitch ASD self-aligned SiN CTL confinement, airgap, high-k liner |
+| **Part 1** | `MILC` | 1 | [`[11-6]`](#1-4-milc-multi-seed-milc-large-grain-si-channel-integration-11-6-sk-hynix) | SK Hynix | Multi-seed MILC large-grain Si channel, 176-WL (>500-WL), 3× cell current |
+| **Part 1** | `IGZO` | 1 | [`[38-2]`](#1-5-igzo-vertically-stacked-igzo-gaa-high-voltage-device-38-2-imec) | imec | Vertically stacked IGZO GAA HV device, BV > 27 V (OFF-state), 35 nm channel hole radius scaling & first array operation |
+| **Part 1** | **`Ferro`** | **8** | [`[2-1]`](#1-low-vpass-operation--poly-si-chip-level-demonstration-2-1-sk-hynix),[`[2-2]`](#2-pass-disturb-suppression--multi-bit-operation-2-3-kaist--2-2-postech--samsung),[`[2-3]`](#2-pass-disturb-suppression--multi-bit-operation-2-3-kaist--2-2-postech--samsung),[`[24-6]`](#4-fenand-array-based-in-storage-computing-for-moe-llm-24-6-peking-univ--beihang-univ),[`[32-4]`](#3-array-erase--endurance-challenges-in-oxide-os-and-2d-channel-fenand-32-5--35-3--40-4--32-4),[`[32-5]`](#3-array-erase--endurance-challenges-in-oxide-os-and-2d-channel-fenand-32-5--35-3--40-4--32-4),[`[35-3]`](#3-array-erase--endurance-challenges-in-oxide-os-and-2d-channel-fenand-32-5--35-3--40-4--32-4),[`[40-4]`](#3-array-erase--endurance-challenges-in-oxide-os-and-2d-channel-fenand-32-5--35-3--40-4--32-4) | SK Hynix · SAIT/Samsung · POSTECH · KAIST · NUS · Peking Univ. | 176L 4D FeNAND chip demo, Pass-Disturb suppression, OS/2D channels, endurance, ΔISC |
+| **Part 2** | `CBA` | 1 | [`[1-2]`](#2-1-cba-cell-periphery-wafer-bonding-separation--memory-specific-periphery-platform-1-2-sk-hynix-keynote) | SK Hynix | Cell-periphery wafer bonding separation, memory-specific HKMG·RMG·FinFET, DTCO/STCO |
+| **Part 2** | `CSL` | 1 | [`[24-4]`](#2-2-csl-source-line-shutter-ssa--xtacking-3-tier-compute-in-3d-nand-24-4-peking-univ--ymtc) | Peking Univ. · YMTC | 232-layer Xtacking 3-tier bonding, source-line shutter (SSA), 47.9 TOPS@INT8 |
+| **Part 2** | `Reliability` | 1 | [`[35-2]`](#2-3-reliability-negative-region--52-v-vt-placement--vpass1v-pgm-inhibit-35-2-notre-dame--univ-of-seoul--samsung--penn-state) | Notre Dame · Univ. of Seoul · Samsung · Penn State | -5.2 V centered TLC MW placement, ISPP -97% · READ -96%, $V_{\text{PASS}} = 1\text{ V}$ PGM-inhibit |
+| **Part 2** | `HBF` | 1 | [`[T3]`](#2-4-hbf-ai-memory-subsystems--high-bandwidth-flash-t3-intel-tutorial) | Intel | AI memory hierarchy, `Tokens/sec/$` optimization, High Bandwidth Flash (HBF) |
+| **Part 2** | `Design/Arch` | 1 | [`[SC2-4]`](#2-5-designarch-nand-technology-system-scaling--memory-storage-convergence-sc2-4-micron-short-course) | Micron | NAND technology-to-system scaling mapping & memory-storage convergence |
 
 ---
 
