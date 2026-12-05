@@ -1,0 +1,139 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE, SITE_URL, CATEGORIES } from '../consts';
+
+const xmlSitemapUrl = `${SITE_URL}/sitemap-index.xml`;
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const formatDate = (date: Date) =>
+  date.toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+  });
+---
+
+<BaseLayout
+  title="Sitemap"
+  description={`Complete page directory and published archive for ${SITE_TITLE}.`}
+>
+  <section class="hero">
+    <div class="hero-eyebrow">Site Directory</div>
+    <h1>Sitemap</h1>
+    <p class="hero-desc">
+      Human-readable directory of all pages, time-horizon tracks, and published notes on{' '}
+      <strong>{SITE_TITLE}</strong>. Search engines automatically index the XML sitemap via{' '}
+      <code>robots.txt</code>.
+    </p>
+  </section>
+
+  <section class="topic-section">
+    <div class="topic-section-header">
+      <h2>Core Pages</h2>
+      <span class="topic-count">4 pages</span>
+    </div>
+    <ul class="topic-post-list">
+      <li class="topic-post-item">
+        <a href="/">Home</a>
+        <span class="topic-post-date">Latest notes &amp; time-horizon filter</span>
+      </li>
+      <li class="topic-post-item">
+        <a href="/topics/">Topics</a>
+        <span class="topic-post-date">Patents, Conferences &amp; Industry tracks</span>
+      </li>
+      <li class="topic-post-item">
+        <a href="/about/">About</a>
+        <span class="topic-post-date">Editorial &amp; public-domain sourcing policy</span>
+      </li>
+      <li class="topic-post-item">
+        <a href="/rss/">RSS Feed</a>
+        <span class="topic-post-date">Subscribe via RSS 2.0</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="topic-section">
+    <div class="topic-section-header">
+      <h2>Time-Horizon Tracks</h2>
+      <span class="topic-count">{CATEGORIES.length} tracks</span>
+    </div>
+    <ul class="topic-post-list">
+      {CATEGORIES.map((cat) => (
+        <li class="topic-post-item">
+          <a href={`/?category=${encodeURIComponent(cat.id)}`}>{cat.id}</a>
+          <span class="topic-post-date">{cat.horizon} &mdash; {cat.subtitle}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="topic-section">
+    <div class="topic-section-header">
+      <h2>Published Notes</h2>
+      <span class="topic-count">{posts.length} {posts.length === 1 ? 'note' : 'notes'}</span>
+    </div>
+    <ul class="topic-post-list">
+      {posts.map((post) => (
+        <li class="topic-post-item">
+          <span>
+            <span class="topic-badge" style="margin-right: 0.5rem;">{post.data.category}</span>
+            <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+          </span>
+          <span class="topic-post-date">{formatDate(post.data.pubDate)}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="topic-section">
+    <div class="topic-section-header">
+      <h2>Machine-Readable XML Sitemap (SEO)</h2>
+      <span class="topic-count">For Search Crawlers</span>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem;">
+      <code
+        id="xml-sitemap-url"
+        style="padding: 0.5rem 0.8rem; border-radius: var(--radius-sm); background: var(--bg-page); border: 1px solid var(--border-strong); font-size: 0.84rem; color: var(--accent); word-break: break-all;"
+      >
+        {xmlSitemapUrl}
+      </code>
+      <button
+        id="copy-sitemap-btn"
+        type="button"
+        class="filter-btn active"
+        style="border-radius: var(--radius-sm);"
+      >
+        Copy XML URL
+      </button>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const btn = document.getElementById('copy-sitemap-btn');
+    const urlEl = document.getElementById('xml-sitemap-url');
+    if (!btn || !urlEl) return;
+
+    btn.addEventListener('click', async () => {
+      const text = (urlEl.textContent || '').trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.textContent = 'Copied!';
+        setTimeout(() => {
+          btn.textContent = 'Copy XML URL';
+        }, 1800);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(urlEl);
+        const sel = window.getSelection();
+        sel?.removeAllRanges();
+        sel?.addRange(range);
+      }
+    });
+  })();
+</script>
