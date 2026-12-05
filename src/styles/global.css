@@ -900,7 +900,7 @@ samp {
     display: grid;
     grid-template-columns: minmax(0, var(--prose-width)) 250px;
     gap: 2.5rem;
-    align-items: start;
+    align-items: stretch;
     justify-content: center;
   }
 
@@ -911,6 +911,7 @@ samp {
 
   .toc-sidebar {
     display: block;
+    align-self: stretch;
   }
 
   .toc-sticky {
@@ -918,7 +919,7 @@ samp {
     top: 88px;
     max-height: calc(100vh - 110px);
     overflow-y: auto;
-    padding-left: 1rem;
+    padding-left: 0.9rem;
     border-left: 1px solid var(--border-subtle);
   }
 }
@@ -939,7 +940,7 @@ samp {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
+  gap: 0.18rem;
 }
 
 .toc-item.toc-depth-3 {
@@ -948,12 +949,13 @@ samp {
 
 .toc-link {
   display: block;
-  padding: 0.3rem 0.5rem;
+  padding: 0.34rem 0.55rem;
   border-radius: 4px;
+  border-left: 2.5px solid transparent;
   font-size: 0.8rem;
   line-height: 1.4;
   color: var(--text-muted);
-  transition: color 0.15s ease, background-color 0.15s ease;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
 
 .toc-link:hover {
@@ -964,7 +966,8 @@ samp {
 .toc-link.active {
   color: var(--accent);
   background-color: var(--accent-soft);
-  font-weight: 600;
+  border-left-color: var(--accent);
+  font-weight: 700;
 }
 
 /* Mobile Floating Contents & Top Controls (< 1200px) */

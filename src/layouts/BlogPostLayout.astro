@@ -203,34 +203,65 @@ const categoryHref = category === 'Editorial' ? '/' : `/?category=${encodeURICom
       });
     }
 
-    // 2. Desktop & Mobile ToC Active Section Highlighting
+    // 2. Deterministic Scroll-Spy Active Section Highlighting (Up & Down)
     const tocLinks = Array.from(document.querySelectorAll('[data-toc-slug]'));
+    const tocSticky = document.querySelector('.toc-sticky');
     if (tocLinks.length > 0 && prose) {
       const slugs = [...new Set(tocLinks.map((a) => a.dataset.tocSlug))];
       const targets = slugs
         .map((slug) => document.getElementById(slug))
         .filter(Boolean);
 
+      let currentSlug = '';
       const setActive = (slug) => {
+        if (!slug || slug === currentSlug) return;
+        currentSlug = slug;
         tocLinks.forEach((link) => {
-          link.classList.toggle('active', link.dataset.tocSlug === slug);
+          const isMatch = link.dataset.tocSlug === slug;
+          link.classList.toggle('active', isMatch);
+          if (isMatch && link.classList.contains('toc-link') && tocSticky) {
+            const box = tocSticky.getBoundingClientRect();
+            const item = link.getBoundingClientRect();
+            if (item.top < box.top + 36 || item.bottom > box.bottom - 36) {
+              link.scrollIntoView({ block: 'nearest' });
+            }
+          }
         });
       };
 
-      if (targets.length > 0 && 'IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(
-          (entries) => {
-            const visible = entries
-              .filter((e) => e.isIntersecting)
-              .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-            if (visible.length > 0) {
-              setActive(visible[0].target.id);
-            }
-          },
-          { rootMargin: '-80px 0px -65% 0px', threshold: 0 }
-        );
-        targets.forEach((el) => observer.observe(el));
-      }
+      const updateActiveHeading = () => {
+        if (targets.length === 0) return;
+        const atBottom =
+          window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
+        if (atBottom) {
+          setActive(targets[targets.length - 1].id);
+          return;
+        }
+        const offset = 120;
+        let active = targets[0].id;
+        for (const el of targets) {
+          if (el.getBoundingClientRect().top <= offset) {
+            active = el.id;
+          } else {
+            break;
+          }
+        }
+        setActive(active);
+      };
+
+      let ticking = false;
+      const onScroll = () => {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(() => {
+          updateActiveHeading();
+          ticking = false;
+        });
+      };
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      updateActiveHeading();
     }
 
     // 3. Mobile ToC Drawer & Scroll-to-Top
