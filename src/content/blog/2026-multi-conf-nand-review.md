@@ -1,7 +1,8 @@
 ---
-title: "[2026 Multi-Conf Review] 15 Key NAND & Emerging Memory Papers Across ISSCC, IRPS, ESSERC & SISC 2026"
-description: "Factual technical review of 15 key NAND Flash, high-voltage periphery, ferroelectric (FeNAND/FeFET), and oxide-semiconductor channel presentations across IEEE ISSCC (3), IRPS (7), ESSERC (4), and SISC (1, Preview) 2026."
+title: "[2026 Multi-Conf Review] 14 Key NAND & Emerging Memory Papers Across ISSCC, IRPS, ESSERC & SISC 2026"
+description: "Factual technical review of 14 key NAND Flash, high-voltage periphery, ferroelectric (FeNAND/FeFET), and oxide-semiconductor channel presentations across IEEE ISSCC (2), IRPS (7), ESSERC (4), and SISC (1, Preview) 2026."
 pubDate: 2026-12-06T11:20:00+09:00
+updatedDate: 2026-12-06T12:20:00+09:00
 category: "Conferences"
 source: "IEEE ISSCC · IRPS · ESSERC · SISC 2026"
 tags: ["ISSCC2026", "IRPS2026", "ESSERC2026", "SISC2026", "3D-NAND", "CBA", "FeNAND", "FeFET", "IGZO", "Reliability"]
@@ -13,26 +14,25 @@ tags: ["ISSCC2026", "IRPS2026", "ESSERC2026", "SISC2026", "3D-NAND", "CBA", "FeN
 
 ---
 
-## Intro — Overview of 15 Key NAND Presentations Across ISSCC, IRPS, ESSERC & SISC 2026
+## Intro — Overview of 14 Key NAND Presentations Across ISSCC, IRPS, ESSERC & SISC 2026
 
-Across four specialized 2026 IEEE conferences spanning circuits, reliability, devices, and interfaces, **15 key presentations (8 technical categories)** covering 3D NAND Flash arrays, high-voltage periphery, ferroelectric memories (FeNAND/FeFET), oxide-semiconductor (IGZO / $\text{In}_2\text{O}_3$) channels, and AI systems are organized into four conference-based parts:
+Across four specialized 2026 IEEE conferences spanning circuits, reliability, devices, and interfaces, **14 key presentations (7 technical categories)** covering 3D NAND Flash arrays, high-voltage periphery, ferroelectric memories (FeNAND/FeFET), oxide-semiconductor (IGZO / $\text{In}_2\text{O}_3$) channels, and AI systems are organized into four conference-based parts:
 
-- **Part 1. IEEE ISSCC 2026 — Circuits · Chips · Interfaces (3 papers · 20.0%):** `CBA` (1), `Ferro` (1), `Design/Arch` (1).
-- **Part 2. IEEE IRPS 2026 — Reliability · High-Voltage Periphery · FeNAND Physics (7 papers · 46.7%):** `Periphery` (1), `CTF/Cell` (1), `Ferro` (3), `Reliability` (1), `AI System` (1).
-- **Part 3. IEEE ESSERC 2026 — Vertical Single-Crystal FeFET & Oxide-Channel Devices (4 papers · 26.7%):** `Ferro` (2), `IGZO` (2).
-- **Part 4. IEEE SISC 2026 — Interface Charge-Trapping Invited Talk Preview (1 talk · 6.7%):** `Ferro` (1).
+- **Part 1. IEEE ISSCC 2026 — Circuits · Chips (2 papers · 14.3%):** `CBA` (1), `Ferro` (1).
+- **Part 2. IEEE IRPS 2026 — Reliability · High-Voltage Periphery · FeNAND Physics (7 papers · 50.0%):** `Periphery` (1), `CTF/Cell` (1), `Ferro` (3), `Reliability` (1), `AI System` (1).
+- **Part 3. IEEE ESSERC 2026 — Vertical Single-Crystal FeFET & Oxide-Channel Devices (4 papers · 28.6%):** `Ferro` (2), `IGZO` (2).
+- **Part 4. IEEE SISC 2026 — Interface Charge-Trapping Invited Talk Preview (1 talk · 7.1%):** `Ferro` (1).
 
-![2026 ISSCC IRPS ESSERC SISC 15 Key NAND Presentations by Conference and Category](/images/2026-multi-conf/conf2026_4confs_overview.svg)
+![2026 ISSCC IRPS ESSERC SISC 14 Key NAND Presentations by Conference and Category](/images/2026-multi-conf/conf2026_4confs_overview.svg)
 
-*Fig. 1 — Distribution of 15 key NAND presentations across 4 conferences (Parts 1–4) and 8 technical categories from IEEE ISSCC, IRPS, ESSERC, and SISC 2026.*
+*Fig. 1 — Distribution of 14 key NAND presentations across 4 conferences (Parts 1–4) and 7 technical categories from IEEE ISSCC, IRPS, ESSERC, and SISC 2026.*
 
-### Summary Table of All 15 Presentations
+### Summary Table of All 14 Presentations
 
 | Part (Conference) | Category | Paper ID | Affiliation | Source-Disclosed Highlights |
 | :--- | :--- | :--- | :--- | :--- |
 | **Part 1 (ISSCC)** | `CBA` | [`[15.1]`](#1-1-cba-332-layer-3-deck-cba-2tb-qlc-3d-flash-151-kioxia--sandisk) | Kioxia · SanDisk | 332-layer (3-Deck) CBA 2Tb QLC, 37.6 Gb/mm², >85 MB/s, 4.8 Gb/s |
 | **Part 1 (ISSCC)** | `Ferro` | [`[30.6]`](#1-2-ferro-16mb-phase-domain-fenand-near-memory-ann-search-306-imecas--ucas--columbia-univ) | IMECAS · UCAS · Columbia | 16Mb Phase-Domain FeNAND ANN search, 166.8 TOPS/W, >12.8× latency reduction |
-| **Part 1 (ISSCC)** | `Design/Arch` | [`[37.8]`](#1-3-designarch-17-gbspin-local-dqs-recovery-nand-parallel-receiver-378-postech--samsung-electronics) | POSTECH · Samsung | 17 Gb/s/pin, 0.87 pJ/b Local DQS Recovery NAND parallel receiver |
 | **Part 2 (IRPS)** | `Periphery` | [`[N1]`](#2-1-periphery-evaluation-of-20-v-high-voltage-pass-transistor-alternatives-for-1000-layer-3d-nand-n1-knu--samsung--applied-materials) | KNU · Samsung · AMAT | 20 V+ HV pass-transistor alternatives (FinFET · Rec. S/D · BCAT) TCAD for 1,000-layer 3D NAND |
 | **Part 2 (IRPS)** | `CTF/Cell` | [`[N2]`](#2-2-ctfcell-poly-si-channel-induced-3d-nand-vt-time-instability-from-rt-to-42-k-n2-d-g-refaldi-et-al) | D. G. Refaldi et al. | Poly-Si channel $V_T$ time instability RT → 4.2 K analysis, ~150 K turnaround peak |
 | **Part 2 (IRPS)** | `Ferro` | [`[F1]`](#2-3-ferro-high-field-ahi-breakdown-mechanism-limiting-3d-fenand-write-endurance-f1-kaist--highlighted) | KAIST *(Highlighted)* | AHI-induced gate-stack BD during PRG limiting 3D FeNAND write endurance |
@@ -48,9 +48,9 @@ Across four specialized 2026 IEEE conferences spanning circuits, reliability, de
 
 ---
 
-## Part 1. IEEE ISSCC 2026 — Circuits · Chips · Interfaces (3 Papers · 20.0%)
+## Part 1. IEEE ISSCC 2026 — Circuits · Chips (2 Papers · 14.3%)
 
-Held in San Francisco in February 2026, ISSCC 2026 featured one pure 3D NAND Flash memory die (`15.1`), one near-memory computing FeNAND macro (`30.6`), and one high-speed NAND interface receiver (`37.8`).
+Held in San Francisco in February 2026, ISSCC 2026 featured one pure 3D NAND Flash memory die (`15.1`) and one near-memory computing FeNAND macro (`30.6`).
 
 ### 1-1. [CBA] 332-Layer 3-Deck CBA 2Tb QLC 3D Flash (`[15.1]` Kioxia · SanDisk)
 
@@ -71,16 +71,9 @@ Held in San Francisco in February 2026, ISSCC 2026 featured one pure 3D NAND Fla
   - Demonstrates a 16Mb near-memory Phase-Domain-Computing ferroelectric NAND (FeNAND) macro targeting approximate nearest neighbor (ANN) vector search for edge AI.
   - Executes 512 256-dimensional cosine similarity searches in a single operation, achieving **166.8 TOPS/W** energy efficiency and **>12.8×** latency reduction over the baseline.
 
-### 1-3. [Design/Arch] 17 Gb/s/pin Local DQS Recovery NAND Parallel Receiver (`[37.8]` POSTECH · Samsung Electronics)
-
-- **Paper:** *A 0.87pJ/b 17Gb/s/pin Parallel Receiver with a Local DQS Recovery for Supply-Noise-Tolerant DQS Distribution in High-Performance NAND Flash Interfaces* ([ISSCC 2026 Portal](https://www.isscc.org/))
-- **Key Technical Summary:**
-  - Reports a **17 Gb/s/pin**, **0.87 pJ/b** parallel receiver combining dual DQS trees with Local DQS Recovery for high-speed NAND Flash interfaces.
-  - Implements a supply-noise-induced jitter (PSIJ)-tolerant DQS distribution scheme, improving power efficiency and signal integrity for high-bandwidth NAND interfaces.
-
 ---
 
-## Part 2. IEEE IRPS 2026 — Reliability · High-Voltage Periphery · FeNAND Physics (7 Papers · 46.7%)
+## Part 2. IEEE IRPS 2026 — Reliability · High-Voltage Periphery · FeNAND Physics (7 Papers · 50.0%)
 
 At IRPS 2026 (March 2026), key papers and workshops examined high-voltage pass-transistor alternatives for 1,000-layer 3D NAND, cryogenic (4.2 K) reliability of Poly-Si channels, and high-field breakdown and gate-side-injection switching dynamics in 3D FeNAND.
 
@@ -135,7 +128,7 @@ At IRPS 2026 (March 2026), key papers and workshops examined high-voltage pass-t
 
 ---
 
-## Part 3. IEEE ESSERC 2026 — Vertical Single-Crystal FeFET & Oxide-Channel Devices (4 Papers · 26.7%)
+## Part 3. IEEE ESSERC 2026 — Vertical Single-Crystal FeFET & Oxide-Channel Devices (4 Papers · 28.6%)
 
 At ESSERC 2026 (September 2026, Palma de Mallorca, Spain), four papers addressed 3D-stackable vertical single-crystal Si-channel FeFETs and thermal-budget, contact, and capping engineering for oxide-semiconductor (IGO, IWO, IGZO, $\text{In}_2\text{O}_3$) channels.
 
@@ -176,7 +169,7 @@ At ESSERC 2026 (September 2026, Palma de Mallorca, Spain), four papers addressed
 
 ---
 
-## Part 4. IEEE SISC 2026 — Interface Charge-Trapping Invited Talk Preview (1 Talk · 6.7%)
+## Part 4. IEEE SISC 2026 — Interface Charge-Trapping Invited Talk Preview (1 Talk · 7.1%)
 
 Scheduled for December 9–12, 2026 in San Diego, CA, SISC 2026 features an invited talk examining the role of charge trapping in the reliability of ferroelectric capacitors and FeFETs.
 
@@ -188,10 +181,10 @@ Scheduled for December 9–12, 2026 in San Diego, CA, SISC 2026 features an invi
 
 ---
 
-## Summary — Breakdown & Factual Recap of 15 Multi-Conference Presentations
+## Summary — Breakdown & Factual Recap of 14 Multi-Conference Presentations
 
-- **Category Distribution:** Across 15 presentations (8 categories), **`Ferro`** accounts for the largest share at 7 papers (46.7%), followed by `IGZO` at 2 papers (13.3%), and 1 paper (6.7%) each in `CBA`, `CTF/Cell`, `Periphery`, `Design/Arch`, `AI System`, and `Reliability`.
-- **ISSCC 2026 (3 papers):** Kioxia · SanDisk 332-layer 3-Deck CBA 2Tb QLC (37.6 Gb/mm², >85 MB/s, 4.8 Gb/s), IMECAS 16Mb Phase-Domain FeNAND ANN search (166.8 TOPS/W), and POSTECH · Samsung 17 Gb/s/pin 0.87 pJ/b NAND receiver.
+- **Category Distribution:** Across 14 presentations (7 categories), **`Ferro`** accounts for the largest share at 7 papers (50.0%), followed by `IGZO` at 2 papers (14.3%), and 1 paper (7.1%) each in `CBA`, `CTF/Cell`, `Periphery`, `AI System`, and `Reliability`.
+- **ISSCC 2026 (2 papers):** Kioxia · SanDisk 332-layer 3-Deck CBA 2Tb QLC (37.6 Gb/mm², >85 MB/s, 4.8 Gb/s) and IMECAS 16Mb Phase-Domain FeNAND ANN search (166.8 TOPS/W).
 - **IRPS 2026 (7 papers):** KNU · Samsung · AMAT 1,000-layer 3D NAND 20 V+ HV pass-transistor evaluation, Poly-Si channel $V_T$ instability from RT to 4.2 K (~150 K peak), KAIST 3D FeNAND AHI breakdown (*Highlighted*), Penn State · Notre Dame · Samsung · GF GSI FeFET $\Phi_M$ engineering (−9 V/+10 V, $V_{\text{PASS}}=7\text{ V}$ disturb-immune), domain-pinning modeling, and reliability / Edge AI workshops.
 - **ESSERC 2026 (4 papers):** IMECAS dual-layer stacked vertical single-crystal Si-channel FeFET (40 nm $L_g$, 10 ns immediate read), IGO (650 °C 30 min) vs. IWO (650 °C 10 min) oxide-channel FeFET thermal limits, Ru S/D 20 nm vertical CAA IGZO FET (450 °C), and IBM channel-capped IGZO/$\text{In}_2\text{O}_3$ transistors.
 - **SISC 2026 (1 talk · Preview):** University of Tokyo Prof. Kasidit Toprasertpong's invited talk on charge trapping in HZO FeCAP and FeFET reliability.
@@ -201,7 +194,7 @@ Scheduled for December 9–12, 2026 in San Diego, CA, SISC 2026 features an invi
 ## References
 
 - **Official Conference Portals & Technical Disclosures:**
-  - [IEEE ISSCC 2026 Official Portal](https://www.isscc.org/) / [Kioxia Technology Release](https://www.kioxia.com/en-jp/rd/technology.html) (Papers `[15.1]`, `[30.6]`, `[37.8]`)
+  - [IEEE ISSCC 2026 Official Portal](https://www.isscc.org/) / [Kioxia Technology Release](https://www.kioxia.com/en-jp/rd/technology.html) (Papers `[15.1]`, `[30.6]`)
   - [IEEE IRPS 2026 Official Portal](https://irps.org/) / [KAIST IRPS 2026 Highlighted Paper DOI: 10.1109/irps61424.2026.11499295](https://doi.org/10.1109/irps61424.2026.11499295) (Papers `[N1]`, `[N2]`, `[F1]`, `[F2]`, `[F3]`, `[WS1]`, `[WS4]`)
   - [IEEE ESSERC 2026 Official Portal](https://www.esserc2026.org/) (Papers `[8102]`, `[8383]`, `[8531]`, `[8375]`)
   - [IEEE SISC 2026 Official Portal](https://www.ieeesisc.org/) (Invited Talk `[INV1]`)
