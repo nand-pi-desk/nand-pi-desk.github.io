@@ -35,6 +35,12 @@ export const CATEGORY_IDS = ['Patents', 'Conferences', 'Industry', 'Editorial'] 
 export const GOOGLE_SITE_VERIFICATION = 'obm-MRudf-Cr9XJMaQAm-hULyYvXaqOD3T-pTTilsmE';
 
 /**
+ * Google Analytics 4 (GA4) Measurement ID (e.g., 'G-XXXXXXXXXX').
+ * Leave empty ('') to disable analytics tracking.
+ */
+export const GA_MEASUREMENT_ID = 'G-ZSM2FMN2EH';
+
+/**
  * Giscus comments configuration (powered by GitHub Discussions).
  * Fill in repoId and categoryId from https://giscus.app to activate comments immediately.
  */
