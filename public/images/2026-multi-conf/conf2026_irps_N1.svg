@@ -1,0 +1,50 @@
+<svg viewBox="0 0 680 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IRPS26-N1 Scalable HV Pass Transistor Structures">
+  <rect x="0" y="0" width="680" height="310" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="0" y="0" width="680" height="44" rx="12" fill="#0f172a"/>
+  <rect x="0" y="32" width="680" height="12" fill="#0f172a"/>
+  <text x="18" y="21" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">[N1] Scalable HV Pass Transistors Toward 1000L 3D NAND — KNU · Samsung · AMAT</text>
+  <text x="18" y="37" font-family="sans-serif" font-size="10" fill="#94a3b8">N.-J. Kim, H.-W. Shin, B.-C. Jang et al. · 20 V+ HV Pass Transistor Structure Comparison</text>
+  <rect x="556" y="10" width="108" height="22" rx="11" fill="#be123c"/>
+  <text x="610" y="25" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#fff">IRPS 2026 · Periphery</text>
+
+  <!-- 3 Candidate Scalable HV Structures -->
+  <rect x="16" y="56" width="206" height="162" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="119" y="74" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b">Candidate 1: HV FinFET</text>
+  <!-- FinFET schematic -->
+  <rect x="34" y="156" width="170" height="22" fill="#e2e8f0" stroke="#64748b"/>
+  <rect x="96" y="108" width="46" height="50" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="80" y="92" width="78" height="32" rx="3" fill="#3b82f6" opacity="0.85"/>
+  <text x="119" y="112" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#fff">3D Fin Gate</text>
+  <text x="119" y="144" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#92400e">Si Fin</text>
+  <text x="119" y="200" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#475569">Gate Control ↑ · Area Scaling</text>
+
+  <rect x="237" y="56" width="206" height="162" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="340" y="74" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b">Candidate 2: Recessed S/D</text>
+  <!-- Recessed S/D schematic -->
+  <rect x="255" y="128" width="170" height="50" fill="#e2e8f0" stroke="#64748b"/>
+  <rect x="261" y="118" width="42" height="34" rx="2" fill="#86efac" stroke="#16a34a"/>
+  <rect x="377" y="118" width="42" height="34" rx="2" fill="#86efac" stroke="#16a34a"/>
+  <rect x="312" y="102" width="56" height="24" rx="3" fill="#3b82f6"/>
+  <text x="340" y="118" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#fff">HV Gate</text>
+  <text x="282" y="139" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#14532d">Rec. S</text>
+  <text x="398" y="139" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#14532d">Rec. D</text>
+  <text x="340" y="200" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#475569">Lower Junction Field · Recessed S/D</text>
+
+  <rect x="458" y="56" width="206" height="162" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.2"/>
+  <text x="561" y="74" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#be123c">Candidate 3: Buried Gate (BCAT)</text>
+  <!-- Buried Gate schematic -->
+  <rect x="476" y="106" width="170" height="72" fill="#e2e8f0" stroke="#64748b"/>
+  <rect x="482" y="106" width="44" height="22" fill="#86efac" stroke="#16a34a"/>
+  <rect x="596" y="106" width="44" height="22" fill="#86efac" stroke="#16a34a"/>
+  <rect x="538" y="96" width="46" height="58" rx="4" fill="#be123c"/>
+  <text x="561" y="130" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#fff">Buried</text>
+  <text x="561" y="143" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#fff">Gate</text>
+  <text x="561" y="200" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#9f1239">Longer Leff · High-Voltage Support</text>
+
+  <!-- Bottom Evaluation Bar -->
+  <rect x="16" y="228" width="648" height="52" rx="8" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="28" y="247" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#9f1239">Physics-Based, Variation-Aware TCAD Evaluation Target (1,000-Layer 3D NAND Periphery)</text>
+  <text x="28" y="266" font-family="sans-serif" font-size="9.5" fill="#1e293b">• Overcome die-area bottleneck of planar HV (20 V+ PGM/ERS)  |  • Compare performance, reliability, and variation</text>
+
+  <text x="16" y="298" font-family="sans-serif" font-size="9.5" fill="#64748b">* Conceptual diagram based on IEEE IRPS 2026 KNU·Samsung·AMAT public summary (not original paper figure)</text>
+</svg>

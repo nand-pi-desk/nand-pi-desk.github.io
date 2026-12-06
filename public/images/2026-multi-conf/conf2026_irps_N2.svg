@@ -1,0 +1,55 @@
+<svg viewBox="0 0 680 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IRPS26-N2 Poly-Si Channel Vth Time Instability Temperature Turnaround">
+  <rect x="0" y="0" width="680" height="310" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="0" y="0" width="680" height="44" rx="12" fill="#0f172a"/>
+  <rect x="0" y="32" width="680" height="12" fill="#0f172a"/>
+  <text x="18" y="21" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">[N2] Poly-Si Channel-Induced 3D NAND VT Time Instability — D. G. Refaldi et al.</text>
+  <text x="18" y="37" font-family="sans-serif" font-size="10" fill="#94a3b8">RT → 4.2 K Wide-Temp Analysis · ~150 K Non-Monotonic Turnaround Conceptual Plot</text>
+  <rect x="556" y="10" width="108" height="22" rx="11" fill="#be123c"/>
+  <text x="610" y="25" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#fff">IRPS 2026 · CTF/Cell</text>
+
+  <!-- Left: Non-monotonic Temperature Curve -->
+  <rect x="16" y="56" width="356" height="224" rx="10" fill="#ffffff" stroke="#be123c" stroke-width="1.2"/>
+  <text x="28" y="75" font-family="sans-serif" font-size="11" font-weight="700" fill="#be123c">Cell VT Time Instability vs. Temperature (Turnaround)</text>
+
+  <!-- Axes -->
+  <line x1="60" y1="234" x2="348" y2="234" stroke="#334155" stroke-width="1.5"/>
+  <line x1="60" y1="96" x2="60" y2="234" stroke="#334155" stroke-width="1.5"/>
+  <text x="204" y="266" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#334155">Temperature T (4.2 K → 300 K)</text>
+  <text x="36" y="168" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#334155" transform="rotate(-90 36 168)">ΔVT Instability</text>
+
+  <!-- Peak guide line at ~150K -->
+  <line x1="192" y1="108" x2="192" y2="234" stroke="#be123c" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <!-- Turnaround curve (conceptual qualitative) -->
+  <path d="M 76 212 C 118 196, 154 114, 192 114 C 232 114, 274 166, 330 186" fill="none" stroke="#be123c" stroke-width="3"/>
+  <circle cx="76" cy="212" r="4.5" fill="#2563eb"/>
+  <circle cx="192" cy="114" r="5.5" fill="#be123c"/>
+  <circle cx="330" cy="186" r="4.5" fill="#0f172a"/>
+
+  <text x="76" y="248" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb">4.2 K</text>
+  <text x="192" y="248" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#be123c">~150 K (Peak)</text>
+  <text x="330" y="248" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0f172a">RT (~300 K)</text>
+
+  <text x="128" y="148" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb">Drops below 150 K ↓</text>
+  <text x="272" y="142" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#be123c">Rises RT→150 K ↑</text>
+
+  <!-- Right: Poly-Si GB Physics & TCAD Explanation -->
+  <rect x="386" y="56" width="278" height="224" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="398" y="75" font-family="sans-serif" font-size="11" font-weight="700" fill="#0f172a">Poly-Si Grain Boundary (GB) Physics</text>
+
+  <rect x="400" y="88" width="250" height="54" rx="6" fill="#fef3c7" stroke="#d97706"/>
+  <text x="410" y="105" font-family="sans-serif" font-size="10" font-weight="700" fill="#92400e">1. Poly-Si Channel GB Traps</text>
+  <text x="410" y="121" font-family="sans-serif" font-size="9.2" fill="#334155">Charge capture/emission at vertical Poly-Si</text>
+  <text x="410" y="135" font-family="sans-serif" font-size="9.2" fill="#334155">channel GB defects drives ID and VT instability</text>
+
+  <rect x="400" y="150" width="250" height="56" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="410" y="167" font-family="sans-serif" font-size="10" font-weight="700" fill="#0f172a">2. TCAD Turnaround Root-Cause Analysis</text>
+  <text x="410" y="183" font-family="sans-serif" font-size="9.2" fill="#334155">Temp-dependent GB trapped carrier density</text>
+  <text x="410" y="197" font-family="sans-serif" font-size="9.2" fill="#334155">and electrostatic impact on cell VT</text>
+
+  <rect x="400" y="214" width="250" height="54" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="410" y="231" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e40af">3. Cryogenic (4.2 K) Reliability Implication</text>
+  <text x="410" y="247" font-family="sans-serif" font-size="9.2" fill="#1e293b">Turnaround below 150 K means cryo 3D NAND</text>
+  <text x="410" y="261" font-family="sans-serif" font-size="9.2" fill="#1e293b">VT instability does not worsen vs. RT</text>
+
+  <text x="16" y="298" font-family="sans-serif" font-size="9.5" fill="#64748b">* Conceptual curve based on IEEE IRPS 2026 D. G. Refaldi et al. public abstract (not to scale; not original figure)</text>
+</svg>

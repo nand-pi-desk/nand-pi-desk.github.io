@@ -1,0 +1,73 @@
+<svg viewBox="0 0 680 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ISSCC26-15.1 Kioxia SanDisk 2Tb QLC 332L CBA">
+  <rect x="0" y="0" width="680" height="310" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="0" y="0" width="680" height="44" rx="12" fill="#0f172a"/>
+  <rect x="0" y="32" width="680" height="12" fill="#0f172a"/>
+  <text x="18" y="21" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">[15.1] 2Tb QLC 6-Plane 332L CBA BiCS10 3D Flash — Kioxia · SanDisk</text>
+  <text x="18" y="37" font-family="sans-serif" font-size="10" fill="#94a3b8">J. M. Thimmaiah et al. · 37.6 Gb/mm² · 1×6 Plane CBA Floorplan &amp; Power/Sensing Arch.</text>
+  <rect x="546" y="10" width="118" height="22" rx="11" fill="#be123c"/>
+  <text x="605" y="25" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#fff">ISSCC 2026 · CBA</text>
+
+  <!-- Left: CBA 3-Deck 332L + 1x6 Plane Architecture -->
+  <rect x="16" y="56" width="320" height="224" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="28" y="75" font-family="sans-serif" font-size="11" font-weight="700" fill="#0f172a">CBA 3-Deck 332-WL &amp; 1×6 Plane Structure</text>
+
+  <!-- Top Metal Power Grid -->
+  <rect x="32" y="86" width="288" height="22" rx="4" fill="#334155"/>
+  <text x="176" y="101" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#fff">Dedicated Top-Metal Power Grid (Low IR Drop / Bounce)</text>
+
+  <!-- 1x6 Plane Cell Array Wafer (332L 3-Deck) -->
+  <rect x="32" y="112" width="288" height="58" rx="4" fill="#fff1f2" stroke="#be123c" stroke-width="1.3"/>
+  <text x="176" y="128" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#be123c">Cell Array Wafer — 332-WL (3-Deck) · 2Tb QLC</text>
+  <g fill="#fecdd3" stroke="#e11d48" stroke-width="1">
+    <rect x="42" y="135" width="40" height="26" rx="2"/>
+    <rect x="88" y="135" width="40" height="26" rx="2"/>
+    <rect x="134" y="135" width="40" height="26" rx="2"/>
+    <rect x="180" y="135" width="40" height="26" rx="2"/>
+    <rect x="226" y="135" width="40" height="26" rx="2"/>
+    <rect x="272" y="135" width="40" height="26" rx="2"/>
+  </g>
+  <text x="62" y="152" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#881337">P0</text>
+  <text x="108" y="152" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#881337">P1</text>
+  <text x="154" y="152" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#881337">P2</text>
+  <text x="200" y="152" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#881337">P3</text>
+  <text x="246" y="152" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#881337">P4</text>
+  <text x="292" y="152" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#881337">P5</text>
+
+  <!-- CBA Wafer Bonding Interface -->
+  <rect x="32" y="174" width="288" height="20" rx="3" fill="#fef3c7" stroke="#d97706" stroke-dasharray="4 2"/>
+  <text x="176" y="188" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#92400e">CBA Direct Wafer Bonding (1×6 Layout Cuts BP Overhead)</text>
+
+  <!-- CMOS Peri Wafer -->
+  <rect x="32" y="198" width="288" height="44" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="176" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e3a8a">CMOS Peri Wafer — LBUS Coupling Sense</text>
+  <text x="176" y="233" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#1e40af">Bus Idle Sleep (µA Standby) · 4.8 Gb/s Toggle DDR6.0 / PI-LTT</text>
+
+  <text x="176" y="264" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#475569">2×3 → 1×6 plane shift reduces bonding pad area overhead</text>
+
+  <!-- Right: Verified Key Specifications -->
+  <rect x="352" y="56" width="312" height="224" rx="10" fill="#ffffff" stroke="#be123c" stroke-width="1.2"/>
+  <text x="364" y="75" font-family="sans-serif" font-size="11" font-weight="700" fill="#be123c">ISSCC 2026 Measured Key Specs (BiCS10 QLC)</text>
+
+  <rect x="366" y="88" width="136" height="52" rx="6" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="434" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#be123c">37.6 Gb/mm²</text>
+  <text x="434" y="128" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#475569">QLC Areal Bit Density</text>
+
+  <rect x="514" y="88" width="136" height="52" rx="6" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="582" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#be123c">332 Layers</text>
+  <text x="582" y="128" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#475569">3-Deck · 2Tb 4b/cell</text>
+
+  <rect x="366" y="148" width="136" height="52" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="434" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#1d4ed8">&gt;85 MB/s</text>
+  <text x="434" y="188" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#475569">QLC Write Throughput</text>
+
+  <rect x="514" y="148" width="136" height="52" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="582" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#1d4ed8">4.8 Gb/s</text>
+  <text x="582" y="188" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#475569">Toggle DDR6.0 / PI-LTT</text>
+
+  <rect x="366" y="210" width="284" height="58" rx="6" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="378" y="228" font-family="sans-serif" font-size="10" font-weight="700" fill="#15803d">Key Circuit/Power Tech (Multi-Stacked AI Pkg)</text>
+  <text x="378" y="245" font-family="sans-serif" font-size="9.2" fill="#1e293b">• LBUS Coupling Sense (Improves write speed/efficiency)</text>
+  <text x="378" y="260" font-family="sans-serif" font-size="9.2" fill="#1e293b">• Bus Idle Sleep (Cuts unselected die standby to µA)</text>
+
+  <text x="16" y="298" font-family="sans-serif" font-size="9.5" fill="#64748b">* Conceptual diagram based on IEEE ISSCC 2026 Paper 15.1 (Kioxia·SanDisk disclosure / PC Watch); not original figure.</text>
+</svg>
