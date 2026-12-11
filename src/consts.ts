@@ -35,6 +35,13 @@ export const CATEGORY_IDS = ['Patents', 'Conferences', 'Industry', 'Editorial'] 
 export const GOOGLE_SITE_VERIFICATION = 'obm-MRudf-Cr9XJMaQAm-hULyYvXaqOD3T-pTTilsmE';
 
 /**
+ * Naver Search Advisor verification code.
+ * Leave empty ('') to omit the meta tag. Paste your verification token string
+ * to automatically render <meta name="naver-site-verification" content="..." /> in <head>.
+ */
+export const NAVER_SITE_VERIFICATION = '7da1c3284fa91cb0195dd4de291da3c1adec7484';
+
+/**
  * Google Analytics 4 (GA4) Measurement ID (e.g., 'G-XXXXXXXXXX').
  * Leave empty ('') to disable analytics tracking.
  */
