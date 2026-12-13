@@ -2,6 +2,7 @@
 title: "[NAND Patent Trends] 3D NAND Key Cell & Channel Patent Trends Across 5 Camps (2022-Q1 – 2026-Q3): Ferro · Segmented CT · MILC"
 description: "Quantitative analysis of 4,157 first-published 3D NAND patent families across Samsung Electronics, SK hynix · Solidigm, Micron, Kioxia · SanDisk, and YMTC (2022-Q1 – 2026-Q3), tracking quarterly shares and representative filings in Ferro, Segmented CT, and MILC."
 pubDate: 2026-12-13T16:58:00+09:00
+updatedDate: 2026-12-13T17:12:00+09:00
 category: "Patents"
 source: "EPO OPS 19-Quarter Patent Census (2022-Q1 – 2026-Q3)"
 tags: ["3D-NAND", "Patents", "Ferro", "FeNAND", "Segmented-CT", "MILC", "Samsung", "SK-hynix", "Kioxia", "Micron", "YMTC"]
@@ -9,7 +10,7 @@ tags: ["3D-NAND", "Patents", "Ferro", "FeNAND", "Segmented-CT", "MILC", "Samsung
 
 > **Data Source & Counting Methodology**  
 > This report aggregates **4,157 INPADOC first-published 3D NAND patent families** across the five global NAND camps (`Samsung Electronics`, `SK hynix · Solidigm`, `Micron`, `Kioxia · SanDisk`, and `YMTC`) over **19 quarters (2022-Q1 – 2026-Q3)**. Collected via the official EPO OPS API across the KR, US, JP, and CN patent offices, the dataset passes 25-category PI classification and non-NAND noise filtering (excluding DRAM, FeRAM, and packaging-only filings).  
-> Under standard patent publication rules, filings are typically published ~18 months after their earliest priority date. This article reports only verified statistics and objective disclosures stated in the patent specifications, without mass-production timelines or subjective projections.
+> Under standard patent publication rules, filings are typically published ~18 months after their earliest priority date. Because assigning patents to technical categories inevitably involves subjective classification judgment, absolute counts should not be treated as definitive; instead, these figures should be interpreted by comparing relative shifts and trends over time. This article reports only verified statistics and objective disclosures stated in the patent specifications, without mass-production timelines or subjective projections.
 
 ---
 
