@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="Kioxia SanDisk ONO and Block Insulating Film Differential Thickness Concept Schematic">
+  <rect x="1" y="1" width="678" height="328" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="678" height="44" rx="12" fill="#0F172A"/>
+  <rect x="1" y="24" width="678" height="21" fill="#0F172A"/>
+  <text x="18" y="21" font-family="sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Kioxia · SanDisk: Differential ONO &amp; Blocking-Dielectric Thickness</text>
+  <text x="18" y="36" font-family="sans-serif" font-size="9.5" fill="#94A3B8">US20260231419A1 (Hole-ID-Linked ONO) · US20260282368A1 (WL-Section Blocking Thickness)</text>
+  <rect x="556" y="11" width="108" height="22" rx="11" fill="#D97706"/>
+  <text x="610" y="25.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">CTF/Cell · Kioxia</text>
+
+  <!-- Left Panel: US20260231419A1 -->
+  <rect x="14" y="54" width="320" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="26" y="73" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">1. Inverse Hole-ID ONO Thickness (US20260231419A1)</text>
+  <text x="26" y="87" font-family="sans-serif" font-size="9.5" fill="#475569">ONO thickness varied inversely with hole ID along stack</text>
+
+  <!-- Left WL / Insulator Stack -->
+  <rect x="28" y="102" width="46" height="22" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <rect x="28" y="124" width="46" height="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="28" y="140" width="46" height="22" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <rect x="28" y="162" width="46" height="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="28" y="178" width="46" height="22" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <rect x="28" y="200" width="46" height="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="28" y="216" width="46" height="22" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <text x="51" y="116" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">WL</text>
+  <text x="51" y="154" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">WL</text>
+  <text x="51" y="192" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">WL</text>
+  <text x="51" y="230" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">WL</text>
+
+  <!-- Right WL / Insulator Stack (Tapered hole) -->
+  <polygon points="186,102 228,102 228,124 182,124" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <polygon points="182,124 228,124 228,140 179,140" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <polygon points="179,140 228,140 228,162 175,162" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <polygon points="175,162 228,162 228,178 172,178" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <polygon points="172,178 228,178 228,200 168,200" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <polygon points="168,200 228,200 228,216 165,216" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <polygon points="165,216 228,216 228,238 161,238" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+
+  <!-- Tapered ONO (thinner at top wide diameter, thicker at bottom narrow diameter) -->
+  <polygon points="74,102 86,102 104,238 74,238" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <polygon points="186,102 174,102 138,238 161,238" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <!-- Channel Layer -->
+  <polygon points="86,102 98,102 114,238 104,238" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <polygon points="174,102 162,102 128,238 138,238" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <!-- Core Filler -->
+  <polygon points="98,102 162,102 128,238 114,238" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+  <text x="128" y="168" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">Core</text>
+
+  <!-- Callouts Left Panel -->
+  <rect x="234" y="102" width="90" height="44" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="279" y="119" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">Upper (Larger ID)</text>
+  <text x="279" y="135" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#1E3A8A">Thinner ONO</text>
+
+  <rect x="234" y="192" width="90" height="44" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="279" y="209" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#92400E">Lower (Smaller ID)</text>
+  <text x="279" y="225" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#92400E">Thicker ONO</text>
+
+  <!-- Mini Legend -->
+  <rect x="28" y="256" width="12" height="10" rx="2" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="44" y="264.5" font-family="sans-serif" font-size="9.5" fill="#334155">ONO (Blk·Trap·Tun)</text>
+  <rect x="174" y="256" width="12" height="10" rx="2" fill="#DCFCE7" stroke="#16A34A"/>
+  <text x="190" y="264.5" font-family="sans-serif" font-size="9.5" fill="#334155">Channel Si</text>
+  <text x="28" y="286" font-family="sans-serif" font-size="9.5" fill="#475569">Film thickness (T1 &lt; T2) inversely tracks hole ID (D1 &gt; D2)</text>
+
+  <!-- Right Panel: US20260282368A1 -->
+  <rect x="346" y="54" width="320" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="358" y="73" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">2. WL Center vs. End Blocking Layer (US20260282368A1)</text>
+  <text x="358" y="87" font-family="sans-serif" font-size="9.5" fill="#475569">1st insulator thickness (t1 ≠ t2) varied; 2nd/3rd/channel straight</text>
+
+  <!-- Insulator above/below WL -->
+  <rect x="364" y="102" width="104" height="32" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="416" y="121" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#1E3A8A">Inter-WL Oxide</text>
+  <rect x="364" y="206" width="104" height="32" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="416" y="225" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#1E3A8A">Inter-WL Oxide</text>
+
+  <!-- Word Line with convex/protruding center end surface -->
+  <path d="M 364,134 L 444,134 Q 466,170 444,206 L 364,206 Z" fill="#FDBA74" stroke="#C2410C" stroke-width="1.4"/>
+  <text x="404" y="166" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7C2D12">Word Line</text>
+  <text x="404" y="180" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#7C2D12">(Center / End)</text>
+
+  <!-- 1st Insulating Layer filling between WL end surface and linear 2nd layer -->
+  <path d="M 444,134 Q 466,170 444,206 L 478,206 L 478,134 Z" fill="#BFDBFE" stroke="#2563EB" stroke-width="1.2"/>
+  <rect x="468" y="102" width="10" height="32" fill="#BFDBFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="468" y="206" width="10" height="32" fill="#BFDBFE" stroke="#2563EB" stroke-width="1"/>
+
+  <!-- Linear 2nd Insulating Layer (Charge Storage), 3rd Insulating Layer (Tunnel), Semiconductor Channel -->
+  <rect x="478" y="102" width="22" height="136" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <rect x="500" y="102" width="16" height="136" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <rect x="516" y="102" width="24" height="136" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+
+  <!-- Vertical labels -->
+  <text x="489" y="172" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#92400E">2nd</text>
+  <text x="508" y="172" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">3rd</text>
+  <text x="528" y="172" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#14532D">Ch</text>
+
+  <!-- Thickness callouts -->
+  <line x1="444" y1="140" x2="478" y2="140" stroke="#DC2626" stroke-width="1.8"/>
+  <line x1="455" y1="170" x2="478" y2="170" stroke="#2563EB" stroke-width="1.8"/>
+
+  <rect x="550" y="104" width="106" height="44" rx="6" fill="#FEF2F2" stroke="#DC2626" stroke-width="1"/>
+  <text x="603" y="121" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#991B1B">End 1st Layer (t1)</text>
+  <text x="603" y="137" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#991B1B">Differs from Center (t2)</text>
+
+  <rect x="550" y="158" width="106" height="44" rx="6" fill="#F0FDF4" stroke="#16A34A" stroke-width="1"/>
+  <text x="603" y="175" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#14532D">2nd/3rd/Channel</text>
+  <text x="603" y="191" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#14532D">Straight Vertical</text>
+
+  <text x="358" y="264" font-family="sans-serif" font-size="9.5" fill="#334155">· 1st insulator (blocking): WL end (t1) vs. center (t2) varied</text>
+  <text x="358" y="282" font-family="sans-serif" font-size="9.5" fill="#334155">· 2nd (trap), 3rd (tunnel) &amp; channel maintain straight sidewalls</text>
+
+  <text x="18" y="320" font-family="sans-serif" font-size="9.5" fill="#64748B">Conceptual schematic from US20260231419A1 &amp; US20260282368A1 abstracts/claims (not original Figure)</text>
+</svg>

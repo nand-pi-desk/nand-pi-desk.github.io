@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="Samsung Electronics Nanoparticle and Core-Shell Dot Charge Storage Layer Concept Schematic">
+  <rect x="1" y="1" width="678" height="328" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="678" height="44" rx="12" fill="#0F172A"/>
+  <rect x="1" y="24" width="678" height="21" fill="#0F172A"/>
+  <text x="18" y="21" font-family="sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Samsung Electronics: Nanoparticle / Dot-Type Charge-Storage Layer</text>
+  <text x="18" y="36" font-family="sans-serif" font-size="9.5" fill="#94A3B8">US20260214911A1 (Core-Shell in High-Bg Matrix) · US20260255607A1 · CN122421356A</text>
+  <rect x="548" y="11" width="116" height="22" rx="11" fill="#2563EB"/>
+  <text x="606" y="25.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">CTF/Cell · Samsung</text>
+
+  <!-- Left Panel: 3D Vertical Stack with Discontinuous Nanoparticle CTL -->
+  <rect x="14" y="54" width="328" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="26" y="73" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">1. Discontinuous Nanoparticle / Dot CTL Cross-Section</text>
+  <text x="26" y="87" font-family="sans-serif" font-size="9.5" fill="#475569">Spaced storage particles in matrix instead of continuous nitride</text>
+
+  <!-- Alternating Gate Electrodes & Spacers -->
+  <rect x="28" y="102" width="76" height="24" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <rect x="28" y="126" width="76" height="20" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="28" y="146" width="76" height="24" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <rect x="28" y="170" width="76" height="20" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <rect x="28" y="190" width="76" height="24" fill="#334155" stroke="#0F172A" stroke-width="1"/>
+  <rect x="28" y="214" width="76" height="20" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="66" y="117" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Gate (WL)</text>
+  <text x="66" y="139" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#1E3A8A">Spacer</text>
+  <text x="66" y="161" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Gate (WL)</text>
+  <text x="66" y="183" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#1E3A8A">Spacer</text>
+  <text x="66" y="205" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Gate (WL)</text>
+  <text x="66" y="227" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#1E3A8A">Spacer</text>
+
+  <!-- Blocking Oxide -->
+  <rect x="104" y="102" width="18" height="132" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.1"/>
+  <!-- Amorphous High-Bandgap Matrix CTL -->
+  <rect x="122" y="102" width="44" height="132" fill="#F1F5F9" stroke="#64748B" stroke-width="1.2"/>
+  <!-- Discontinuous Core-Shell Nanostructures / Dots inside Matrix -->
+  <circle cx="134" cy="114" r="6" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="134" cy="114" r="2.8" fill="#B45309"/>
+  <circle cx="152" cy="126" r="6" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="152" cy="126" r="2.8" fill="#B45309"/>
+  <circle cx="136" cy="144" r="6" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="136" cy="144" r="2.8" fill="#B45309"/>
+  <circle cx="153" cy="160" r="6" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="153" cy="160" r="2.8" fill="#B45309"/>
+  <circle cx="135" cy="178" r="6" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="135" cy="178" r="2.8" fill="#B45309"/>
+  <circle cx="152" cy="196" r="6" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="152" cy="196" r="2.8" fill="#B45309"/>
+  <circle cx="136" cy="216" r="6" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="136" cy="216" r="2.8" fill="#B45309"/>
+
+  <!-- Tunneling Oxide -->
+  <rect x="166" y="102" width="16" height="132" fill="#BFDBFE" stroke="#2563EB" stroke-width="1.1"/>
+  <!-- Channel Layer -->
+  <rect x="182" y="102" width="28" height="132" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="196" y="172" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#14532D">Ch</text>
+
+  <!-- Right labels in Left Panel -->
+  <rect x="218" y="104" width="114" height="36" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="275" y="120" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">Block &amp; Tunnel</text>
+  <text x="275" y="133" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#1E3A8A">Dual Barriers</text>
+
+  <rect x="218" y="150" width="114" height="46" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="275" y="166" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#92400E">Discrete Storage</text>
+  <text x="275" y="180" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#92400E">Particles in Matrix</text>
+  <text x="275" y="191" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#92400E">(Mutually Spaced)</text>
+
+  <text x="28" y="258" font-family="sans-serif" font-size="9.5" fill="#334155">· US20260255607A1: Supporting matrix + dispersed nanoparticles</text>
+  <text x="28" y="276" font-family="sans-serif" font-size="9.5" fill="#334155">· CN122421356A: Spaced storage particles between blk &amp; tun</text>
+
+  <!-- Right Panel: Zoomed Core-Shell Nanostructure (US20260214911A1) -->
+  <rect x="354" y="54" width="312" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="366" y="73" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">2. Core-Shell Nanostructure Detail (US20260214911A1)</text>
+  <text x="366" y="87" font-family="sans-serif" font-size="9.5" fill="#475569">Amorphous 3rd dielectric matrix Bg &gt; 1st dielectric core Bg</text>
+
+  <!-- Matrix Zoom Box -->
+  <rect x="372" y="102" width="276" height="122" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="1.3"/>
+  <text x="384" y="119" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#334155">3rd Dielectric Matrix (Amorphous · High Bandgap)</text>
+
+  <!-- Large Core-Shell Circle -->
+  <circle cx="448" cy="168" r="36" fill="#FDE68A" stroke="#D97706" stroke-width="2"/>
+  <circle cx="448" cy="168" r="20" fill="#F59E0B" stroke="#92400E" stroke-width="1.5"/>
+  <text x="448" y="171.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Core</text>
+  <text x="448" y="143" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#92400E">Shell</text>
+
+  <!-- Callout specs -->
+  <rect x="502" y="128" width="136" height="26" rx="5" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="570" y="144.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#92400E">Core: 1st Dielectric</text>
+
+  <rect x="502" y="160" width="136" height="26" rx="5" fill="#FFFBEB" stroke="#F59E0B"/>
+  <text x="570" y="176.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Shell: 2nd Dielectric</text>
+
+  <rect x="502" y="192" width="136" height="24" rx="5" fill="#E2E8F0" stroke="#475569"/>
+  <text x="570" y="207.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">Matrix: Eg(3) &gt; Eg(1)</text>
+
+  <text x="366" y="248" font-family="sans-serif" font-size="9.5" fill="#334155">· Combines 3 dielectrics (core, shell &amp; amorphous matrix)</text>
+  <text x="366" y="266" font-family="sans-serif" font-size="9.5" fill="#334155">· Higher matrix bandgap keeps nanostructures isolated</text>
+  <text x="366" y="284" font-family="sans-serif" font-size="9.5" fill="#334155">· Dot-level storage distinct from physical trap-cut</text>
+
+  <text x="18" y="320" font-family="sans-serif" font-size="9.5" fill="#64748B">Conceptual schematic from US20260214911A1, US20260255607A1 &amp; CN122421356A (not original Figure)</text>
+</svg>

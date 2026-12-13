@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="SK hynix Solidigm Single-Hole Split Dual Cell Concept Schematic">
+  <rect x="1" y="1" width="678" height="328" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="678" height="44" rx="12" fill="#0F172A"/>
+  <rect x="1" y="24" width="678" height="21" fill="#0F172A"/>
+  <text x="18" y="21" font-family="sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">SK hynix · Solidigm: Single-Hole Split / Dual Cell Concepts</text>
+  <text x="18" y="36" font-family="sans-serif" font-size="9.5" fill="#94A3B8">CN122555159A (Protruding Core Dual Cell) · US20260239647A1 (Dual-Barrier Channel Etch)</text>
+  <rect x="546" y="11" width="118" height="22" rx="11" fill="#DC2626"/>
+  <text x="605" y="25.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">CTF/Cell · SK hynix</text>
+
+  <!-- Left Panel: CN122555159A Top View -->
+  <rect x="14" y="54" width="320" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="26" y="73" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">1. Protruding-Core Dual Cell Plan View (CN122555159A)</text>
+  <text x="26" y="87" font-family="sans-serif" font-size="9.5" fill="#475569">Single hole bisected by minor-axis core protrusions into 2 cells</text>
+
+  <!-- Gate line background -->
+  <rect x="34" y="102" width="280" height="148" rx="8" fill="#334155" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="46" y="119" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#E2E8F0">Gate Line (WL)</text>
+
+  <!-- Outer Hole & Memory Patterns (Left Cell 1 / Right Cell 2 separated at top/bottom by core protrusion) -->
+  <!-- Left Cell 1 Memory Pattern -->
+  <path d="M 164,120 A 84,56 0 0,0 164,232 L 164,218 A 70,42 0 0,1 164,134 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+  <!-- Left Cell 1 Channel Pattern -->
+  <path d="M 164,134 A 70,42 0 0,0 164,218 L 164,205 A 56,30 0 0,1 164,147 Z" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+
+  <!-- Right Cell 2 Memory Pattern -->
+  <path d="M 184,120 A 84,56 0 0,1 184,232 L 184,218 A 70,42 0 0,0 184,134 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+  <!-- Right Cell 2 Channel Pattern -->
+  <path d="M 184,134 A 70,42 0 0,1 184,218 L 184,205 A 56,30 0 0,0 184,147 Z" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+
+  <!-- Central Insulating Core with Short-Axis Protrusions (top & bottom) -->
+  <path d="M 164,116 L 184,116 L 184,147 A 56,30 0 0,1 184,205 L 184,236 L 164,236 L 164,205 A 56,30 0 0,1 164,147 Z" fill="#CBD5E1" stroke="#475569" stroke-width="1.4"/>
+  <text x="174" y="173" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">Ins.</text>
+  <text x="174" y="185" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">Core</text>
+
+  <!-- Labels inside hole -->
+  <text x="108" y="179" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#14532D">Cell 1</text>
+  <text x="240" y="179" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#14532D">Cell 2</text>
+  <text x="174" y="112" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FCA5A5">Protrusion (Split)</text>
+
+  <!-- Mini Legend Left -->
+  <rect x="28" y="260" width="12" height="10" rx="2" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="44" y="268.5" font-family="sans-serif" font-size="9.5" fill="#334155">Memory Pattern 1/2</text>
+  <rect x="148" y="260" width="12" height="10" rx="2" fill="#DCFCE7" stroke="#16A34A"/>
+  <text x="164" y="268.5" font-family="sans-serif" font-size="9.5" fill="#334155">Channel Pattern 1/2</text>
+  <text x="28" y="289" font-family="sans-serif" font-size="9.5" fill="#475569">Note: US20260206222A1 adds multi-directional convex memory + spacer</text>
+
+  <!-- Right Panel: US20260239647A1 Split Channel Process -->
+  <rect x="346" y="54" width="320" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="358" y="73" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">2. Dual-Barrier Channel Split Etch (US20260239647A1)</text>
+  <text x="358" y="87" font-family="sans-serif" font-size="9.5" fill="#475569">Etching channel between 1st &amp; 2nd barriers physically splits cell</text>
+
+  <!-- Step 1 box -->
+  <rect x="362" y="102" width="132" height="134" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="428" y="119" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">Step 1. Barrier Form</text>
+  <!-- Opening with continuous channel & 2 spaced data storage + 2 spaced barriers -->
+  <rect x="376" y="130" width="104" height="84" rx="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+  <rect x="372" y="142" width="10" height="60" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <rect x="474" y="142" width="10" height="60" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <rect x="392" y="146" width="22" height="52" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <rect x="442" y="146" width="22" height="52" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="403" y="175" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">B1</text>
+  <text x="453" y="175" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E3A8A">B2</text>
+  <text x="428" y="229" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#475569">Continuous Ch + Dual Barrier</text>
+
+  <!-- Arrow -->
+  <line x1="498" y1="170" x2="514" y2="170" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="514,165 522,170 514,175" fill="#0F172A"/>
+
+  <!-- Step 2 box -->
+  <rect x="524" y="102" width="130" height="134" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="589" y="119" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#991B1B">Step 2. Channel Split</text>
+  <!-- Left split channel -->
+  <rect x="538" y="132" width="38" height="80" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+  <rect x="534" y="142" width="10" height="60" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <!-- Right split channel -->
+  <rect x="602" y="132" width="38" height="80" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+  <rect x="634" y="142" width="10" height="60" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <!-- Etched gap in center -->
+  <rect x="580" y="130" width="18" height="84" rx="3" fill="#FEE2E2" stroke="#DC2626" stroke-dasharray="3,2" stroke-width="1.2"/>
+  <text x="558" y="175" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#14532D">Ch1</text>
+  <text x="620" y="175" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#14532D">Ch2</text>
+  <text x="589" y="229" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#991B1B">Center Etch → 2 Channels</text>
+
+  <text x="358" y="264" font-family="sans-serif" font-size="9.5" fill="#334155">· B1/B2 barriers act as etch mask to remove center channel</text>
+  <text x="358" y="282" font-family="sans-serif" font-size="9.5" fill="#334155">· Independent channel patterns pair with 1st &amp; 2nd storage</text>
+
+  <text x="18" y="320" font-family="sans-serif" font-size="9.5" fill="#64748B">Conceptual schematic from CN122555159A, US20260239647A1 &amp; US20260206222A1 (not original Figure)</text>
+</svg>

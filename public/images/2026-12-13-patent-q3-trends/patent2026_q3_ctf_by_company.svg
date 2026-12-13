@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" role="img" aria-label="CTF/Cell Recent 8-Quarter Share by 5 NAND Camps (2024-Q4 to 2026-Q3)">
+  <rect x="1" y="1" width="678" height="358" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="678" height="44" rx="12" fill="#0F172A"/>
+  <rect x="1" y="24" width="678" height="21" fill="#0F172A"/>
+  <text x="18" y="21" font-family="sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">[CTF/Cell] Recent 8-Quarter Share by Camp (24.4Q – 26.3Q)</text>
+  <text x="18" y="36" font-family="sans-serif" font-size="9.5" fill="#94A3B8">Rising 25.4Q(6.0%) → 26.1Q(8.1%) → 26.2Q(11.9%) → 26.3Q(12.9%) · Kioxia·SD 10 (40%) in 26.3Q</text>
+  <rect x="542" y="11" width="122" height="22" rx="11" fill="#D97706"/>
+  <text x="603" y="25.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">26.3Q · 25 (12.9%)</text>
+  <rect x="14" y="54" width="652" height="282" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="26" y="59" width="10" height="10" rx="2" fill="#2563EB"/>
+  <text x="40" y="67.5" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">Samsung (26.3Q: 6 · 24%)</text>
+  <rect x="228" y="59" width="10" height="10" rx="2" fill="#DC2626"/>
+  <text x="242" y="67.5" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">SK hynix·SD (26.3Q: 5 · 20%)</text>
+  <rect x="452" y="59" width="10" height="10" rx="2" fill="#D97706"/>
+  <text x="466" y="67.5" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">Kioxia·SD (26.3Q: 10 · 40%)</text>
+  <rect x="26" y="76" width="10" height="10" rx="2" fill="#16A34A"/>
+  <text x="40" y="84.5" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">Micron (26.3Q: 1 · 4%)</text>
+  <rect x="228" y="76" width="10" height="10" rx="2" fill="#7C3AED"/>
+  <text x="242" y="84.5" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1E293B">YMTC (26.3Q: 3 · 12%)</text>
+  <line x1="54" y1="304.0" x2="656" y2="304.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="46" y="307.5" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">0%</text>
+  <line x1="54" y1="263.6" x2="656" y2="263.6" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="46" y="267.1" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">3%</text>
+  <line x1="54" y1="223.2" x2="656" y2="223.2" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="46" y="226.7" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">6%</text>
+  <line x1="54" y1="182.8" x2="656" y2="182.8" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="46" y="186.3" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">9%</text>
+  <line x1="54" y1="142.4" x2="656" y2="142.4" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="46" y="145.9" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">12%</text>
+  <line x1="54" y1="102.0" x2="656" y2="102.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="46" y="105.5" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">15%</text>
+  <rect x="70.6" y="281.3" width="42.1" height="22.7" fill="#2563EB"/>
+  <text x="91.6" y="296.2" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <rect x="70.6" y="258.6" width="42.1" height="22.7" fill="#DC2626"/>
+  <text x="91.6" y="273.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <rect x="70.6" y="243.5" width="42.1" height="15.1" fill="#D97706"/>
+  <text x="91.6" y="254.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">2</text>
+  <rect x="70.6" y="235.9" width="42.1" height="7.6" fill="#16A34A"/>
+  <rect x="70.6" y="220.8" width="42.1" height="15.1" fill="#7C3AED"/>
+  <text x="91.6" y="231.8" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="91.6" y="215.8" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0F172A">6.2% (11)</text>
+  <text x="91.6" y="320" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">'24.4Q</text>
+  <rect x="145.8" y="270.2" width="42.1" height="33.8" fill="#2563EB"/>
+  <text x="166.9" y="290.6" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">5</text>
+  <rect x="145.8" y="263.4" width="42.1" height="6.8" fill="#DC2626"/>
+  <rect x="145.8" y="243.1" width="42.1" height="20.3" fill="#D97706"/>
+  <text x="166.9" y="256.7" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <rect x="145.8" y="229.6" width="42.1" height="13.5" fill="#16A34A"/>
+  <rect x="145.8" y="216.0" width="42.1" height="13.5" fill="#7C3AED"/>
+  <text x="166.9" y="211.0" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0F172A">6.5% (13)</text>
+  <text x="166.9" y="320" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">'25.1Q</text>
+  <rect x="221.1" y="240.4" width="42.1" height="63.6" fill="#2563EB"/>
+  <text x="242.1" y="275.7" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">6</text>
+  <rect x="221.1" y="208.6" width="42.1" height="31.8" fill="#DC2626"/>
+  <text x="242.1" y="228.0" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <rect x="221.1" y="198.0" width="42.1" height="10.6" fill="#D97706"/>
+  <rect x="221.1" y="187.4" width="42.1" height="10.6" fill="#7C3AED"/>
+  <text x="242.1" y="182.4" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0F172A">8.7% (11)</text>
+  <text x="242.1" y="320" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">'25.2Q</text>
+  <rect x="296.3" y="219.5" width="42.1" height="84.5" fill="#2563EB"/>
+  <text x="317.4" y="265.3" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">16</text>
+  <rect x="296.3" y="208.9" width="42.1" height="10.6" fill="#DC2626"/>
+  <rect x="296.3" y="193.1" width="42.1" height="15.8" fill="#D97706"/>
+  <text x="317.4" y="204.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <rect x="296.3" y="182.5" width="42.1" height="10.6" fill="#7C3AED"/>
+  <text x="317.4" y="177.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0F172A">9.0% (23)</text>
+  <text x="317.4" y="320" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">'25.3Q</text>
+  <rect x="371.6" y="263.8" width="42.1" height="40.2" fill="#2563EB"/>
+  <text x="392.6" y="287.4" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">6</text>
+  <rect x="371.6" y="250.4" width="42.1" height="13.4" fill="#DC2626"/>
+  <rect x="371.6" y="243.7" width="42.1" height="6.7" fill="#D97706"/>
+  <rect x="371.6" y="223.6" width="42.1" height="20.1" fill="#16A34A"/>
+  <text x="392.6" y="237.2" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="392.6" y="218.6" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0F172A">6.0% (12)</text>
+  <text x="392.6" y="320" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">'25.4Q</text>
+  <rect x="446.8" y="287.6" width="42.1" height="16.4" fill="#2563EB"/>
+  <text x="467.9" y="299.3" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <rect x="446.8" y="238.6" width="42.1" height="49.1" fill="#DC2626"/>
+  <text x="467.9" y="266.6" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">9</text>
+  <rect x="446.8" y="211.3" width="42.1" height="27.3" fill="#D97706"/>
+  <text x="467.9" y="228.4" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">5</text>
+  <rect x="446.8" y="195.0" width="42.1" height="16.4" fill="#16A34A"/>
+  <text x="467.9" y="206.6" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="467.9" y="190.0" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0F172A">8.1% (20)</text>
+  <text x="467.9" y="320" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">'26.1Q</text>
+  <rect x="522.1" y="246.3" width="42.1" height="57.7" fill="#2563EB"/>
+  <text x="543.1" y="278.6" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">9</text>
+  <rect x="522.1" y="182.2" width="42.1" height="64.1" fill="#DC2626"/>
+  <text x="543.1" y="217.7" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">10</text>
+  <rect x="522.1" y="162.9" width="42.1" height="19.2" fill="#D97706"/>
+  <text x="543.1" y="176.0" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <rect x="522.1" y="143.7" width="42.1" height="19.2" fill="#16A34A"/>
+  <text x="543.1" y="156.8" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="543.1" y="138.7" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0F172A">11.9% (25)</text>
+  <text x="543.1" y="320" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#475569">'26.2Q</text>
+  <rect x="597.3" y="262.4" width="42.1" height="41.6" fill="#2563EB"/>
+  <text x="618.4" y="286.7" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">6</text>
+  <rect x="597.3" y="227.6" width="42.1" height="34.7" fill="#DC2626"/>
+  <text x="618.4" y="248.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">5</text>
+  <rect x="597.3" y="158.2" width="42.1" height="69.4" fill="#D97706"/>
+  <text x="618.4" y="196.4" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">10</text>
+  <rect x="597.3" y="151.3" width="42.1" height="6.9" fill="#16A34A"/>
+  <rect x="597.3" y="130.5" width="42.1" height="20.8" fill="#7C3AED"/>
+  <text x="618.4" y="144.4" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="618.4" y="125.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0F172A">12.9% (25)</text>
+  <text x="618.4" y="320" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#D97706">'26.3Q</text>
+  <text x="18" y="352" font-family="sans-serif" font-size="9.5" fill="#64748B">Y-axis: CTF/Cell share (%) of quarterly 5-camp filings · Bar labels: Family count by camp</text>
+</svg>
