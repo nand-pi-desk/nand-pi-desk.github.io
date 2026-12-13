@@ -7,12 +7,12 @@ export const SITE_URL = 'https://nand-pi-desk.github.io';
 export const CATEGORIES = [
   {
     id: 'Patents',
-    horizon: 'Far Future (3–7+ yrs · Planned)',
-    subtitle: 'Early architectural IP & structural patent disclosures (USPTO / EPO / WIPO)',
+    horizon: 'Future & IP',
+    subtitle: 'Architectural IP & structural patent disclosures (EPO / USPTO / KIPO / JPO / CNIPA)',
   },
   {
     id: 'Conferences',
-    horizon: 'Near Future (1–3 yrs)',
+    horizon: 'Future & R&D',
     subtitle: 'Silicon-proven R&D & unit-process breakthroughs (IEDM, VLSI, IMW, IRPS, ISSCC, IITC, ESSERC, SISC)',
   },
   {

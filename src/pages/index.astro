@@ -56,8 +56,8 @@ const formatDate = (date: Date) =>
     </section>
   )}
 
-  <section aria-label="Filter articles by time horizon">
-    <div class="filter-bar" role="tablist" aria-label="Time-Horizon Categories">
+  <section aria-label="Filter articles by research track">
+    <div class="filter-bar" role="tablist" aria-label="Research Track Categories">
       <button class="filter-btn active" type="button" data-category="All" aria-pressed="true">
         All ({allPosts.length})
       </button>
@@ -103,7 +103,7 @@ const formatDate = (date: Date) =>
         </article>
       ))}
       <div class="empty-state" id="empty-state" hidden>
-        No published notes in this horizon yet. New Patents, Conferences, and Industry notes are added regularly.
+        No published notes in this track yet. New Patents, Conferences, and Industry notes are added regularly.
       </div>
     </div>
   </section>

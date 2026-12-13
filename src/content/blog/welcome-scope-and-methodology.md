@@ -1,8 +1,8 @@
 ---
-title: "Welcome: Scope, Methodology & Three-Horizon Research Architecture"
-description: "Editorial manifesto for NAND PI Desk — integrating an 8-conference 2026 semiconductor corpus (205 papers), weekly 5-camp industry monitoring, and upcoming patent intelligence under strict primary-source verification."
+title: "Welcome: Scope, Methodology & Three-Track Research Architecture"
+description: "Editorial manifesto for NAND PI Desk — integrating an 8-conference 2026 semiconductor corpus (205 papers), weekly 5-camp industry monitoring, and multi-quarter patent intelligence under strict primary-source verification."
 pubDate: 2026-12-04
-updatedDate: 2026-12-05
+updatedDate: 2026-12-13
 category: "Editorial"
 source: "Editorial Manifesto"
 pinned: true
@@ -18,19 +18,19 @@ What actually governs bit density, array yield, and product reliability is the p
 - How **ALD step coverage**, precursor chemistry (such as fluorine-free Mo metallization), and **thermal budget** ceilings dictate grain-boundary trap density, cell current ($I_{cell}$), random telegraph noise (RTN), and retention tails.
 - How **thin-film mechanical stress**, wafer warpage, and **Cu-Cu hybrid bonding** overlay constrain Z-pitch scaling, replacement metal gate (RMG) fill, and CMOS-bonded-array (CBA) periphery performance.
 
-**NAND PI Desk** bridges public technical disclosures and fab-level integration physics—tracking how architectural concepts evolve across three distinct time horizons: **Patents (Far Future)**, **Conferences (Near Future)**, and **Industry (Present Pulse)**.
+**NAND PI Desk** bridges public technical disclosures and fab-level integration physics—covering both future-oriented R&D/IP and present-day commercial execution across three core tracks: **Patents**, **Conferences**, and **Industry**.
 
 ---
 
-## 2. Research Scope Across Three Time Horizons
+## 2. Research Scope Across Three Core Tracks
 
-| Track | Time Horizon | Status | Primary Public Sources | Core Analytical Scope |
+| Track | Focus | Status | Primary Public Sources | Core Analytical Scope |
 | :--- | :--- | :--- | :--- | :--- |
-| **Patents** | Far Future (3–7+ yrs) | **Planned Expansion** | USPTO, EPO, WIPO, KIPO & JPO filings | Early architectural IP, cell/channel geometries, metallization & bonding claims ahead of silicon publication |
-| **Conferences** | Near Future (1–3 yrs) | **Active (8 Conferences)** | IEEE / JSAP proceedings & official programs | Silicon-proven R&D, unit-process breakthroughs, device physics & reliability trade-offs |
+| **Patents** | Future & IP | **Active (19Q Census)** | EPO OPS, USPTO, KIPO, JPO & CNIPA filings | Architectural IP, cell/channel geometries, metallization & bonding disclosures across 5 NAND camps |
+| **Conferences** | Future & R&D | **Active (8 Conferences)** | IEEE / JSAP proceedings & official programs | Silicon-proven R&D, unit-process breakthroughs, device physics & reliability trade-offs |
 | **Industry** | Present Pulse | **Active (Weekly Monitor)** | Corporate IR/newsrooms, filings & trade press | Commercial node ramps, Fab/CapEx transitions, product specs & executive strategy signals |
 
-### A. Conference Research (`Conferences` — Near Future, 1–3 yrs)
+### A. Conference Research (`Conferences`)
 
 The conference track establishes a structured baseline across **eight major 2026 semiconductor conferences**. Out of **680** screened conference papers and invited talks, **205** NAND process-integration and memory-architecture studies (`33` High, `46` Middle, `126` Low relevance, with **38** deep-dive technical analyses) were curated into a unified 16-category taxonomy:
 
@@ -48,7 +48,7 @@ The conference track establishes a structured baseline across **eight major 2026
 
 Across this 205-paper corpus, classification follows a **device-essence-first** 16-category hierarchy rather than generic functional buckets: `Ferro` (`48`), `CTF/Cell` (`28`), `IGZO` (`28`), `Design/Arch` (`21`), `Bonding` (`19`), `Reliability` (`17`), `Interconnect` (`16`), `Etch/Depo` (`6`), `CBA` (`3`), `HBF` (`3`), `Segmented CT` (`2`), `MILC` (`2`), `F/G` (`1`), `CSL` (`1`), `HCF` (Horizontal Channel Flash / Vertical Gate, `1`), and `ETC` (`9`).
 
-### B. Industry Research (`Industry` — Present Pulse)
+### B. Industry Research (`Industry`)
 
 To connect R&D breakthroughs to commercial execution, the industry track runs a rolling **7-day global monitor** across the **five major NAND manufacturing camps**—**Samsung Electronics**, **SK hynix / Solidigm**, **Micron**, **Kioxia / SanDisk**, and **YMTC** (excluding standalone equipment-vendor PR unless tied directly to fab tool-in or line conversion)—organized along three axes:
 
@@ -58,9 +58,9 @@ To connect R&D breakthroughs to commercial execution, the industry track runs a 
 
 Every industry brief strictly separates **`[Official Disclosure]`** (corporate newsrooms, IR/regulatory filings, executive keynotes) from **`[Media / Market Observation]`** (trade press and market-research forecasts, with explicit flagging of single-source reports).
 
-### C. Patent Intelligence (`Patents` — Far Future, 3–7+ yrs · Planned Expansion)
+### C. Patent Intelligence (`Patents`)
 
-The **`Patents`** track is slated as the next major expansion of this archive. While relevant patent disclosures (such as `US12581658B2`, `US20250118547A1`, `US12740140B2`, `US20260122907A1`, and `US20260290452A1`) are already cross-referenced inside conference analyses, the dedicated `Patents` track will systematically monitor **USPTO, EPO, WIPO, KIPO, and JPO** publications to trace structural ideas **3–7+ years** before commercial production:
+The **`Patents`** track systematically monitors **INPADOC first-published 3D NAND patent families** across **EPO OPS, USPTO, KIPO, JPO, and CNIPA** for the five global NAND camps to trace architectural IP and structural disclosures:
 
 - Early cell/channel geometries (horizontal channel / vertical gate topologies, segmented charge-trap layers, multi-seed crystallization, and 2D/oxide channels)
 - High-aspect-ratio etch/fill schemes, barrier-less metallization, and stress-compensation structures
