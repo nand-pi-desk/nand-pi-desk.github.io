@@ -1,6 +1,8 @@
 export const SITE_TITLE = 'NAND PI Desk';
 export const SITE_SUBTITLE = 'Process Integration, Device Physics & 3D Memory Architecture';
 export const SITE_DESCRIPTION =
+  '3D NAND process integration notes: conferences, open patents & weekly news.';
+export const SITE_HERO_DESC =
   'Independent engineering notes analyzing public semiconductor conference proceedings (IEEE IEDM, VLSI, IMW, IRPS, ISSCC, IITC, ESSERC, SISC), open patents, and global NAND industry shifts from a process integration & device architecture perspective.';
 export const SITE_URL = 'https://nand-pi-desk.github.io';
 

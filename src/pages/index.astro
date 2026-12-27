@@ -5,6 +5,7 @@ import {
   SITE_TITLE,
   SITE_SUBTITLE,
   SITE_DESCRIPTION,
+  SITE_HERO_DESC,
   CATEGORIES,
 } from '../consts';
 
@@ -28,7 +29,7 @@ const formatDate = (date: Date) =>
     <div class="hero-eyebrow">3D Memory &amp; Semiconductor Process Integration</div>
     <h1>{SITE_TITLE}</h1>
     <p class="hero-subtitle">{SITE_SUBTITLE}</p>
-    <p class="hero-desc">{SITE_DESCRIPTION}</p>
+    <p class="hero-desc">{SITE_HERO_DESC}</p>
   </section>
 
   {pinnedPosts.length > 0 && (
